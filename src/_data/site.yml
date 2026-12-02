@@ -6,7 +6,8 @@ name_en: Global AI Business Consulting
 school: 한성대학교
 graduate_school: 지식서비스&컨설팅대학원
 graduate_school_memo: 글로벌융합대학원(2027. 3. 개강 예정)은 승인 전이라 현 소속 표기. 승인 시 학과 요청에 따라 변경
-description: 한성대학교 글로벌AI경영컨설팅학과는 글로벌경영컨설팅전공(이중언어과정)과 글로벌AI경영컨설팅전공(영어트랙과정)을 운영하는 석사과정입니다.
+description: 한성대학교(서울) 대학원 글로벌AI경영컨설팅학과(Global AI Business Consulting)는 외국인 유학생 전담 석사과정으로, 글로벌경영컨설팅전공(한국어·베트남어 이중언어과정)과 글로벌AI경영컨설팅전공(영어트랙과정)을 운영합니다.
+home_title: 한성대학교 글로벌AI경영컨설팅학과 | 외국인 유학생 석사과정
 
 # 상단 띠 배너(입시 기간에만 켬)
 banner:
@@ -62,3 +63,10 @@ cms:
   root: ""
   # GitHub 아이디·비번 로그인 중계 서버(Cloudflare Workers, sveltia-cms-auth)
   auth_url: https://sveltia-cms-auth.parkys.workers.dev
+# 검색엔진 구조화 데이터(JSON-LD)용 학과 별칭(2026. 12. 2. 검색 노출 개선)
+alternate_names:
+  - "한성대학교 글로벌AI경영컨설팅학과"
+  - "한성대 글로벌AI경영컨설팅학과"
+  - "Global AI Business Consulting, Hansung University"
+  - "Khoa Tư vấn Quản trị AI Toàn cầu, Đại học Hansung"
+  - "GAIMC"

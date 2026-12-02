@@ -73,9 +73,8 @@ ul, ol { margin: 0; padding: 0; }
 /* 비주얼 */
 .hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(115deg, var(--blue) 0%, #0a5cc9 45%, var(--sky) 115%); min-height: min(78vh, 640px); display: flex; align-items: center; padding: 72px 0 96px; }
 .hero.has-image { background: var(--blue); }
-.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 40%; animation: hero-zoom 9s cubic-bezier(.2, .6, .2, 1) both; }
-@keyframes hero-zoom { from { transform: scale(1.14); } to { transform: scale(1); } }
-.hero.has-image::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 28, 72, .7) 0%, rgba(8, 28, 72, .58) 40%, rgba(8, 28, 72, .28) 62%, rgba(8, 28, 72, 0) 82%); z-index: 1; }
+.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }  /* 2026. 12. 2. 확대 애니메이션 제거(확대 상태로 시작해 사진이 흐리게 보임) */
+.hero.has-image::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 28, 72, .74) 0%, rgba(8, 28, 72, .62) 42%, rgba(8, 28, 72, .3) 62%, rgba(8, 28, 72, 0) 78%); z-index: 1; }
 .hero.has-image .hero-eyebrow, .hero.has-image h1, .hero.has-image .hero-sub { text-shadow: 0 1px 14px rgba(4, 16, 44, .55); }
 .hero-deco { position: absolute; inset: 0; pointer-events: none; z-index: 1;
   background:
@@ -84,7 +83,8 @@ ul, ol { margin: 0; padding: 0; }
     repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0 2px, transparent 2px 46px); }
 .hero.has-image .hero-deco { display: none; }
 .hero-inner { position: relative; z-index: 2; }
-.hero-eyebrow { font-weight: 700; letter-spacing: .14em; font-size: .85rem; opacity: .9; }
+.hero-eyebrow { display: block; font-weight: 700; letter-spacing: .06em; font-size: clamp(.95rem, 1.3vw, 1.08rem); line-height: 1.5; opacity: .95; margin-bottom: .9rem; }
+.hero-slogan { display: block; }
 .hero h1 { color: #fff; font-size: clamp(2.1rem, 5.4vw, 3.9rem); max-width: 16em; margin-bottom: .45em; }
 .hero-sub { font-size: clamp(1.02rem, 1.6vw, 1.2rem); max-width: 40em; opacity: .96; }
 
@@ -472,7 +472,6 @@ a.person-link:hover .person-name { color: var(--blue); text-decoration: underlin
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
-  .hero-bg { animation: none; }
 }
 @media print {
   .site-header, .floating, .site-footer .footer-links, .audience { display: none; }

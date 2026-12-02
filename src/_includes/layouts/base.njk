@@ -3,7 +3,7 @@
 {%- set C = loc[lang] -%}
 {%- set S = C.site -%}
 {%- set heading = title or (T.pages[pageKey].title if pageKey) -%}
-{%- set pageTitle = (heading + " | " + S.name) if heading else (S.name + " | " + S.school) -%}
+{%- set pageTitle = (S.home_title or (S.name + " | " + S.school)) if isHome else ((heading + " | " + S.name) if heading else (S.name + " | " + S.school)) -%}
 {%- set pageDesc = description or summary or S.description -%}
 <!doctype html>
 <html lang="{{ T.htmlLang }}">
@@ -27,6 +27,24 @@
   <meta property="og:url" content="{{ S.url }}{{ page.url }}">
   <meta property="og:image" content="{{ S.url }}/assets/og-image.png">
   <meta name="theme-color" content="#0047BB">
+  {#- 구조화 데이터: 학과(교육기관)·소속 대학, 첫 화면에는 사이트명(WebSite) — 검색 결과의 사이트 이름·지식 패널용 #}
+  <script type="application/ld+json">{{ {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "@id": S.url + "/#org",
+    "name": S.school + " " + S.name if lang == "ko" else S.name + ", " + S.school,
+    "alternateName": loc.ko.site.alternate_names,
+    "url": S.url + ("/" if lang == "ko" else "/" + lang + "/"),
+    "logo": S.url + "/assets/og-image.png",
+    "image": S.url + loc.ko.site.hero_image,
+    "description": S.description,
+    "address": { "@type": "PostalAddress", "streetAddress": "삼선교로16길 116", "addressLocality": "성북구", "addressRegion": "서울특별시", "postalCode": "02876", "addressCountry": "KR" },
+    "parentOrganization": { "@type": "CollegeOrUniversity", "name": "한성대학교 Hansung University", "url": "https://www.hansung.ac.kr" },
+    "inLanguage": T.htmlLang
+  } | dump | safe }}</script>
+  {%- if isHome %}
+  <script type="application/ld+json">{{ { "@context": "https://schema.org", "@type": "WebSite", "name": S.school + " " + S.name if lang == "ko" else S.name + " | " + S.school, "alternateName": loc.ko.site.alternate_names, "url": S.url + ("/" if lang == "ko" else "/" + lang + "/"), "inLanguage": T.htmlLang } | dump | safe }}</script>
+  {%- endif %}
   {%- set A = loc.ko.site.analytics or {} %}
   {%- if A.google_verification %}
   <meta name="google-site-verification" content="{{ A.google_verification }}">{% endif %}
