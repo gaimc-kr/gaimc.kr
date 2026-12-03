@@ -1,0 +1,524 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: langs.codes
+  size: 1
+  alias: lang
+permalink: "{{ langs.prefix[lang] }}/ipp/f-2-7/"
+eleventyComputed:
+  title: "{{ {'ko':'F-2-7 점수 모의계산','en':'F-2-7 Points Simulator','vi':'Tính điểm thử F-2-7'}[lang] }}"
+  description: "{{ {'ko':'F-2-7 점수제 우수인재 거주자격 모의 점수 계산기 — 법무부고시 제2025-408호 기준, 국내 석사 유학생 자가진단','en':'F-2-7 points-based skilled talent residence visa simulator based on Ministry of Justice Notice No. 2025-408, a self-check for master’s graduates of Korean universities','vi':'Công cụ tính điểm thử visa cư trú nhân tài F-2-7 theo Thông báo Bộ Tư pháp số 2025-408, tự kiểm tra dành cho thạc sĩ tốt nghiệp đại học Hàn Quốc'}[lang] }}"
+---
+{#- F-2-7 점수 모의계산(2026. 12. 3. 학과장 요청). 원본: 드라이브 외국인유학생_비자/F-2-7_점수계산기_index.html. 스타일은 .f27 범위로 한정, 계산 스크립트는 원본 그대로(배점·문구 수정은 학과장 확인 후) #}
+{%- set T = i18n[lang] -%}
+<style>
+.f27{--blue:#0047BB; --navy:#00205B; --sky:#6CADDF; --grey:#54585A;
+    --ink:#1d1f22; --sub:#6b7177; --rule:#dfe4ea; --soft:#f6f8fb;
+    --ok:#0047BB; --warn:#b3261e;}
+.f27 *{box-sizing:border-box}
+.f27{margin:0;background:#fff;color:var(--ink);
+    font-family:var(--font);
+    -webkit-font-smoothing:antialiased;line-height:1.55}
+.f27 a{color:var(--blue)}
+.f27 .wrap{max-width:1120px;margin:0 auto;padding:40px 24px 80px}
+.f27 .top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap;
+       border-bottom:2px solid var(--navy);padding-bottom:22px}
+.f27 .kicker{font-size:13px;letter-spacing:.14em;font-weight:700;color:var(--blue);text-transform:uppercase}
+.f27 h1{margin:6px 0 6px;font-size:40px;line-height:1.15;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.f27 h1 small{display:block;font-size:17px;font-weight:500;color:var(--sub);letter-spacing:0;margin-top:8px}
+.f27 .lang{display:flex;gap:0;border:1px solid var(--rule)}
+.f27 .lang button{border:0;background:#fff;padding:7px 13px;font:inherit;font-size:13px;cursor:pointer;color:var(--sub)}
+.f27 .lang button[aria-pressed="true"]{color:#fff;background:var(--navy)}
+.f27 .basis{font-size:13px;color:var(--sub);margin-top:4px}
+.f27 .grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:56px;margin-top:36px}
+@media (max-width:900px){.f27 .grid{grid-template-columns:1fr;gap:28px}
+}
+.f27 section.item{display:grid;grid-template-columns:44px minmax(0,1fr) 64px;gap:0 16px;
+     padding:22px 0;border-bottom:1px solid var(--rule);align-items:start}
+.f27 .no{font-size:28px;font-weight:800;color:var(--sky);line-height:1}
+.f27 .item h2{margin:0 0 2px;font-size:19px;font-weight:700;color:var(--navy)}
+.f27 .item .max{font-size:12px;color:var(--sub);font-weight:500}
+.f27 .item .pts{text-align:right;font-size:30px;font-weight:800;color:var(--navy);line-height:1;font-variant-numeric:tabular-nums}
+.f27 .item .pts.neg{color:var(--warn)}
+.f27 .fields{display:flex;flex-wrap:wrap;gap:14px 22px;margin-top:12px}
+.f27 label.f{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--grey);min-width:150px}
+.f27 select,.f27 input[type=number]{font:inherit;font-size:15px;color:var(--ink);padding:8px 2px;border:0;border-bottom:1.5px solid #b9c3cf;
+     background:transparent;border-radius:0;min-width:150px}
+.f27 input[type=number]{width:150px}
+.f27 select:focus,.f27 input:focus{outline:none;border-bottom-color:var(--blue)}
+.f27 label.c{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--ink);cursor:pointer;max-width:560px}
+.f27 label.c input{margin-top:4px;accent-color:var(--blue)}
+.f27 .note{font-size:12.5px;color:var(--sub);margin-top:10px;max-width:640px}
+@media (max-width:560px){.f27 section.item{grid-template-columns:32px minmax(0,1fr) 48px}
+.f27 .no{font-size:22px}
+.f27 .item .pts{font-size:24px}
+.f27 h1{font-size:30px}
+}
+.f27 .elig{padding:20px 0 6px;border-bottom:1px solid var(--rule)}
+.f27 .elig h2{font-size:15px;margin:0 0 10px;color:var(--blue);letter-spacing:.06em;font-weight:700}
+.f27 .elig .c{margin:6px 0}
+.f27 aside{position:sticky;top:24px;align-self:start}
+.f27 .res-k{font-size:13px;letter-spacing:.14em;font-weight:700;color:var(--blue);text-transform:uppercase}
+.f27 .total{font-size:120px;line-height:.95;font-weight:800;color:var(--navy);letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-top:6px}
+.f27 .total span{font-size:22px;font-weight:600;color:var(--sub);letter-spacing:0;margin-left:6px}
+.f27 .verdict{font-size:20px;font-weight:700;margin:10px 0 2px}
+.f27 .verdict.ok{color:var(--ok)}
+.f27 .verdict.no{color:var(--warn)}
+.f27 .gap{font-size:14px;color:var(--sub)}
+.f27 .bar{position:relative;height:6px;background:var(--soft);margin:22px 0 6px}
+.f27 .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--navy);transition:width .25s}
+.f27 .bar b{position:absolute;top:-7px;bottom:-7px;width:2px;background:var(--blue)}
+.f27 .scale{display:flex;justify-content:space-between;font-size:11.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.f27 table.bd{width:100%;border-collapse:collapse;margin-top:22px;font-size:14px}
+.f27 table.bd td{padding:7px 0;border-bottom:1px solid var(--rule)}
+.f27 table.bd td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.f27 table.bd tr.sum td{border-bottom:2px solid var(--navy);font-weight:800;color:var(--navy)}
+.f27 .tips{margin-top:24px}
+.f27 .tips h3{font-size:13px;letter-spacing:.1em;color:var(--blue);margin:0 0 8px;font-weight:700}
+.f27 .tips ul{margin:0;padding-left:18px;font-size:13.5px}
+.f27 .tips li{margin:4px 0}
+.f27 .alert{margin-top:16px;font-size:13.5px;color:var(--warn);font-weight:600}
+.f27 .btns{display:flex;gap:16px;margin-top:22px;flex-wrap:wrap}
+.f27 .btns button{font:inherit;font-size:13.5px;background:none;border:0;border-bottom:1.5px solid var(--blue);color:var(--blue);padding:2px 0;cursor:pointer}
+.f27 .explain{margin-top:64px;border-top:2px solid var(--navy);padding-top:26px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}
+@media (max-width:900px){.f27 .explain{grid-template-columns:1fr;gap:12px}
+}
+.f27 .explain h2{margin:0;font-size:26px;color:var(--navy);font-weight:800;line-height:1.25}
+.f27 .explain p{margin:0 0 12px;font-size:15px}
+.f27 .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:14px 0 18px;border-top:1px solid var(--rule)}
+.f27 .tiers div{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule)}
+.f27 .tiers strong{display:block;font-size:40px;font-weight:800;color:var(--navy);line-height:1}
+.f27 .tiers span{font-size:13px;color:var(--grey)}
+@media (max-width:560px){.f27 .tiers{grid-template-columns:1fr}
+}
+.f27 .foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--sub)}
+.f27 .foot p{margin:4px 0}
+@media (max-width:900px){.f27 aside{position:static}
+.f27 .mini{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--navy);
+      display:flex;justify-content:space-between;align-items:center;padding:10px 20px;z-index:10;font-weight:700;color:var(--navy)}
+.f27 .mini b{font-size:28px}
+.f27{padding-bottom:64px}
+}
+@media (min-width:901px){.f27 .mini{display:none}
+}
+@media print{.f27 .lang,.f27 .btns,.f27 .mini{display:none}
+.f27 .grid{grid-template-columns:1fr 320px}
+}
+/* 사이트 틀 안 보정(2026. 12. 3.): 언어 버튼은 사이트 언어 전환과 겹쳐 숨김, 고정 머리글 높이만큼 결과 고정 위치 조정, QUICK 버튼과 겹치지 않게 */
+.f27 .lang{display:none}
+.f27 aside{top:calc(var(--header-h) + 16px)}
+.f27 .crumb{font-size:13px;color:var(--sub);margin-bottom:18px}
+.f27 .crumb a{color:var(--sub);text-decoration:none}
+.f27 .crumb a:hover{color:var(--blue)}
+@media (max-width:900px){.f27 .mini{padding-right:96px;z-index:50}}
+</style>
+<div class="f27">
+<div class="wrap">
+  <nav class="crumb" aria-label="{{ T.here }}"><a href="{{ '/' | L(lang) }}">{{ T.home }}</a> › <a href="{{ '/ipp/' | L(lang) }}">{{ T.pages.ipp.title }}</a> › <span aria-current="page">F-2-7</span></nav>
+
+  <header class="top">
+    <div>
+      <div class="kicker" data-t="kicker"></div>
+      <h1><span data-t="title"></span><small data-t="subtitle"></small></h1>
+      <div class="basis" data-t="basis"></div>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-l="ko">한국어</button><button data-l="en">English</button><button data-l="vi">Tiếng Việt</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="f27-main">
+      <div class="elig">
+        <h2 data-t="eligT"></h2>
+        <label class="c"><input type="checkbox" id="e1"><span data-t="e1"></span></label>
+        <label class="c"><input type="checkbox" id="e2"><span data-t="e2"></span></label>
+        <label class="c"><input type="checkbox" id="e3"><span data-t="e3"></span></label>
+        <div class="note" data-t="eligNote"></div>
+      </div>
+
+      <section class="item">
+        <div class="no">01</div>
+        <div>
+          <h2><span data-t="ageT"></span> <span class="max" data-t="max25"></span></h2>
+          <div class="fields">
+            <label class="f"><span data-t="ageL"></span><input type="number" id="age" min="15" max="80" value="28"></label>
+          </div>
+        </div>
+        <div class="pts" id="pAge">0</div>
+      </section>
+
+      <section class="item">
+        <div class="no">02</div>
+        <div>
+          <h2><span data-t="eduT"></span> <span class="max" data-t="max25"></span></h2>
+          <div class="fields">
+            <label class="f"><span data-t="eduL"></span>
+              <select id="edu">
+                <option value="none" data-t="eduNone"></option>
+                <option value="assoc" data-t="eduAssoc"></option>
+                <option value="ba" data-t="eduBa"></option>
+                <option value="ma" selected data-t="eduMa"></option>
+                <option value="phd" data-t="eduPhd"></option>
+              </select></label>
+            <label class="c" style="align-self:flex-end"><input type="checkbox" id="stem"><span data-t="stem"></span></label>
+          </div>
+          <div class="note" data-t="eduNote"></div>
+        </div>
+        <div class="pts" id="pEdu">0</div>
+      </section>
+
+      <section class="item">
+        <div class="no">03</div>
+        <div>
+          <h2><span data-t="korT"></span> <span class="max" data-t="max20"></span></h2>
+          <div class="fields">
+            <label class="f">TOPIK
+              <select id="topik">
+                <option value="0" data-t="noneOpt"></option>
+                <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+                <option value="4" selected>4</option><option value="5">5</option><option value="6">6</option>
+              </select></label>
+            <label class="f"><span data-t="kiipL"></span>
+              <select id="kiip">
+                <option value="0" data-t="noneOpt"></option>
+                <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+                <option value="4">4</option><option value="5" data-t="kiip5"></option>
+              </select></label>
+          </div>
+          <div class="note" data-t="korNote"></div>
+        </div>
+        <div class="pts" id="pKor">0</div>
+      </section>
+
+      <section class="item">
+        <div class="no">04</div>
+        <div>
+          <h2><span data-t="incT"></span> <span class="max" data-t="max60"></span></h2>
+          <div class="fields">
+            <label class="f" style="min-width:280px"><span data-t="incL"></span>
+              <select id="inc">
+                <option value="0" data-t="inc0"></option>
+                <option value="10" data-t="inc10"></option>
+                <option value="30" selected data-t="inc30"></option>
+                <option value="40" data-t="inc40"></option>
+                <option value="45" data-t="inc45"></option>
+                <option value="50" data-t="inc50"></option>
+                <option value="53" data-t="inc53"></option>
+                <option value="56" data-t="inc56"></option>
+                <option value="58" data-t="inc58"></option>
+                <option value="60" data-t="inc60"></option>
+              </select></label>
+          </div>
+          <div class="note" data-t="incNote"></div>
+        </div>
+        <div class="pts" id="pInc">0</div>
+      </section>
+
+      <section class="item">
+        <div class="no">05</div>
+        <div>
+          <h2><span data-t="bonT"></span> <span class="max" data-t="max40"></span></h2>
+          <div class="fields">
+            <label class="f"><span data-t="domL"></span>
+              <select id="dom">
+                <option value="0" data-t="noneOpt"></option>
+                <option value="5" data-t="domBa"></option>
+                <option value="7" selected data-t="domMa"></option>
+                <option value="10" data-t="domPhd"></option>
+              </select></label>
+            <label class="f"><span data-t="topL"></span>
+              <select id="top">
+                <option value="0" data-t="noneOpt"></option>
+                <option value="15" data-t="topBa"></option>
+                <option value="20" data-t="topMa"></option>
+                <option value="30" data-t="topPhd"></option>
+              </select></label>
+          </div>
+          <div class="fields">
+            <label class="f"><span data-t="volY"></span><input type="number" id="vy" min="0" step="0.5" value="0"></label>
+            <label class="f"><span data-t="volN"></span><input type="number" id="vn" min="0" value="0"></label>
+            <label class="f"><span data-t="volH"></span><input type="number" id="vh" min="0" value="0"></label>
+          </div>
+          <div class="fields">
+            <label class="c"><input type="checkbox" id="rec"><span data-t="rec"></span></label>
+            <label class="c"><input type="checkbox" id="war"><span data-t="war"></span></label>
+          </div>
+          <div class="note" data-t="bonNote"></div>
+        </div>
+        <div class="pts" id="pBon">0</div>
+      </section>
+
+      <section class="item">
+        <div class="no">06</div>
+        <div>
+          <h2><span data-t="dedT"></span> <span class="max" data-t="max70"></span></h2>
+          <div class="fields">
+            <label class="f" style="min-width:260px"><span data-t="immL"></span>
+              <select id="imm">
+                <option value="0" data-t="noneOpt"></option>
+                <option value="10" data-t="imm10"></option>
+                <option value="20" data-t="imm20"></option>
+                <option value="30" data-t="imm30"></option>
+              </select></label>
+            <label class="f" style="min-width:260px"><span data-t="crimL"></span>
+              <select id="crim">
+                <option value="0" data-t="noneOpt"></option>
+                <option value="20" data-t="crim20"></option>
+                <option value="30" data-t="crim30"></option>
+                <option value="40" data-t="crim40"></option>
+              </select></label>
+          </div>
+          <div class="fields"><label class="c"><input type="checkbox" id="disq"><span data-t="disq"></span></label></div>
+        </div>
+        <div class="pts neg" id="pDed">0</div>
+      </section>
+    </div>
+
+    <aside>
+      <div class="res-k" data-t="resK"></div>
+      <div class="total"><em id="tot" style="font-style:normal">0</em><span>/ 170</span></div>
+      <div class="verdict" id="verdict"></div>
+      <div class="gap" id="gap"></div>
+      <div class="bar"><i id="barFill"></i><b style="left:calc(80/170*100%)"></b></div>
+      <div class="scale"><span>0</span><span data-t="line80"></span><span>170</span></div>
+      <table class="bd" id="bd"></table>
+      <div class="alert" id="alert"></div>
+      <div class="tips"><h3 data-t="tipsT"></h3><ul id="tips"></ul></div>
+      <div class="btns">
+        <button id="ex" data-t="example"></button>
+        <button id="rs" data-t="reset"></button>
+        <button onclick="window.print()" data-t="print"></button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="explain">
+    <h2 data-t="volTitle"></h2>
+    <div>
+      <p data-t="volP1"></p>
+      <div class="tiers">
+        <div><strong>7</strong><span data-t="t7"></span></div>
+        <div><strong>5</strong><span data-t="t5"></span></div>
+        <div><strong>1</strong><span data-t="t1"></span></div>
+      </div>
+      <p data-t="volP2"></p>
+      <p data-t="volP3"></p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <p data-t="disc1"></p>
+    <p data-t="disc2"></p>
+    <p><a href="https://www.law.go.kr/" target="_blank" rel="noopener" data-t="linkLaw"></a> · <a href="https://www.hikorea.go.kr/" target="_blank" rel="noopener">HiKorea</a> · <a href="https://www.1365.go.kr/" target="_blank" rel="noopener" data-t="link1365"></a> · <span data-t="call"></span></p>
+  </div>
+</div>
+
+<div class="mini"><span data-t="resK"></span><span><b id="tot2">0</b> / 170</span></div>
+</div>
+{% raw %}<script>
+const T = {
+ko:{
+ kicker:"Global IPP · Visa Tool", title:"F-2-7 점수 모의계산", subtitle:"점수제 우수인재 거주자격 — 국내 석사 유학생을 위한 자가진단",
+ basis:"기준: 법무부고시 제2025-408호(2025.10.24. 시행) · 2026년 12월 확인 · 만점 170점, 신청 기준 80점",
+ eligT:"신청 대상 확인 — 유학인재 경로", e1:"국내 대학에서 정규 석사 이상 학위를 취득했다(수료 불인정)",
+ e2:"학위 취득 후 5년이 지나지 않았다", e3:"관리자·전문가·준전문가 직종에 취업이 확정됐거나 재직 중이다",
+ eligNote:"점수가 80점을 넘어도 신청 대상에 해당해야 한다. D-2·D-10에서 바로 변경할 수 있으나, 실제 업무가 전문직종에 맞는지 함께 심사한다.",
+ max20:"최대 20", max25:"최대 25", max40:"최대 40", max60:"최대 60", max70:"최대 −70",
+ ageT:"연령", ageL:"만 나이(신청일 기준)",
+ eduT:"학력", eduL:"최종 학위", eduNone:"해당 없음", eduAssoc:"전문학사", eduBa:"학사", eduMa:"석사", eduPhd:"박사",
+ stem:"이공계 학위이거나 같은 단계 학위가 2개 이상", eduNote:"경영·컨설팅 석사는 비이공계(17점). 학위증이 발급된 학위만 인정한다.",
+ korT:"한국어(기본소양)", kiipL:"사회통합프로그램(KIIP)", kiip5:"5단계 이수", noneOpt:"없음",
+ korNote:"TOPIK과 KIIP 중 높은 쪽 하나만 반영한다. KIIP 5단계 이수자는 가점 10점을 별도로 받는다.",
+ incT:"연간 소득", incL:"소득금액증명상 전년도 과세소득",
+ inc0:"없음 또는 최저임금 연환산액 미만", inc10:"최저임금 연환산액 이상 ~ 3,000만원 미만", inc30:"3,000만 ~ 4,000만원 미만",
+ inc40:"4,000만 ~ 5,000만원 미만", inc45:"5,000만 ~ 6,000만원 미만", inc50:"6,000만 ~ 7,000만원 미만", inc53:"7,000만 ~ 8,000만원 미만",
+ inc56:"8,000만 ~ 9,000만원 미만", inc58:"9,000만 ~ 1억원 미만", inc60:"1억원 이상",
+ incNote:"세무서 발급 소득금액증명이 원칙이다. 근로계약서상 연봉은 그대로 인정되지 않을 수 있고, 비과세 수당은 빠진다. 졸업 직후에는 0점으로 놓고 계산해 보는 것이 안전하다.",
+ bonT:"가점", domL:"국내 대학 학위 가점(가장 높은 것)", domBa:"학사 +5", domMa:"석사 +7", domPhd:"박사 +10",
+ topL:"세계 우수대학 학위 가점", topBa:"학사 +15", topMa:"석사 +20", topPhd:"박사 +30",
+ volY:"국내 봉사 기간(년)", volN:"봉사 횟수", volH:"봉사 시간",
+ rec:"중앙행정기관장 추천 +20", war:"한국전 참전국 우수인재 +20",
+ bonNote:"세계 우수대학은 신청일 기준 최근 5년 내 QS 500위 또는 THE 200위 이내. 가점 합계는 40점에서 멈춘다.",
+ dedT:"감점", immL:"출입국관리법 위반", imm10:"벌금 50만~100만원 미만 −10", imm20:"벌금 100만~300만원 미만 −20", imm30:"벌금 300만원 이상·출국명령·강제퇴거 −30",
+ crimL:"형사처벌", crim20:"벌금 200만원 미만 −20", crim30:"벌금 200만~300만원 미만 −30", crim40:"벌금 300만원 이상(확정 3년 경과) −40",
+ disq:"결격사유 해당(5년 내 금고 이상, 3년 내 출입국 위반 3회 이상·합계 500만원 이상, 허위서류 등)",
+ resK:"예상 점수", ok:"기준 충족", no:"기준 미달", over:"기준보다 {n}점 높다", equal:"기준 점수와 같다(여유 없음)", under:"{n}점이 더 필요하다",
+ line80:"80 기준", tipsT:"점수를 올리는 방법",
+ bAge:"연령", bEdu:"학력", bKor:"한국어", bInc:"소득", bBon:"가점", bDed:"감점", bSum:"합계",
+ aElig:"신청 대상 요건이 모두 확인되지 않았다. 점수와 별개로 대상 여부를 먼저 확인할 것.",
+ aDisq:"결격사유에 해당하면 점수와 관계없이 신청할 수 없다.",
+ aCap:"가점이 {n}점으로 계산됐으나 40점까지만 인정한다.",
+ tipKiip:"KIIP 5단계 이수: 한국어 20점 + 가점 10점 → 지금보다 +{n}점",
+ tipTopik:"TOPIK 5급 이상: 한국어 +{n}점",
+ tipVol:"봉사 1년 이상·6회·50시간: +1점, 2년·12회·100시간: +5점, 3년·18회·150시간: +7점",
+ tipInc:"소득 구간이 오르면 가장 큰 폭으로 점수가 오른다(3,000만원 이상 30점, 4,000만원 이상 40점)",
+ tipNone:"현재 입력으로는 추가로 제안할 항목이 없다.",
+ example:"베트남 석사 예시", reset:"초기화", print:"인쇄",
+ volTitle:"사회봉사 가점이란",
+ volP1:"국내에서 꾸준히 해 온 자원봉사 실적에 주는 가점이다. 기간, 횟수, 시간 세 조건을 모두 채워야 하며 하나라도 모자라면 아래 구간으로 내려가거나 인정되지 않는다. 1년 미만 실적은 가점이 없다.",
+ t7:"3년 이상 · 18회 이상 · 150시간 이상", t5:"2년 이상 · 12회 이상 · 100시간 이상", t1:"1년 이상 · 6회 이상 · 50시간 이상",
+ volP2:"증빙은 봉사기관이 발급한 실적 확인서로 낸다. 1365 자원봉사포털이나 사회복지자원봉사인증관리(VMS)에 등록된 활동은 확인서를 발급받기 쉬워 실무상 가장 안전하다. 학과·교회·동아리 행사라도 공인 기관 확인이 없으면 인정받기 어렵다.",
+ volP3:"점수는 작지만 79점과 80점을 가르는 마지막 1점이 될 수 있다. 졸업 1~2년 전부터 월 1회, 회당 4시간 정도를 꾸준히 기록해 두는 것이 현실적인 준비 방법이다.",
+ disc1:"이 계산기는 학과가 학생 상담용으로 만든 모의 계산이며 비자 발급을 보장하지 않는다. 최종 판단은 출입국·외국인관서가 제출 서류로 한다.",
+ disc2:"고시는 개정될 수 있다. 신청 전 국가법령정보센터의 현행 고시와 하이코리아 안내를 확인할 것.",
+ linkLaw:"국가법령정보센터", link1365:"1365 자원봉사포털", call:"외국인종합안내센터 ☎ 1345"
+},
+en:{
+ kicker:"Global IPP · Visa Tool", title:"F-2-7 Points Simulator", subtitle:"Points-based Skilled Talent residence visa — self-check for master's graduates of Korean universities",
+ basis:"Basis: Ministry of Justice Notice No. 2025-408 (effective 24 Oct 2025) · checked Dec 2026 · max 170, threshold 80",
+ eligT:"Eligibility — domestic graduate route", e1:"I hold a regular master's degree or higher from a Korean university (coursework-only not accepted)",
+ e2:"Fewer than 5 years have passed since I received the degree", e3:"I have a confirmed job offer or am employed as a manager, professional or associate professional",
+ eligNote:"Scoring 80+ is not enough on its own; you must also fit an eligible category. You can change directly from D-2 or D-10, and the actual job duties are reviewed.",
+ max20:"max 20", max25:"max 25", max40:"max 40", max60:"max 60", max70:"max −70",
+ ageT:"Age", ageL:"Age on the application date",
+ eduT:"Education", eduL:"Highest degree", eduNone:"None", eduAssoc:"Associate", eduBa:"Bachelor's", eduMa:"Master's", eduPhd:"Doctorate",
+ stem:"STEM degree, or two or more degrees at the same level", eduNote:"A business/consulting master's is non-STEM (17 pts). Only conferred degrees count.",
+ korT:"Korean language", kiipL:"KIIP (Social Integration Program)", kiip5:"Level 5 completed", noneOpt:"None",
+ korNote:"Only the higher of TOPIK or KIIP counts. Completing KIIP Level 5 also gives a separate +10 bonus.",
+ incT:"Annual income", incL:"Taxable income on the official income certificate (previous year)",
+ inc0:"None, or below the annual minimum wage", inc10:"Minimum wage level – under ₩30M", inc30:"₩30M – under ₩40M",
+ inc40:"₩40M – under ₩50M", inc45:"₩50M – under ₩60M", inc50:"₩60M – under ₩70M", inc53:"₩70M – under ₩80M",
+ inc56:"₩80M – under ₩90M", inc58:"₩90M – under ₩100M", inc60:"₩100M or more",
+ incNote:"The tax office income certificate is the standard; the salary in a new contract may not be accepted, and tax-free allowances are excluded. Right after graduation, it is safer to calculate with 0 points.",
+ bonT:"Bonus points", domL:"Korean university degree (highest only)", domBa:"Bachelor's +5", domMa:"Master's +7", domPhd:"Doctorate +10",
+ topL:"World top university degree", topBa:"Bachelor's +15", topMa:"Master's +20", topPhd:"Doctorate +30",
+ volY:"Volunteer period in Korea (years)", volN:"Number of sessions", volH:"Total hours",
+ rec:"Recommendation by a central government agency +20", war:"Talent from a Korean War allied country +20",
+ bonNote:"World top university: QS top 500 or THE top 200 in any ranking published within 5 years of application. Bonus points are capped at 40.",
+ dedT:"Deductions", immL:"Immigration Act violation", imm10:"Fine ₩0.5M–under ₩1M −10", imm20:"Fine ₩1M–under ₩3M −20", imm30:"Fine ₩3M+, departure order or deportation −30",
+ crimL:"Criminal penalty", crim20:"Fine under ₩2M −20", crim30:"Fine ₩2M–under ₩3M −30", crim40:"Fine ₩3M+ (over 3 years since final ruling) −40",
+ disq:"A disqualifying ground applies (imprisonment within 5 years, 3+ immigration violations totalling ₩5M+ within 3 years, false documents, etc.)",
+ resK:"Estimated score", ok:"Meets the threshold", no:"Below the threshold", over:"{n} points above the threshold", equal:"Exactly at the threshold (no margin)", under:"{n} more points needed",
+ line80:"80 line", tipsT:"Ways to raise your score",
+ bAge:"Age", bEdu:"Education", bKor:"Korean", bInc:"Income", bBon:"Bonus", bDed:"Deductions", bSum:"Total",
+ aElig:"Not all eligibility conditions are confirmed. Check eligibility separately from the score.",
+ aDisq:"With a disqualifying ground you cannot apply, whatever the score.",
+ aCap:"Bonus totals {n}, but only 40 are counted.",
+ tipKiip:"Complete KIIP Level 5: Korean 20 + bonus 10 → +{n} from now",
+ tipTopik:"TOPIK Level 5 or 6: Korean +{n}",
+ tipVol:"Volunteering 1 yr · 6 sessions · 50 h: +1; 2 yrs · 12 · 100 h: +5; 3 yrs · 18 · 150 h: +7",
+ tipInc:"Income brackets move the score most (₩30M+ = 30, ₩40M+ = 40)",
+ tipNone:"Nothing more to suggest with the current input.",
+ example:"Vietnamese master's example", reset:"Reset", print:"Print",
+ volTitle:"What is the volunteer bonus?",
+ volP1:"It rewards a steady record of volunteer work in Korea. The period, number of sessions and hours must all be met; if one falls short, you drop to a lower tier or get nothing. Less than one year earns no points.",
+ t7:"3+ years · 18+ sessions · 150+ hours", t5:"2+ years · 12+ sessions · 100+ hours", t1:"1+ year · 6+ sessions · 50+ hours",
+ volP2:"Proof is a certificate issued by the volunteer organisation. Activities registered on the 1365 Volunteer Portal or VMS are the safest because certificates are easy to issue. Club or church events without an official record are hard to have recognised.",
+ volP3:"The points are small, but this can be the one point between 79 and 80. A realistic plan is about one 4-hour session a month, recorded consistently from one or two years before graduation.",
+ disc1:"This is a simulation made by the department for student counselling. It does not guarantee a visa; immigration offices decide based on submitted documents.",
+ disc2:"The notice may be revised. Check the current notice on the Korea Law Information Center and HiKorea before applying.",
+ linkLaw:"Korea Law Information Center", link1365:"1365 Volunteer Portal", call:"Immigration Contact Center ☎ 1345"
+},
+vi:{
+ kicker:"Global IPP · Công cụ visa", title:"Tính điểm thử F-2-7", subtitle:"Visa cư trú nhân tài theo thang điểm — tự kiểm tra dành cho thạc sĩ tốt nghiệp đại học Hàn Quốc",
+ basis:"Căn cứ: Thông báo Bộ Tư pháp số 2025-408 (hiệu lực 24/10/2025) · kiểm tra 12/2026 · tối đa 170, ngưỡng 80",
+ eligT:"Điều kiện đối tượng — diện du học sinh", e1:"Tôi có bằng thạc sĩ chính quy trở lên của đại học Hàn Quốc (chỉ hoàn thành học phần không được công nhận)",
+ e2:"Chưa quá 5 năm kể từ khi nhận bằng", e3:"Tôi đã được xác nhận tuyển dụng hoặc đang làm việc ở vị trí quản lý, chuyên gia hoặc bán chuyên gia",
+ eligNote:"Đạt 80 điểm vẫn chưa đủ; bạn phải thuộc diện được nộp. Có thể chuyển trực tiếp từ D-2 hoặc D-10, và nội dung công việc thực tế sẽ được xem xét.",
+ max20:"tối đa 20", max25:"tối đa 25", max40:"tối đa 40", max60:"tối đa 60", max70:"tối đa −70",
+ ageT:"Tuổi", ageL:"Tuổi tại ngày nộp đơn",
+ eduT:"Học vấn", eduL:"Bằng cao nhất", eduNone:"Không có", eduAssoc:"Cao đẳng", eduBa:"Cử nhân", eduMa:"Thạc sĩ", eduPhd:"Tiến sĩ",
+ stem:"Bằng khối khoa học–kỹ thuật, hoặc có từ 2 bằng cùng bậc", eduNote:"Thạc sĩ kinh doanh/tư vấn thuộc khối không kỹ thuật (17 điểm). Chỉ tính bằng đã được cấp.",
+ korT:"Tiếng Hàn", kiipL:"KIIP (Chương trình hội nhập xã hội)", kiip5:"Hoàn thành cấp 5", noneOpt:"Không có",
+ korNote:"Chỉ tính bên cao hơn giữa TOPIK và KIIP. Hoàn thành KIIP cấp 5 được cộng thêm 10 điểm riêng.",
+ incT:"Thu nhập năm", incL:"Thu nhập chịu thuế năm trước trên giấy xác nhận thu nhập",
+ inc0:"Không có hoặc dưới mức lương tối thiểu năm", inc10:"Từ mức lương tối thiểu – dưới 30 triệu won", inc30:"30 – dưới 40 triệu won",
+ inc40:"40 – dưới 50 triệu won", inc45:"50 – dưới 60 triệu won", inc50:"60 – dưới 70 triệu won", inc53:"70 – dưới 80 triệu won",
+ inc56:"80 – dưới 90 triệu won", inc58:"90 – dưới 100 triệu won", inc60:"Từ 100 triệu won",
+ incNote:"Căn cứ chính là giấy xác nhận thu nhập của cơ quan thuế; lương ghi trong hợp đồng mới có thể không được công nhận, phụ cấp miễn thuế bị loại trừ. Ngay sau tốt nghiệp nên tính với 0 điểm cho an toàn.",
+ bonT:"Điểm cộng", domL:"Bằng đại học Hàn Quốc (chỉ tính bằng cao nhất)", domBa:"Cử nhân +5", domMa:"Thạc sĩ +7", domPhd:"Tiến sĩ +10",
+ topL:"Bằng đại học hàng đầu thế giới", topBa:"Cử nhân +15", topMa:"Thạc sĩ +20", topPhd:"Tiến sĩ +30",
+ volY:"Thời gian tình nguyện tại Hàn (năm)", volN:"Số lần", volH:"Tổng số giờ",
+ rec:"Thư giới thiệu của cơ quan hành chính trung ương +20", war:"Nhân tài nước tham chiến Chiến tranh Triều Tiên +20",
+ bonNote:"Đại học hàng đầu: top 500 QS hoặc top 200 THE trong bảng xếp hạng công bố trong vòng 5 năm. Điểm cộng tối đa 40.",
+ dedT:"Điểm trừ", immL:"Vi phạm Luật Xuất nhập cảnh", imm10:"Phạt 0,5–dưới 1 triệu won −10", imm20:"Phạt 1–dưới 3 triệu won −20", imm30:"Phạt từ 3 triệu won, lệnh xuất cảnh, trục xuất −30",
+ crimL:"Xử phạt hình sự", crim20:"Phạt dưới 2 triệu won −20", crim30:"Phạt 2–dưới 3 triệu won −30", crim40:"Phạt từ 3 triệu won (quá 3 năm từ khi có hiệu lực) −40",
+ disq:"Thuộc trường hợp bị loại (phạt tù trong 5 năm, vi phạm xuất nhập cảnh từ 3 lần với tổng từ 5 triệu won trong 3 năm, giấy tờ giả…)",
+ resK:"Điểm dự kiến", ok:"Đạt ngưỡng", no:"Chưa đạt ngưỡng", over:"Cao hơn ngưỡng {n} điểm", equal:"Vừa đúng ngưỡng (không có dư)", under:"Cần thêm {n} điểm",
+ line80:"ngưỡng 80", tipsT:"Cách tăng điểm",
+ bAge:"Tuổi", bEdu:"Học vấn", bKor:"Tiếng Hàn", bInc:"Thu nhập", bBon:"Điểm cộng", bDed:"Điểm trừ", bSum:"Tổng",
+ aElig:"Chưa xác nhận đủ điều kiện đối tượng. Hãy kiểm tra điều kiện này riêng với điểm số.",
+ aDisq:"Nếu thuộc trường hợp bị loại thì không thể nộp, dù điểm bao nhiêu.",
+ aCap:"Điểm cộng tính ra {n} nhưng chỉ được công nhận tối đa 40.",
+ tipKiip:"Hoàn thành KIIP cấp 5: tiếng Hàn 20 + cộng 10 → +{n} so với hiện tại",
+ tipTopik:"TOPIK cấp 5 trở lên: tiếng Hàn +{n}",
+ tipVol:"Tình nguyện 1 năm · 6 lần · 50 giờ: +1; 2 năm · 12 · 100 giờ: +5; 3 năm · 18 · 150 giờ: +7",
+ tipInc:"Bậc thu nhập làm điểm tăng nhiều nhất (từ 30 triệu = 30, từ 40 triệu = 40)",
+ tipNone:"Không còn gợi ý thêm với dữ liệu hiện tại.",
+ example:"Ví dụ thạc sĩ Việt Nam", reset:"Đặt lại", print:"In",
+ volTitle:"Điểm cộng tình nguyện là gì?",
+ volP1:"Đây là điểm cộng cho quá trình tình nguyện đều đặn tại Hàn Quốc. Phải đáp ứng đủ cả thời gian, số lần và số giờ; thiếu một điều kiện sẽ xuống bậc thấp hơn hoặc không được tính. Dưới 1 năm không có điểm.",
+ t7:"Từ 3 năm · 18 lần · 150 giờ", t5:"Từ 2 năm · 12 lần · 100 giờ", t1:"Từ 1 năm · 6 lần · 50 giờ",
+ volP2:"Hồ sơ chứng minh là giấy xác nhận do tổ chức tình nguyện cấp. Hoạt động đăng ký trên cổng 1365 hoặc VMS là an toàn nhất vì dễ cấp giấy xác nhận. Hoạt động câu lạc bộ, nhà thờ không có xác nhận chính thức khó được công nhận.",
+ volP3:"Điểm nhỏ nhưng có thể là 1 điểm quyết định giữa 79 và 80. Cách chuẩn bị thực tế là mỗi tháng một buổi khoảng 4 giờ, ghi nhận đều đặn từ 1–2 năm trước khi tốt nghiệp.",
+ disc1:"Đây là công cụ mô phỏng do khoa xây dựng để tư vấn sinh viên, không bảo đảm được cấp visa. Cơ quan xuất nhập cảnh quyết định dựa trên hồ sơ nộp.",
+ disc2:"Thông báo có thể được sửa đổi. Hãy kiểm tra văn bản hiện hành trên Trung tâm Thông tin Pháp luật Hàn Quốc và HiKorea trước khi nộp.",
+ linkLaw:"Trung tâm Thông tin Pháp luật", link1365:"Cổng tình nguyện 1365", call:"Tổng đài người nước ngoài ☎ 1345"
+}};
+
+const $ = id => document.getElementById(id);
+let L = (document.documentElement.lang||'ko').slice(0,2); if(!T[L]) L='ko';
+const t = (k,n) => (T[L][k]||k).replace('{n}', n);
+
+function setLang(l){
+  L=l; document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=T[l][el.dataset.t]});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.l===l));
+  calc();
+}
+
+function agePts(a){ if(!a||a<18) return 0; if(a<=24) return 23; if(a<=29) return 25; if(a<=34) return 23; if(a<=39) return 20; if(a<=44) return 12; if(a<=50) return 8; return 3; }
+const EDU = {none:[0,0],assoc:[10,15],ba:[15,17],ma:[17,20],phd:[20,25]};
+const KOR = [0,3,5,10,15,20];
+function korPts(tp,ki){ return Math.max(KOR[Math.min(tp,5)], KOR[ki]); }
+function volPts(y,n,h){
+  if(y>=3&&n>=18&&h>=150) return 7;
+  if(y>=2&&n>=12&&h>=100) return 5;
+  if(y>=1&&n>=6&&h>=50) return 1;
+  return 0;
+}
+
+function calc(){
+  const age=+$('age').value, edu=$('edu').value, stem=$('stem').checked;
+  const tp=+$('topik').value, ki=+$('kiip').value, inc=+$('inc').value;
+  const pAge=agePts(age), pEdu=EDU[edu][stem?1:0], pKor=korPts(tp,ki), pInc=inc;
+  const vol=volPts(+$('vy').value,+$('vn').value,+$('vh').value);
+  const rawBon=(+$('dom').value)+(+$('top').value)+vol+(ki===5?10:0)+($('rec').checked?20:0)+($('war').checked?20:0);
+  const pBon=Math.min(40,rawBon);
+  const pDed=Math.min(70,(+$('imm').value)+(+$('crim').value));
+  const total=Math.max(0,pAge+pEdu+pKor+pInc+pBon-pDed);
+
+  $('pAge').textContent=pAge; $('pEdu').textContent=pEdu; $('pKor').textContent=pKor;
+  $('pInc').textContent=pInc; $('pBon').textContent=pBon; $('pDed').textContent=pDed?'−'+pDed:0;
+  $('tot').textContent=total; $('tot2').textContent=total;
+  $('barFill').style.width=(total/170*100)+'%';
+
+  const okE=$('e1').checked&&$('e2').checked&&$('e3').checked, disq=$('disq').checked;
+  const pass= total>=80 && !disq;
+  const v=$('verdict'); v.textContent=pass?t('ok'):t('no'); v.className='verdict '+(pass?'ok':'no');
+  $('gap').textContent= total===80 ? t('equal') : total>80 ? t('over',total-80) : t('under',80-total);
+
+  $('bd').innerHTML=[['bAge',pAge],['bEdu',pEdu],['bKor',pKor],['bInc',pInc],['bBon',pBon],['bDed',pDed?'−'+pDed:0]]
+    .map(r=>`<tr><td>${t(r[0])}</td><td>${r[1]}</td></tr>`).join('')+`<tr class="sum"><td>${t('bSum')}</td><td>${total}</td></tr>`;
+
+  const al=[]; if(disq) al.push(t('aDisq')); if(!okE) al.push(t('aElig')); if(rawBon>40) al.push(t('aCap',rawBon));
+  $('alert').innerHTML=al.map(s=>`<div>${s}</div>`).join('');
+
+  const tips=[];
+  if(ki<5){ const gain=(20-pKor)+Math.min(10,40-Math.min(40,rawBon)); if(gain>0) tips.push(t('tipKiip',gain)); }
+  if(tp<5 && ki<5 && pKor<20) tips.push(t('tipTopik',20-pKor));
+  if(vol<7) tips.push(t('tipVol'));
+  if(inc<40) tips.push(t('tipInc'));
+  $('tips').innerHTML=(tips.length?tips:[t('tipNone')]).map(s=>`<li>${s}</li>`).join('');
+}
+
+const DEF={age:28,edu:'ma',stem:false,topik:'4',kiip:'0',inc:'30',dom:'7',top:'0',vy:0,vn:0,vh:0,rec:false,war:false,imm:'0',crim:'0',disq:false,e1:false,e2:false,e3:false};
+function fill(o){ for(const k in o){ const el=$(k); if(el.type==='checkbox') el.checked=o[k]; else el.value=o[k]; } calc(); }
+$('rs').onclick=()=>fill(DEF);
+$('ex').onclick=()=>fill({...DEF,inc:'0',kiip:'5',vy:1,vn:8,vh:56,e1:true,e2:true,e3:true});
+
+document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',calc));
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+setLang(L);
+</script>{% endraw %}

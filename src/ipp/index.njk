@@ -18,6 +18,8 @@ permalink: "{{ langs.prefix[lang] }}/ipp/"
       <div><p class="eyebrow">{{ NB[0] }}</p><p>{{ NB[1] }}</p></div>
       <div class="btn-row"><a class="btn btn-primary" href="{{ '/ipp/companies/' | L(lang) }}">{{ NB[2] }} <span aria-hidden="true">›</span></a> <a class="btn btn-outline" href="{{ '/ipp/visa-guide/' | L(lang) }}">{{ NB[3] }} <span aria-hidden="true">›</span></a></div>
     </div>
+    {#- F-2-7 점수 모의계산 바로가기(2026. 12. 3.) #}
+    <p class="ipp-tool-link"><a href="{{ '/ipp/f-2-7/' | L(lang) }}">{{ {"ko": "F-2-7 점수 모의계산 — 국내 석사 유학생 거주자격(F-2-7) 점수를 직접 계산해 보세요", "en": "F-2-7 Points Simulator — estimate your points for the F-2-7 residence visa", "vi": "Tính điểm thử F-2-7 — tự tính điểm visa cư trú F-2-7"}[lang] }} <span aria-hidden="true">›</span></a></p>
     {%- if I.background %}
     <h2 class="group-title">{{ TI.background }}</h2>
     <p class="ipp-text">{{ I.background }}</p>

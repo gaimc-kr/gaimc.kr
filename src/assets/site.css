@@ -684,3 +684,6 @@ html.fm-open { overflow: hidden; }
 .vg-compare th[scope="row"] { white-space: nowrap; } @media (max-width: 600px) { .vg-compare th[scope="row"] { white-space: normal; } }
 /* 2027학년도 4학기제 안내(※ 주석 수준) */
 .notice-2027 { margin-top: 16px; padding: 12px 16px; border-left: 3px solid var(--dark-blue); background: var(--bg-sky); color: var(--text); font-size: .92rem; line-height: 1.6; border-radius: 4px; }
+/* 글로벌 IPP 도구 바로가기 한 줄(F-2-7 점수 모의계산) */
+.ipp-tool-link { margin: 14px 0 0; font-weight: 700; }
+.ipp-tool-link a { color: var(--blue); text-decoration: none; border-bottom: 1.5px solid currentColor; }
