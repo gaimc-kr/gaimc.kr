@@ -20,6 +20,7 @@ gallery:
   alt: "신청 서류를 하나씩 짚어 가며 설명"
   caption: "신청 서류를 하나씩 짚어 가며 설명"
 - image: /images/events/20261207_mentoring_04.jpg
+  full: true
   alt: "전체 안내에 참석한 학생과 교수진"
   caption: "전체 안내에 참석한 학생과 교수진"
 program:
@@ -57,6 +58,7 @@ en:
     alt: "Going through the application documents one by one"
     caption: "Going through the application documents one by one"
   - image: /images/events/20261207_mentoring_04.jpg
+    full: true
     alt: "Students and faculty at the group briefing"
     caption: "Students and faculty at the group briefing"
   program:
@@ -104,6 +106,7 @@ vi:
     alt: "Giải thích lần lượt từng loại hồ sơ cần nộp"
     caption: "Giải thích lần lượt từng loại hồ sơ cần nộp"
   - image: /images/events/20261207_mentoring_04.jpg
+    full: true
     alt: "Học viên và giảng viên tham dự buổi hướng dẫn chung"
     caption: "Học viên và giảng viên tham dự buổi hướng dẫn chung"
   program:

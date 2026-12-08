@@ -99,3 +99,4 @@
 ## 2026-12-08 구직활동 멘토링 사진 04 다시 자르기
 - 요청: 포스터 창 경유 교수님 요청. 마지막 사진이 갤러리 4:3 가운데 자르기로 빈 왼쪽 책상만 보임.
 - 처리: Drive 원본(1fJ-k4DDpEEY_LILMdE6vhzERXWtBhVe7, 1800×661)에서 오른쪽 기준 4:3(881×661)으로 다시 잘라 20261207_mentoring_04.jpg 교체. 국·영·베 공통, 캡션 유지. 참고안: 20261207_mentoring_04_B_crop.jpg.
+- 정정(같은 날): 교수님 최종 지시로 D안(20261207_mentoring_04_D_crop.jpg, 원본 x=760~끝, 1040×661)으로 다시 교체. 왼쪽은 잘라 내되 박양수·송선정 교수가 나오고 오른쪽 원장은 유지. 이 사진만 갤러리 4:3 자르기를 끄도록 항목에 `full: true`를 추가함(detail.njk에서 class g-full, CSS는 aspect-ratio:auto와 object-fit:contain).

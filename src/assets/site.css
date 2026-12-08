@@ -692,3 +692,4 @@ html.fm-open { overflow: hidden; }
 .crew-rows li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 12px 8px; border-bottom: 1px solid var(--line); line-height: 1.7; }
 .crew-rows strong { color: var(--dark-blue); }
 @media (max-width: 640px) { .crew-rows li { grid-template-columns: 1fr; gap: 2px; } }
+.gallery img.g-full { aspect-ratio: auto; object-fit: contain; }

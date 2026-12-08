@@ -73,7 +73,7 @@ eleventyComputed:
     {%- if loop.first or (g.group and g.group != d.gallery[loop.index0 - 1].group) %}
     {%- if not loop.first %}</ul>{% endif %}
     {%- if g.group %}<h3 class="gallery-day">{{ g.group }}</h3>{% endif %}<ul class="{{ gcls }}">
-    {%- endif %}<li>{% if g.caption %}<figure><img src="{{ g.image }}" alt="{{ g.alt }}" loading="lazy"><figcaption>{{ g.caption }}</figcaption></figure>{% else %}<img src="{{ g.image }}" alt="{{ g.alt }}" loading="lazy">{% endif %}</li>
+    {%- endif %}<li>{% if g.caption %}<figure><img src="{{ g.image }}" alt="{{ g.alt }}"{% if g.full %} class="g-full"{% endif %} loading="lazy"><figcaption>{{ g.caption }}</figcaption></figure>{% else %}<img src="{{ g.image }}" alt="{{ g.alt }}"{% if g.full %} class="g-full"{% endif %} loading="lazy">{% endif %}</li>
     {%- endfor %}</ul>
     {%- endif %}
     {%- if d.videos and d.videos.length %}
