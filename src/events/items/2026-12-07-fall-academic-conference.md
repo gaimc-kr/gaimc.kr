@@ -36,6 +36,7 @@ faculty: []
 partners: []
 memo: 2026. 12. 8. 학과장 요청(학술대회 포스터 작업 창 경유)으로 게시. 자료는 드라이브 「26년2학기_학술대회」 폴더의 화면용 16:9 이미지(v10)와 포스터 A3 PDF(v10). 교수진 진행안내(03_)는 내부용이라 게시하지 않음. 학생 국적·이름·얼굴 비게재. 12. 18. 세부 진행표(발표자·제목)는 명단 확정 후 program에 추가해 갱신 예정
 en:
+  cover: /images/events/20261218_conf_00_en.jpg
   title: '2026 AI Industry Expo Academic Conference (Fall 2026)'
   place: Classrooms (classroom sessions); Conference Hall, 12th floor, Sangsang Hall, Hansung University (final presentation)
   participants: Current students of the department (English and Korean tracks, by semester)
@@ -69,6 +70,7 @@ en:
 
     Dates and venues may change depending on department circumstances; please follow the department's official notices. Hosted by the Department of Global AI Business Consulting, Hansung University.
 vi:
+  cover: /images/events/20261218_conf_00_vi.jpg
   title: 'Hội thảo học thuật AI Industry Expo 2026 (học kỳ 2, 2026)'
   place: Các phòng học (phiên tại lớp); Hội trường hội nghị tầng 12, Tòa Sangsang, Đại học Hansung (buổi báo cáo tổng kết)
   participants: Sinh viên đang theo học của khoa (chương trình tiếng Anh và tiếng Hàn, theo học kỳ)
