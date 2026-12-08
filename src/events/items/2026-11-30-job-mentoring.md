@@ -4,8 +4,8 @@ title_en: 'Job-Search Mentoring for Graduating Students, Sessions 1 and 2'
 date: '2026-11-30'
 end_date: 2026-12-07
 place: 한성대학교 상상관(IB105·IB108호, 대강의실)
-participants: 5학기 졸업 예정 석사과정생(1차 55명, 2차 46명), 교수진·현장 전문가(2차 15명)
-summary: 졸업을 앞둔 베트남 5학기 석사과정생이 두 차례에 걸쳐 교수진·현장 전문가와 소그룹으로 만나 국내 취업 준비를 점검했다(1차 55명, 2차 46명).
+participants: 5학기 졸업 예정 석사과정생, 교수진·현장 전문가
+summary: 졸업을 앞둔 베트남 5학기 석사과정생이 두 차례에 걸쳐 교수진·현장 전문가와 소그룹으로 만나 국내 취업 준비를 점검했다.
 status: done
 cover: /images/events/20261207_mentoring_01.jpg
 cover_alt: "상상관 대강의실을 가득 채운 5학기 학생들"
@@ -24,9 +24,9 @@ gallery:
   caption: "전체 안내에 참석한 학생과 교수진"
 program:
 - time: "1차 11. 30.(월)"
-  text: "학생 55명 · 소그룹 멘토링(희망 직무·근무 지역·졸업 후 계획, 이력서·자기소개서 보완점)"
+  text: "소그룹 멘토링(희망 직무·근무 지역·졸업 후 계획, 이력서·자기소개서 보완점)"
 - time: "2차 12. 7.(월) 16:00–18:00"
-  text: "학생 46명 · 10개 소그룹 1:1 점검(상상관 IB105·IB108호, 일부 화상 연결)"
+  text: "10개 소그룹 1:1 점검(상상관 IB105·IB108호, 일부 화상 연결)"
 - time: "2차 이어서"
   text: "대강의실 전체 안내 — D-10(구직) 체류자격 신청 서류와 절차(정진택 원장)"
 speakers:
@@ -83,12 +83,12 @@ links:
 topics: []
 faculty: []
 partners: []
-memo: "2026. 12. 8. 학과장 게시 요청(홈페이지_게시요청_20261207_구직활동멘토링.md). 사진은 드라이브 활동 행사/20261207_구직활동멘토링 01~04(12. 7. 대강의실, 웹용 가공본), 05(소그룹)는 내부 보고용이라 제외. 학생 이름 비게재. 면접 동행 기업명 비게재(정효근 교수 요청). 참여 인원(55·46명)은 요청 문구대로 게재. 영·베 이름은 교수진 페이지 표기를 따름(박근국·배우인은 교수진 페이지 없음, 요청 표기). 베트남어 학과명은 사이트 기존 표기(Quản trị) 유지, 원어민 검수 권장"
+memo: "2026. 12. 8. 학과장 게시 요청(홈페이지_게시요청_20261207_구직활동멘토링.md). 사진은 드라이브 활동 행사/20261207_구직활동멘토링 01~04(12. 7. 대강의실, 웹용 가공본), 05(소그룹)는 내부 보고용이라 제외. 학생 이름 비게재. 면접 동행 기업명 비게재(정효근 교수 요청). 참여 인원은 학과장 지시(12. 8.)로 비게재. 영·베 이름은 교수진 페이지 표기를 따름(박근국·배우인은 교수진 페이지 없음, 요청 표기). 베트남어 학과명은 사이트 기존 표기(Quản trị) 유지, 원어민 검수 권장"
 en:
   title: 'Job-Search Mentoring for Graduating Students, Sessions 1 and 2 — Faculty and Industry Experts Join'
   place: Sangsang Hall, Hansung University (rooms IB105 and IB108, main lecture hall)
-  participants: Graduating fifth-semester master's students (55 in session 1, 46 in session 2); faculty and industry experts (15 in session 2)
-  summary: Graduating Vietnamese master's students met faculty and industry experts in small groups twice to check their job-search readiness in Korea (55 students in session 1, 46 in session 2).
+  participants: Graduating fifth-semester master's students; faculty and industry experts
+  summary: Graduating Vietnamese master's students met faculty and industry experts in small groups twice to check their job-search readiness in Korea.
   cover_alt: "Fifth-semester students filling the main lecture hall in Sangsang Hall"
   gallery:
   - image: /images/events/20261207_mentoring_01.jpg
@@ -105,9 +105,9 @@ en:
     caption: "Students and faculty at the group briefing"
   program:
   - time: "Session 1 · Mon 30 Nov"
-    text: "55 students · small-group mentoring (target jobs, work locations, post-graduation plans, résumé and cover-letter feedback)"
+    text: "Small-group mentoring (target jobs, work locations, post-graduation plans, résumé and cover-letter feedback)"
   - time: "Session 2 · Mon 7 Dec, 16:00–18:00"
-    text: "46 students · one-on-one checks in 10 small groups (rooms IB105 and IB108, Sangsang Hall; some mentors by video)"
+    text: "One-on-one checks in 10 small groups (rooms IB105 and IB108, Sangsang Hall; some mentors by video)"
   - time: "Session 2, continued"
     text: "Group briefing in the main lecture hall — D-10 (job seeking) visa documents and procedure (Dean Jung Jin-taek)"
   speakers:
@@ -164,9 +164,9 @@ en:
   body: |-
     The Department of Global AI Business Consulting held two job-search mentoring sessions for fifth-semester Vietnamese master's students preparing to graduate.
 
-    In the first session on November 30, 55 students took part. Faculty members and industry experts led small groups, listened to each student's target job, preferred work location and post-graduation plans, and pointed out what to improve in their résumés and cover letters.
+    In the first session on November 30, faculty members and industry experts led small groups, listened to each student's target job, preferred work location and post-graduation plans, and pointed out what to improve in their résumés and cover letters.
 
-    In the second session on December 7, 46 students followed up on the tasks set in the first session.
+    In the second session on December 7, students followed up on the tasks set in the first session.
 
     Students were divided into 10 small groups and met faculty members and industry experts in rooms IB105 and IB108. One-on-one, they reviewed their target jobs and work locations, their résumés and cover letters, and their visa timeline for job seeking (D-10) and employment (E-7) after graduation. Some mentors joined by video.
 
@@ -176,8 +176,8 @@ en:
 vi:
   title: 'Tư vấn tìm việc cho học viên sắp tốt nghiệp, lần 1 và lần 2 — giảng viên và chuyên gia cùng tham gia'
   place: Tòa Sangsang, Đại học Hansung (phòng IB105, IB108, giảng đường lớn)
-  participants: Học viên thạc sĩ học kỳ 5 sắp tốt nghiệp (lần 1 55 người, lần 2 46 người); giảng viên và chuyên gia (lần 2 15 người)
-  summary: Học viên thạc sĩ Việt Nam học kỳ 5 sắp tốt nghiệp hai lần gặp giảng viên và chuyên gia theo nhóm nhỏ để rà soát việc chuẩn bị tìm việc tại Hàn Quốc (lần 1 55 học viên, lần 2 46 học viên).
+  participants: Học viên thạc sĩ học kỳ 5 sắp tốt nghiệp; giảng viên và chuyên gia
+  summary: Học viên thạc sĩ Việt Nam học kỳ 5 sắp tốt nghiệp hai lần gặp giảng viên và chuyên gia theo nhóm nhỏ để rà soát việc chuẩn bị tìm việc tại Hàn Quốc.
   cover_alt: "Học viên học kỳ 5 kín giảng đường lớn Tòa Sangsang"
   gallery:
   - image: /images/events/20261207_mentoring_01.jpg
@@ -194,9 +194,9 @@ vi:
     caption: "Học viên và giảng viên tham dự buổi hướng dẫn chung"
   program:
   - time: "Lần 1 · Thứ Hai 30/11"
-    text: "55 học viên · tư vấn nhóm nhỏ (công việc, nơi làm việc mong muốn, kế hoạch sau tốt nghiệp, góp ý hồ sơ)"
+    text: "Tư vấn nhóm nhỏ (công việc, nơi làm việc mong muốn, kế hoạch sau tốt nghiệp, góp ý hồ sơ)"
   - time: "Lần 2 · Thứ Hai 7/12, 16:00–18:00"
-    text: "46 học viên · trao đổi 1:1 trong 10 nhóm nhỏ (phòng IB105, IB108, Tòa Sangsang; một số chuyên gia tham gia trực tuyến)"
+    text: "Trao đổi 1:1 trong 10 nhóm nhỏ (phòng IB105, IB108, Tòa Sangsang; một số chuyên gia tham gia trực tuyến)"
   - time: "Lần 2, tiếp theo"
     text: "Hướng dẫn chung tại giảng đường lớn — hồ sơ và thủ tục visa D-10 (Trưởng khoa Jung Jin-taek)"
   speakers:
@@ -253,9 +253,9 @@ vi:
   body: |-
     Khoa Tư vấn Quản trị AI Toàn cầu đã hai lần tổ chức buổi tư vấn tìm việc cho học viên thạc sĩ Việt Nam học kỳ 5 sắp tốt nghiệp.
 
-    Buổi thứ nhất ngày 30/11 có 55 học viên tham gia. Giảng viên và chuyên gia thực tế phụ trách từng nhóm nhỏ, lắng nghe công việc và nơi làm việc mong muốn, kế hoạch sau tốt nghiệp của từng học viên, đồng thời chỉ ra những điểm cần bổ sung trong sơ yếu lý lịch và thư giới thiệu bản thân.
+    Trong buổi thứ nhất ngày 30/11, giảng viên và chuyên gia thực tế phụ trách từng nhóm nhỏ, lắng nghe công việc và nơi làm việc mong muốn, kế hoạch sau tốt nghiệp của từng học viên, đồng thời chỉ ra những điểm cần bổ sung trong sơ yếu lý lịch và thư giới thiệu bản thân.
 
-    Buổi thứ hai ngày 7/12 có 46 học viên tham gia, tiếp tục kiểm tra các nhiệm vụ đã đặt ra ở buổi thứ nhất.
+    Trong buổi thứ hai ngày 7/12, học viên tiếp tục kiểm tra các nhiệm vụ đã đặt ra ở buổi thứ nhất.
 
     Học viên được chia thành 10 nhóm nhỏ, gặp giảng viên và chuyên gia thực tế tại phòng IB105 và IB108. Từng học viên được trao đổi trực tiếp về công việc và nơi làm việc mong muốn, sơ yếu lý lịch và thư giới thiệu bản thân, cũng như lộ trình visa tìm việc (D-10) và visa lao động (E-7) sau khi tốt nghiệp. Một số chuyên gia tham gia trực tuyến.
 
@@ -265,9 +265,9 @@ vi:
 ---
 글로벌AI경영컨설팅학과는 졸업을 앞둔 베트남 5학기 석사과정생을 대상으로 구직활동지원 멘토링을 두 차례 열었다.
 
-11월 30일 1차 멘토링에는 학생 55명이 참여했다. 교수진과 현장 전문가가 소그룹을 맡아 학생별 희망 직무와 근무 지역, 졸업 후 계획을 듣고 이력서·자기소개서에서 보완할 점을 짚었다.
+11월 30일 1차 멘토링에서는 교수진과 현장 전문가가 소그룹을 맡아 학생별 희망 직무와 근무 지역, 졸업 후 계획을 듣고 이력서·자기소개서에서 보완할 점을 짚었다.
 
-12월 7일 2차 멘토링에는 학생 46명이 참여해 1차에서 정한 과제를 이어서 점검했다.
+12월 7일 2차 멘토링에서는 1차에서 정한 과제를 이어서 점검했다.
 
 학생들은 10개 소그룹으로 나뉘어 상상관 IB105·IB108호에서 교수진과 산업 현장 전문가를 만났다. 희망 직무와 근무 지역, 이력서·자기소개서 준비 상태, 졸업 후 구직(D-10)·취업(E-7) 체류자격 일정을 1:1로 점검했다. 일부 멘토는 화상으로 연결해 참여했다.
 
