@@ -48,7 +48,7 @@ eleventyComputed:
     <ul class="check-list">{% for t in d.topics %}<li>{{ t }}</li>{% endfor %}</ul>
     {%- endif %}
     {%- if d.speakers and d.speakers.length %}
-    <h2 class="group-title">{{ E.speakers }}</h2>
+    <h2 class="group-title">{{ d.speakers_title or E.speakers }}</h2>
     <ul class="speaker-rows">
       {%- for s in d.speakers %}
       {%- set f = X.faculty | findBySlug(s.faculty) %}
