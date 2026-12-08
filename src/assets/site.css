@@ -687,3 +687,8 @@ html.fm-open { overflow: hidden; }
 /* 글로벌 IPP 도구 바로가기 한 줄(F-2-7 점수 모의계산) */
 .ipp-tool-link { margin: 14px 0 0; font-weight: 700; }
 .ipp-tool-link a { color: var(--blue); text-decoration: none; border-bottom: 1.5px solid currentColor; }
+/* 행사 글 '함께한 사람' 짧은 목록(회차별 한 줄) */
+.crew-rows { list-style: none; border-top: 2px solid var(--dark-blue); }
+.crew-rows li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 12px 8px; border-bottom: 1px solid var(--line); line-height: 1.7; }
+.crew-rows strong { color: var(--dark-blue); }
+@media (max-width: 640px) { .crew-rows li { grid-template-columns: 1fr; gap: 2px; } }

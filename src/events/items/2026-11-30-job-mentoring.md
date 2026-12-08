@@ -29,51 +29,6 @@ program:
   text: "10개 소그룹 1:1 점검(상상관 IB105·IB108호, 일부 화상 연결)"
 - time: "2차 이어서"
   text: "대강의실 전체 안내 — D-10(구직) 체류자격 신청 서류와 절차(정진택 원장)"
-speakers_title: 2차 멘토링(12. 7.)에 함께한 교수진·현장 전문가
-speakers:
-- name: "정진택"
-  faculty: jung-jintaek
-  topic: "원장 · D-10 신청 안내"
-- name: "박양수"
-  faculty: park-yangsoo
-  topic: "전임교수 · 총괄"
-- name: "권연재"
-  faculty: kwon-yeonjae
-  topic: "겸임교수 · 멘토"
-- name: "김내영"
-  faculty: kim-naeyoung
-  topic: "겸임교수 · 멘토"
-- name: "서승호"
-  faculty: seo-seungho
-  topic: "겸임교수 · 멘토"
-- name: "이재환"
-  faculty: lee-jaehwan
-  topic: "겸임교수 · 멘토"
-- name: "홍성숙"
-  faculty: hong-sungsuk
-  topic: "겸임교수 · 멘토"
-- name: "권민성"
-  faculty: kwon-minsung
-  topic: "특강 연사 · 멘토"
-- name: "김재권"
-  faculty: kim-jaekwon
-  topic: "특강 연사 · 멘토"
-- name: "박근국"
-  topic: "특강 연사 · 멘토"
-- name: "박종각"
-  faculty: park-jonggak
-  topic: "특강 연사 · 멘토"
-- name: "배우인"
-  topic: "특강 연사 · 멘토"
-- name: "송선정"
-  faculty: song-sunjung
-  topic: "특강 연사 · 멘토"
-- name: "이민우"
-  faculty: lee-minwoo
-  topic: "특강 연사 · 멘토"
-- name: "정효근"
-  faculty: jung-hyokeun
-  topic: "특강 연사 · 멘토"
 links:
 - label: "글로벌 IPP(교육→현장→취업)"
   url: /ipp/
@@ -111,51 +66,6 @@ en:
     text: "One-on-one checks in 10 small groups (rooms IB105 and IB108, Sangsang Hall; some mentors by video)"
   - time: "Session 2, continued"
     text: "Group briefing in the main lecture hall — D-10 (job seeking) visa documents and procedure (Dean Jung Jin-taek)"
-  speakers_title: Faculty and industry experts at session 2 (7 Dec)
-  speakers:
-  - name: "정진택"
-    faculty: jung-jintaek
-    topic: "Dean · D-10 briefing"
-  - name: "박양수"
-    faculty: park-yangsoo
-    topic: "Professor · coordinator"
-  - name: "권연재"
-    faculty: kwon-yeonjae
-    topic: "Adjunct professor · mentor"
-  - name: "김내영"
-    faculty: kim-naeyoung
-    topic: "Adjunct professor · mentor"
-  - name: "서승호"
-    faculty: seo-seungho
-    topic: "Adjunct professor · mentor"
-  - name: "이재환"
-    faculty: lee-jaehwan
-    topic: "Adjunct professor · mentor"
-  - name: "홍성숙"
-    faculty: hong-sungsuk
-    topic: "Adjunct professor · mentor"
-  - name: "권민성"
-    faculty: kwon-minsung
-    topic: "Guest expert · mentor"
-  - name: "김재권"
-    faculty: kim-jaekwon
-    topic: "Guest expert · mentor"
-  - name: "Park Geun-guk"
-    topic: "Guest expert · mentor"
-  - name: "박종각"
-    faculty: park-jonggak
-    topic: "Guest expert · mentor"
-  - name: "Bae U-in"
-    topic: "Guest expert · mentor"
-  - name: "송선정"
-    faculty: song-sunjung
-    topic: "Guest expert · mentor"
-  - name: "이민우"
-    faculty: lee-minwoo
-    topic: "Guest expert · mentor"
-  - name: "정효근"
-    faculty: jung-hyokeun
-    topic: "Guest expert · mentor"
   links:
   - label: "Global IPP (education, field, employment)"
     url: /ipp/
@@ -168,9 +78,9 @@ en:
 
     In the first session on November 30, faculty members and industry experts led small groups, listened to each student's target job, preferred work location and post-graduation plans, and pointed out what to improve in their résumés and cover letters.
 
-    Session 1 mentors were Dean Jung Jin-taek, Profs. Park Yang Soo, Kwon Yeon Jae, Kim Nae Young and Kim Jongman, and industry experts Heejung Yang and Jeon Young-dae.
+    Session 1 mentors included Dean Jung Jin-taek, Profs. Park Yang Soo, Kwon Yeon Jae, Kim Nae Young and Kim Jongman, and industry experts.
 
-    In the second session on December 7, students followed up on the tasks set in the first session.
+    In the second session on December 7, students followed up on the tasks set in the first session, joined by Dean Jung Jin-taek, Prof. Park Yang Soo, adjunct professors, guest speakers and industry experts.
 
     Students were divided into 10 small groups and met faculty members and industry experts in rooms IB105 and IB108. One-on-one, they reviewed their target jobs and work locations, their résumés and cover letters, and their visa timeline for job seeking (D-10) and employment (E-7) after graduation. Some mentors joined by video.
 
@@ -203,51 +113,6 @@ vi:
     text: "Trao đổi 1:1 trong 10 nhóm nhỏ (phòng IB105, IB108, Tòa Sangsang; một số chuyên gia tham gia trực tuyến)"
   - time: "Lần 2, tiếp theo"
     text: "Hướng dẫn chung tại giảng đường lớn — hồ sơ và thủ tục visa D-10 (Trưởng khoa Jung Jin-taek)"
-  speakers_title: Giảng viên và chuyên gia tham gia lần 2 (7/12)
-  speakers:
-  - name: "정진택"
-    faculty: jung-jintaek
-    topic: "Trưởng khoa · hướng dẫn D-10"
-  - name: "박양수"
-    faculty: park-yangsoo
-    topic: "Giáo sư · phụ trách chung"
-  - name: "권연재"
-    faculty: kwon-yeonjae
-    topic: "Giáo sư kiêm nhiệm · cố vấn"
-  - name: "김내영"
-    faculty: kim-naeyoung
-    topic: "Giáo sư kiêm nhiệm · cố vấn"
-  - name: "서승호"
-    faculty: seo-seungho
-    topic: "Giáo sư kiêm nhiệm · cố vấn"
-  - name: "이재환"
-    faculty: lee-jaehwan
-    topic: "Giáo sư kiêm nhiệm · cố vấn"
-  - name: "홍성숙"
-    faculty: hong-sungsuk
-    topic: "Giáo sư kiêm nhiệm · cố vấn"
-  - name: "권민성"
-    faculty: kwon-minsung
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "김재권"
-    faculty: kim-jaekwon
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "Park Geun-guk"
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "박종각"
-    faculty: park-jonggak
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "Bae U-in"
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "송선정"
-    faculty: song-sunjung
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "이민우"
-    faculty: lee-minwoo
-    topic: "Chuyên gia khách mời · cố vấn"
-  - name: "정효근"
-    faculty: jung-hyokeun
-    topic: "Chuyên gia khách mời · cố vấn"
   links:
   - label: "Global IPP (đào tạo → thực tế → việc làm)"
     url: /ipp/
@@ -260,9 +125,9 @@ vi:
 
     Trong buổi thứ nhất ngày 30/11, giảng viên và chuyên gia thực tế phụ trách từng nhóm nhỏ, lắng nghe công việc và nơi làm việc mong muốn, kế hoạch sau tốt nghiệp của từng học viên, đồng thời chỉ ra những điểm cần bổ sung trong sơ yếu lý lịch và thư giới thiệu bản thân.
 
-    Tham gia cố vấn lần 1 có Trưởng khoa Jung Jin-taek, các giáo sư Park Yang Soo, Kwon Yeon Jae, Kim Nae Young, Kim Jongman và chuyên gia thực tế Heejung Yang, Jeon Young-dae.
+    Tham gia cố vấn lần 1 có Trưởng khoa Jung Jin-taek, các giáo sư Park Yang Soo, Kwon Yeon Jae, Kim Nae Young, Kim Jongman cùng các chuyên gia thực tế.
 
-    Trong buổi thứ hai ngày 7/12, học viên tiếp tục kiểm tra các nhiệm vụ đã đặt ra ở buổi thứ nhất.
+    Trong buổi thứ hai ngày 7/12, học viên tiếp tục kiểm tra các nhiệm vụ đã đặt ra ở buổi thứ nhất. Tham gia lần 2 có Trưởng khoa Jung Jin-taek, giáo sư Park Yang Soo cùng các giáo sư kiêm nhiệm, diễn giả chuyên đề và chuyên gia thực tế.
 
     Học viên được chia thành 10 nhóm nhỏ, gặp giảng viên và chuyên gia thực tế tại phòng IB105 và IB108. Từng học viên được trao đổi trực tiếp về công việc và nơi làm việc mong muốn, sơ yếu lý lịch và thư giới thiệu bản thân, cũng như lộ trình visa tìm việc (D-10) và visa lao động (E-7) sau khi tốt nghiệp. Một số chuyên gia tham gia trực tuyến.
 
@@ -274,9 +139,9 @@ vi:
 
 11월 30일 1차 멘토링에서는 교수진과 현장 전문가가 소그룹을 맡아 학생별 희망 직무와 근무 지역, 졸업 후 계획을 듣고 이력서·자기소개서에서 보완할 점을 짚었다.
 
-1차에는 정진택 원장과 박양수·권연재·김내영·김종만 교수, 현장 전문가 양희정·전영대 님가 멘토로 함께했다.
+1차에는 정진택 원장과 박양수·권연재·김내영·김종만 교수, 현장 전문가 등이 멘토로 참여했다.
 
-12월 7일 2차 멘토링에서는 1차에서 정한 과제를 이어서 점검했다.
+12월 7일 2차 멘토링에서는 1차에서 정한 과제를 이어서 점검했다. 2차에는 정진택 원장과 박양수 교수를 비롯해 겸임교수, 특강 연사, 현장 전문가 등이 함께했다.
 
 학생들은 10개 소그룹으로 나뉘어 상상관 IB105·IB108호에서 교수진과 산업 현장 전문가를 만났다. 희망 직무와 근무 지역, 이력서·자기소개서 준비 상태, 졸업 후 구직(D-10)·취업(E-7) 체류자격 일정을 1:1로 점검했다. 일부 멘토는 화상으로 연결해 참여했다.
 

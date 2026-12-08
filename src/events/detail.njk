@@ -57,6 +57,15 @@ eleventyComputed:
       {%- endfor %}
     </ul>
     {%- endif %}
+    {#- 함께한 사람(간단 목록): crew_title, crew[{label, groups[{role, people[{name, faculty}]}]}] — 회차별로 짧게 #}
+    {%- if d.crew and d.crew.length %}
+    <h2 class="group-title">{{ d.crew_title }}</h2>
+    <ul class="crew-rows">
+      {%- for c in d.crew %}
+      <li><strong>{{ c.label }}</strong><span>{% for g in c.groups %}{% if not loop.first %} · {% endif %}{{ g.role }} {% for pp in g.people %}{% set f = X.faculty | findBySlug(pp.faculty) %}{% set nm = (f.data.name_en | replace(", ", " ") if (f and lang != "ko" and f.data.name_en) else pp.name) %}{% if not loop.first %}, {% endif %}{% if f and f.data.has_profile %}<a href="{{ f.url }}">{{ nm }}</a>{% else %}{{ nm }}{% endif %}{% endfor %}{% endfor %}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
     {%- if d.gallery and d.gallery.length %}
     <h2 class="group-title">{{ E.gallery }}</h2>
     {%- set gcls = "gallery" + (" gallery-captioned" if d.gallery[0].caption else "") %}
