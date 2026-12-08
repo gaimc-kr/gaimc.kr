@@ -11,6 +11,7 @@ cover: /images/events/20261207_mentoring_01.jpg
 cover_alt: "상상관 대강의실을 가득 채운 5학기 학생들"
 gallery:
 - image: /images/events/20261207_mentoring_01.jpg
+  full: true
   alt: "상상관 대강의실을 가득 채운 5학기 학생들"
   caption: "상상관 대강의실을 가득 채운 5학기 학생들"
 - image: /images/events/20261207_mentoring_02.jpg
@@ -49,6 +50,7 @@ en:
   cover_alt: "Fifth-semester students filling the main lecture hall in Sangsang Hall"
   gallery:
   - image: /images/events/20261207_mentoring_01.jpg
+    full: true
     alt: "Fifth-semester students filling the main lecture hall in Sangsang Hall"
     caption: "Fifth-semester students filling the main lecture hall in Sangsang Hall"
   - image: /images/events/20261207_mentoring_02.jpg
@@ -97,6 +99,7 @@ vi:
   cover_alt: "Học viên học kỳ 5 kín giảng đường lớn Tòa Sangsang"
   gallery:
   - image: /images/events/20261207_mentoring_01.jpg
+    full: true
     alt: "Học viên học kỳ 5 kín giảng đường lớn Tòa Sangsang"
     caption: "Học viên học kỳ 5 kín giảng đường lớn Tòa Sangsang"
   - image: /images/events/20261207_mentoring_02.jpg

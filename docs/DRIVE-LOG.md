@@ -100,3 +100,4 @@
 - 요청: 포스터 창 경유 교수님 요청. 마지막 사진이 갤러리 4:3 가운데 자르기로 빈 왼쪽 책상만 보임.
 - 처리: Drive 원본(1fJ-k4DDpEEY_LILMdE6vhzERXWtBhVe7, 1800×661)에서 오른쪽 기준 4:3(881×661)으로 다시 잘라 20261207_mentoring_04.jpg 교체. 국·영·베 공통, 캡션 유지. 참고안: 20261207_mentoring_04_B_crop.jpg.
 - 정정(같은 날): 교수님 최종 지시로 D안(20261207_mentoring_04_D_crop.jpg, 원본 x=760~끝, 1040×661)으로 다시 교체. 왼쪽은 잘라 내되 박양수·송선정 교수가 나오고 오른쪽 원장은 유지. 이 사진만 갤러리 4:3 자르기를 끄도록 항목에 `full: true`를 추가함(detail.njk에서 class g-full, CSS는 aspect-ratio:auto와 object-fit:contain).
+- 최종(같은 날): B·D안은 폐기. 교수님 최종 요청을 포스터 창이 전달함. ① 대표 사진 01은 20261207_mentoring_01_crop.jpg(1cuXJ1YvSKcysMadCFEXiSQyLlLcptjN6, 1350×479)로 교체. 본문 대표 이미지와 목록 카드에 함께 반영되고, 갤러리에서도 자르지 않고 전체 표시. ② 마지막 사진 04는 20261207_mentoring_04_crop_v2.jpg(1c5p6WzaiQPHmnah7Z_4lcL3NdzJBT10O, 1280×661)로 교체하고 전체 표시. 국·영·베 공통, 캡션 유지.
