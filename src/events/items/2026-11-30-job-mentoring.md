@@ -80,13 +80,13 @@ en:
 
     Session 1 mentors included Dean Jung Jin-taek, Profs. Park Yang Soo, Kwon Yeon Jae, Kim Nae Young and Kim Jongman, and industry experts.
 
-    In the second session on December 7, students followed up on the tasks set in the first session, joined by Dean Jung Jin-taek, Prof. Park Yang Soo, adjunct professors, guest speakers and industry experts.
+    In the second session on December 7, students followed up on the tasks set in the first session, joined by Dean Jung Jin-taek, Prof. Park Yang Soo, adjunct professors Kwon Yeon Jae, Kim Nae Young, Seo Seungho, Lee Jae Hwan and Hong Sung Suk, and guest speakers and industry experts.
 
     Students were divided into 10 small groups and met faculty members and industry experts in rooms IB105 and IB108. One-on-one, they reviewed their target jobs and work locations, their résumés and cover letters, and their visa timeline for job seeking (D-10) and employment (E-7) after graduation. Some mentors joined by video.
 
     All students then gathered in the main lecture hall, where Dean Jung Jin-taek personally briefed them on the D-10 (job seeking) visa application: the integrated application form, (expected) graduation certificate and transcript, job-search plan, alien registration card, proof of residence, fee and TOPIK certificate.
 
-    That afternoon, Prof. Jung Hyo-Keun also accompanied three students to a hiring interview at a mid-sized textile company. Under its Global IPP (education–field–employment) program, the department will keep supporting each student's job search through and after graduation.
+    On the afternoon of November 30, the day of the first session, Prof. Jung Hyo-Keun also accompanied three students to a hiring interview at a mid-sized textile company. Under its Global IPP (education–field–employment) program, the department will keep supporting each student's job search through and after graduation.
 vi:
   title: 'Tư vấn tìm việc cho học viên sắp tốt nghiệp, lần 1 và lần 2 — giảng viên và chuyên gia cùng tham gia'
   place: Tòa Sangsang, Đại học Hansung (phòng IB105, IB108, giảng đường lớn)
@@ -127,13 +127,13 @@ vi:
 
     Tham gia cố vấn lần 1 có Trưởng khoa Jung Jin-taek, các giáo sư Park Yang Soo, Kwon Yeon Jae, Kim Nae Young, Kim Jongman cùng các chuyên gia thực tế.
 
-    Trong buổi thứ hai ngày 7/12, học viên tiếp tục kiểm tra các nhiệm vụ đã đặt ra ở buổi thứ nhất. Tham gia lần 2 có Trưởng khoa Jung Jin-taek, giáo sư Park Yang Soo cùng các giáo sư kiêm nhiệm, diễn giả chuyên đề và chuyên gia thực tế.
+    Trong buổi thứ hai ngày 7/12, học viên tiếp tục kiểm tra các nhiệm vụ đã đặt ra ở buổi thứ nhất. Tham gia lần 2 có Trưởng khoa Jung Jin-taek, giáo sư Park Yang Soo, các giáo sư kiêm nhiệm Kwon Yeon Jae, Kim Nae Young, Seo Seungho, Lee Jae Hwan, Hong Sung Suk cùng các diễn giả chuyên đề và chuyên gia thực tế.
 
     Học viên được chia thành 10 nhóm nhỏ, gặp giảng viên và chuyên gia thực tế tại phòng IB105 và IB108. Từng học viên được trao đổi trực tiếp về công việc và nơi làm việc mong muốn, sơ yếu lý lịch và thư giới thiệu bản thân, cũng như lộ trình visa tìm việc (D-10) và visa lao động (E-7) sau khi tốt nghiệp. Một số chuyên gia tham gia trực tuyến.
 
     Sau đó, toàn bộ học viên tập trung tại giảng đường lớn, nơi Trưởng khoa Jung Jin-taek trực tiếp hướng dẫn hồ sơ xin visa D-10: đơn đăng ký tổng hợp, giấy chứng nhận tốt nghiệp (dự kiến) và bảng điểm, kế hoạch tìm việc, thẻ đăng ký người nước ngoài, giấy tờ chứng minh nơi ở, lệ phí và chứng chỉ TOPIK.
 
-    Cũng trong buổi chiều, giáo sư Jung Hyo-Keun đã cùng 3 học viên đến phỏng vấn tuyển dụng tại một doanh nghiệp vừa trong ngành dệt may. Theo chương trình Global IPP (đào tạo – thực tế – việc làm), Khoa sẽ tiếp tục hỗ trợ từng học viên tìm việc cho đến sau khi tốt nghiệp.
+    Chiều ngày 30/11, cùng ngày với buổi thứ nhất, giáo sư Jung Hyo-Keun đã cùng 3 học viên đến phỏng vấn tuyển dụng tại một doanh nghiệp vừa trong ngành dệt may. Theo chương trình Global IPP (đào tạo – thực tế – việc làm), Khoa sẽ tiếp tục hỗ trợ từng học viên tìm việc cho đến sau khi tốt nghiệp.
 ---
 글로벌AI경영컨설팅학과는 졸업을 앞둔 베트남 5학기 석사과정생을 대상으로 구직활동지원 멘토링을 두 차례 열었다.
 
@@ -141,10 +141,10 @@ vi:
 
 1차에는 정진택 원장과 박양수·권연재·김내영·김종만 교수, 현장 전문가 등이 멘토로 참여했다.
 
-12월 7일 2차 멘토링에서는 1차에서 정한 과제를 이어서 점검했다. 2차에는 정진택 원장과 박양수 교수를 비롯해 겸임교수, 특강 연사, 현장 전문가 등이 함께했다.
+12월 7일 2차 멘토링에서는 1차에서 정한 과제를 이어서 점검했다. 2차에는 정진택 원장과 박양수 교수, 권연재·김내영·서승호·이재환·홍성숙 겸임교수, 특강 연사와 현장 전문가 등이 함께했다.
 
 학생들은 10개 소그룹으로 나뉘어 상상관 IB105·IB108호에서 교수진과 산업 현장 전문가를 만났다. 희망 직무와 근무 지역, 이력서·자기소개서 준비 상태, 졸업 후 구직(D-10)·취업(E-7) 체류자격 일정을 1:1로 점검했다. 일부 멘토는 화상으로 연결해 참여했다.
 
 이어 대강의실에서 정진택 원장이 전체 학생에게 D-10(구직) 체류자격 신청 서류와 절차를 직접 안내했다. 통합신청서, 졸업(예정)·성적증명서, 구직활동계획서, 외국인등록증, 거주 확인 서류, 수수료, TOPIK 자격증 등 준비할 서류를 하나씩 짚었다.
 
-같은 날 오후에는 정효근 교수가 학생 3명과 함께 섬유 분야 중견기업의 채용 면접에 동행했다. 학과는 글로벌 IPP(교육-현장-취업) 과정에 따라 학생별 구직 활동을 졸업 후까지 이어서 지원한다.
+1차 멘토링이 열린 11월 30일 오후에는 정효근 교수가 학생 3명과 함께 섬유 분야 중견기업의 채용 면접에 동행했다. 학과는 글로벌 IPP(교육-현장-취업) 과정에 따라 학생별 구직 활동을 졸업 후까지 이어서 지원한다.
