@@ -32,7 +32,7 @@
   "tiers": [
    {
     "cls": "good",
-    "title": "추천 · 적극 도전 (12개)",
+    "title": "추천, 적극 도전 (12개)",
     "desc": "AI 경영, 글로벌 비즈니스, 컨설팅 석사 전공으로 직접 소명하기 가장 좋은 직종",
     "items": [
      "2815 경영 및 진단 전문가(컨설턴트) — 전공과 가장 잘 맞음",
@@ -54,14 +54,14 @@
     "title": "학부 전공과 융합하면 도전 가능",
     "desc": "학부 전공(공학, 인문 등)이나 기업의 특수성(AI 기술 도입 등)을 살려 고용 사유서로 엮을 수 있는 직종",
     "items": [
-     "2223 응용 소프트웨어 개발자 · 2224 웹 개발자",
-     "2222 시스템 소프트웨어 개발자 · 2232 네트워크시스템 개발자 · 2233 정보 보안 전문가",
-     "2341 전기공학 기술자 · 2342 전자공학 기술자 · 2351 기계공학 기술자 — 학부가 이공계일 때 적극 추천",
-     "1120 기업 고위임원(경력, 규모 충족 시) · 정보통신관련 관리자 · 1413 제품 생산관련 관리자(스마트 팩토리 운영 등)",
-     "S110 경제이익단체 고위임원 · 1390 기타 전문서비스 관리자 · 1512 운송관련 관리자",
-     "2122 사회과학 연구원 · 2691 교육관련 전문가",
-     "282 금융 및 보험 전문가 · 2835 행사 기획자",
-     "S2353 자동차·조선·비행기·철도차량공학 전문가 · 2364 산업안전 및 위험 전문가 · 2371 환경공학 기술자 — 화학, 공학 전공 필요"
+     "2223 응용 소프트웨어 개발자, 2224 웹 개발자",
+     "2222 시스템 소프트웨어 개발자, 2232 네트워크시스템 개발자, 2233 정보 보안 전문가",
+     "2341 전기공학 기술자, 2342 전자공학 기술자, 2351 기계공학 기술자 — 학부가 이공계일 때 적극 추천",
+     "1120 기업 고위임원(경력, 규모 충족 시), 정보통신관련 관리자, 1413 제품 생산관련 관리자(스마트 팩토리 운영 등)",
+     "S110 경제이익단체 고위임원, 1390 기타 전문서비스 관리자, 1512 운송관련 관리자",
+     "2122 사회과학 연구원, 2691 교육관련 전문가",
+     "282 금융 및 보험 전문가, 2835 행사 기획자",
+     "S2353 자동차·조선·비행기·철도차량공학 전문가, 2364 산업안전 및 위험 전문가, 2371 환경공학 기술자 — 화학, 공학 전공 필요"
     ]
    },
    {
@@ -69,14 +69,14 @@
     "title": "권하지 않는 직종",
     "desc": "전문 자격이 필요하거나, 경영 석사와 직무 연관성을 소명하기 어려운 직종",
     "items": [
-     "법률 전문가 · 특수기관 행정요원 — 사법시험, 로스쿨 필요",
+     "법률 전문가, 특수기관 행정요원 — 사법시험, 로스쿨 필요",
      "간호사 — 면허 필요",
-     "교육 관리자 · 대학 강사 · 기술강사 · 교사 — 임용, 강사 자격 필요",
+     "교육 관리자, 대학 강사, 기술강사, 교사 — 임용, 강사 자격 필요",
      "제도사 — 단순 도면 작업은 석사 전문성 소명이 어려움",
-     "보험·금융 관리자 · 건설·광업 관리자 · 농림·어업 관리자 · 숙박·여행·스포츠 관리자 · 음식서비스 관리자 — 내국인 대체 가능성",
-     "생명과학 · 자연과학 전문가 — 순수과학 연구 직종",
-     "컴퓨터 하드웨어 · 건축 · 토목 · 조경 · 도시교통 · 화학공학 · 금속재료 · 플랜트 · 로봇 · 가스에너지 · 섬유공학 — 전문 자격이나 석사급 전공 일치가 절대적",
-     "정부 및 공공 행정 · 여행상품 개발 · 아나운서 · 디자이너 · 영상 디자이너 — 소명이 거의 불가능"
+     "보험·금융 관리자, 건설·광업 관리자, 농림·어업 관리자, 숙박·여행·스포츠 관리자, 음식서비스 관리자 — 내국인 대체 가능성",
+     "생명과학, 자연과학 전문가 — 순수과학 연구 직종",
+     "컴퓨터 하드웨어, 건축, 토목, 조경, 도시교통, 화학공학, 금속재료, 플랜트, 로봇, 가스에너지, 섬유공학 — 전문 자격이나 석사급 전공 일치가 절대적",
+     "정부 및 공공 행정, 여행상품 개발, 아나운서, 디자이너, 영상 디자이너 — 소명이 거의 불가능"
     ]
    }
   ],
@@ -88,11 +88,11 @@
    },
    {
     "k": "베트남 학부 성적증명서",
-    "v": "아포스티유 필수 · 기술 관련 과목 강조"
+    "v": "아포스티유 필수, 기술 관련 과목 강조"
    },
    {
     "k": "현지 경력증명서",
-    "v": "해당자 · 아포스티유 · 기술, 실무 경력 소명"
+    "v": "해당자, 아포스티유, 기술, 실무 경력 소명"
    },
    {
     "k": "한국 대학원 졸업예정증명서, 학위수여예정증명서",
@@ -108,7 +108,7 @@
    },
    {
     "k": "융합형 고용사유서",
-    "v": "가장 중요 · 학부의 기술 기반과 석사의 AI 경영 지식이 어떻게 결합하는지 설명(행정사 작성)"
+    "v": "가장 중요, 학부의 기술 기반과 석사의 AI 경영 지식이 어떻게 결합하는지 설명(행정사 작성)"
    }
   ],
   "apo_title": "베트남 서류 아포스티유 절차",
@@ -248,14 +248,14 @@
     "title": "Possible when combined with your bachelor's major",
     "desc": "Can be argued in the employment reason by drawing on your bachelor's major (engineering, humanities, etc.) or the company's situation (e.g., adopting AI)",
     "items": [
-     "2223 Application software developer · 2224 Web developer",
-     "2222 System software developer · 2232 Network systems developer · 2233 Information security specialist",
-     "2341 Electrical engineer · 2342 Electronics engineer · 2351 Mechanical engineer — strongly recommended with an engineering bachelor's",
-     "1120 Senior executive (if experience and company size qualify) · IT manager · 1413 Production manager (e.g., smart factory operations)",
-     "S110 Senior officer of an economic association · 1390 Other professional services manager · 1512 Transport manager",
-     "2122 Social science researcher · 2691 Education specialist",
-     "282 Finance and insurance specialist · 2835 Event planner",
-     "S2353 Automotive, shipbuilding, aircraft and rail engineering specialist · 2364 Industrial safety specialist · 2371 Environmental engineer — chemistry or engineering major needed"
+     "2223 Application software developer, 2224 Web developer",
+     "2222 System software developer, 2232 Network systems developer, 2233 Information security specialist",
+     "2341 Electrical engineer, 2342 Electronics engineer, 2351 Mechanical engineer — strongly recommended with an engineering bachelor's",
+     "1120 Senior executive (if experience and company size qualify), IT manager, 1413 Production manager (e.g., smart factory operations)",
+     "S110 Senior officer of an economic association, 1390 Other professional services manager, 1512 Transport manager",
+     "2122 Social science researcher, 2691 Education specialist",
+     "282 Finance and insurance specialist, 2835 Event planner",
+     "S2353 Automotive, shipbuilding, aircraft and rail engineering specialist, 2364 Industrial safety specialist, 2371 Environmental engineer — chemistry or engineering major needed"
     ]
    },
    {
@@ -263,14 +263,14 @@
     "title": "Not recommended",
     "desc": "Require professional licences or are hard to link to a management master's",
     "items": [
-     "Legal professional · administrative staff of special agencies — bar exam or law school required",
+     "Legal professional, administrative staff of special agencies — bar exam or law school required",
      "Nurse — licence required",
-     "Education manager · university lecturer · technical instructor · teacher — teaching qualifications required",
+     "Education manager, university lecturer, technical instructor, teacher — teaching qualifications required",
      "Draughtsperson — simple drafting is hard to justify at master's level",
      "Insurance/finance, construction/mining, agriculture/fishery, hospitality/travel/sports and food service managers — could be filled by Korean workers",
-     "Life science · natural science specialists — pure science research",
+     "Life science, natural science specialists — pure science research",
      "Computer hardware, architecture, civil, landscape, urban transport, chemical, materials, plant, robotics, gas/energy and textile engineering — licences or a matching master's major are essential",
-     "Government administration · travel product developer · announcer · designer · video designer — almost impossible to justify"
+     "Government administration, travel product developer, announcer, designer, video designer — almost impossible to justify"
     ]
    }
   ],
@@ -282,11 +282,11 @@
    },
    {
     "k": "Vietnamese undergraduate transcript",
-    "v": "Apostille required · highlight technical courses"
+    "v": "Apostille required, highlight technical courses"
    },
    {
     "k": "Work experience certificate from home country",
-    "v": "If applicable · apostille · shows technical or practical experience"
+    "v": "If applicable, apostille, shows technical or practical experience"
    },
    {
     "k": "Korean expected-graduation or expected-degree certificate",
@@ -302,7 +302,7 @@
    },
    {
     "k": "Combined employment reason statement",
-    "v": "Most important · explains how your technical bachelor's background and AI management master's work together (written by an administrative agent)"
+    "v": "Most important, explains how your technical bachelor's background and AI management master's work together (written by an administrative agent)"
    }
   ],
   "apo_title": "Apostille procedure for Vietnamese documents",
@@ -442,14 +442,14 @@
     "title": "Có thể thử khi kết hợp chuyên ngành đại học",
     "desc": "Có thể lập luận trong bản giải trình lý do tuyển dụng dựa trên chuyên ngành đại học (kỹ thuật, nhân văn…) hoặc đặc thù doanh nghiệp (như ứng dụng AI)",
     "items": [
-     "2223 Lập trình viên phần mềm ứng dụng · 2224 Lập trình viên web",
-     "2222 Lập trình viên phần mềm hệ thống · 2232 Phát triển hệ thống mạng · 2233 Chuyên gia bảo mật thông tin",
-     "2341 Kỹ sư điện · 2342 Kỹ sư điện tử · 2351 Kỹ sư cơ khí — rất khuyến nghị nếu học đại học khối kỹ thuật",
-     "1120 Lãnh đạo cấp cao doanh nghiệp (nếu đủ kinh nghiệm và quy mô) · Quản lý CNTT · 1413 Quản lý sản xuất (như vận hành nhà máy thông minh)",
-     "S110 Lãnh đạo cấp cao hiệp hội kinh tế · 1390 Quản lý dịch vụ chuyên môn khác · 1512 Quản lý vận tải",
-     "2122 Nhà nghiên cứu khoa học xã hội · 2691 Chuyên gia giáo dục",
-     "282 Chuyên gia tài chính và bảo hiểm · 2835 Chuyên viên tổ chức sự kiện",
-     "S2353 Chuyên gia kỹ thuật ô tô, đóng tàu, máy bay, đường sắt · 2364 Chuyên gia an toàn công nghiệp · 2371 Kỹ sư môi trường — cần chuyên ngành hóa học hoặc kỹ thuật"
+     "2223 Lập trình viên phần mềm ứng dụng, 2224 Lập trình viên web",
+     "2222 Lập trình viên phần mềm hệ thống, 2232 Phát triển hệ thống mạng, 2233 Chuyên gia bảo mật thông tin",
+     "2341 Kỹ sư điện, 2342 Kỹ sư điện tử, 2351 Kỹ sư cơ khí — rất khuyến nghị nếu học đại học khối kỹ thuật",
+     "1120 Lãnh đạo cấp cao doanh nghiệp (nếu đủ kinh nghiệm và quy mô), Quản lý CNTT, 1413 Quản lý sản xuất (như vận hành nhà máy thông minh)",
+     "S110 Lãnh đạo cấp cao hiệp hội kinh tế, 1390 Quản lý dịch vụ chuyên môn khác, 1512 Quản lý vận tải",
+     "2122 Nhà nghiên cứu khoa học xã hội, 2691 Chuyên gia giáo dục",
+     "282 Chuyên gia tài chính và bảo hiểm, 2835 Chuyên viên tổ chức sự kiện",
+     "S2353 Chuyên gia kỹ thuật ô tô, đóng tàu, máy bay, đường sắt, 2364 Chuyên gia an toàn công nghiệp, 2371 Kỹ sư môi trường — cần chuyên ngành hóa học hoặc kỹ thuật"
     ]
    },
    {
@@ -457,14 +457,14 @@
     "title": "Không khuyến nghị",
     "desc": "Cần chứng chỉ hành nghề hoặc khó liên hệ với thạc sĩ quản trị",
     "items": [
-     "Chuyên gia pháp luật · nhân viên hành chính cơ quan đặc biệt — cần thi tư pháp hoặc trường luật",
+     "Chuyên gia pháp luật, nhân viên hành chính cơ quan đặc biệt — cần thi tư pháp hoặc trường luật",
      "Điều dưỡng — cần giấy phép hành nghề",
-     "Quản lý giáo dục · giảng viên đại học · giảng viên kỹ thuật · giáo viên — cần chứng chỉ giảng dạy",
+     "Quản lý giáo dục, giảng viên đại học, giảng viên kỹ thuật, giáo viên — cần chứng chỉ giảng dạy",
      "Họa viên kỹ thuật — vẽ đơn giản khó giải trình ở trình độ thạc sĩ",
      "Quản lý bảo hiểm/tài chính, xây dựng/khai khoáng, nông lâm ngư nghiệp, lưu trú/du lịch/thể thao, dịch vụ ăn uống — người Hàn có thể đảm nhận",
-     "Chuyên gia khoa học sự sống · khoa học tự nhiên — nghiên cứu khoa học thuần túy",
+     "Chuyên gia khoa học sự sống, khoa học tự nhiên — nghiên cứu khoa học thuần túy",
      "Phần cứng máy tính, kiến trúc, xây dựng dân dụng, cảnh quan, giao thông đô thị, hóa học, vật liệu, nhà máy, robot, khí–năng lượng, dệt — bắt buộc có chứng chỉ hoặc chuyên ngành thạc sĩ trùng khớp",
-     "Hành chính công · phát triển sản phẩm du lịch · phát thanh viên · nhà thiết kế · thiết kế video — gần như không thể giải trình"
+     "Hành chính công, phát triển sản phẩm du lịch, phát thanh viên, nhà thiết kế, thiết kế video — gần như không thể giải trình"
     ]
    }
   ],
@@ -476,11 +476,11 @@
    },
    {
     "k": "Bảng điểm đại học Việt Nam",
-    "v": "Bắt buộc apostille · nhấn mạnh các môn kỹ thuật"
+    "v": "Bắt buộc apostille, nhấn mạnh các môn kỹ thuật"
    },
    {
     "k": "Giấy xác nhận kinh nghiệm tại Việt Nam",
-    "v": "Nếu có · apostille · chứng minh kinh nghiệm kỹ thuật, thực tế"
+    "v": "Nếu có, apostille, chứng minh kinh nghiệm kỹ thuật, thực tế"
    },
    {
     "k": "Giấy chứng nhận sắp tốt nghiệp/sắp nhận bằng thạc sĩ tại Hàn Quốc",
@@ -496,7 +496,7 @@
    },
    {
     "k": "Bản giải trình lý do tuyển dụng kết hợp",
-    "v": "Quan trọng nhất · giải thích nền tảng kỹ thuật bậc đại học và kiến thức quản trị AI bậc thạc sĩ kết hợp thế nào (do hành chính sĩ soạn)"
+    "v": "Quan trọng nhất, giải thích nền tảng kỹ thuật bậc đại học và kiến thức quản trị AI bậc thạc sĩ kết hợp thế nào (do hành chính sĩ soạn)"
    }
   ],
   "apo_title": "Thủ tục apostille giấy tờ Việt Nam",

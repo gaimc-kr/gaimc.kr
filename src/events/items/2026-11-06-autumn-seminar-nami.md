@@ -68,23 +68,23 @@ gallery:
 - image: /images/events/20261106_nami_14.jpg
   alt: '「Industrial AI in Action」 표지: 2026 산업 AI EXPO 개요와 핵심 인사이트'
   caption: '「Industrial AI in Action」 표지: 2026 산업 AI EXPO 개요와 핵심 인사이트'
-  group: 발표 자료 · Akram SM
+  group: 발표 자료, Akram SM
 - image: /images/events/20261106_nami_15.jpg
   alt: Physical AI 섹션에서 배운 점
   caption: Physical AI 섹션에서 배운 점
-  group: 발표 자료 · Akram SM
+  group: 발표 자료, Akram SM
 - image: /images/events/20261106_nami_16.jpg
   alt: AI 물류 분야 정리
   caption: AI 물류 분야 정리
-  group: 발표 자료 · Akram SM
+  group: 발표 자료, Akram SM
 - image: /images/events/20261106_nami_17.jpg
   alt: 기업 네트워킹과 향후 협력 기회
   caption: 기업 네트워킹과 향후 협력 기회
-  group: 발표 자료 · Akram SM
+  group: 발표 자료, Akram SM
 - image: /images/events/20261106_nami_18.jpg
   alt: 엑스포 경험과 향후 계획
   caption: 엑스포 경험과 향후 계획
-  group: 발표 자료 · Akram SM
+  group: 발표 자료, Akram SM
 - image: /images/events/20261106_nami_19.jpg
   alt: 세미나실에서 「2026 추계 학술세미나」 현수막을 들고 함께한 인솔 교수진과 학생들
   caption: 세미나실에서 「2026 추계 학술세미나」 현수막을 들고 함께한 인솔 교수진과 학생들
@@ -235,23 +235,23 @@ en:
   - image: /images/events/20261106_nami_14.jpg
     alt: '“Industrial AI in Action”: Expo overview and key insights'
     caption: '“Industrial AI in Action”: Expo overview and key insights'
-    group: Slides · Akram SM
+    group: Slides, Akram SM
   - image: /images/events/20261106_nami_15.jpg
     alt: What we learned in the Physical AI section
     caption: What we learned in the Physical AI section
-    group: Slides · Akram SM
+    group: Slides, Akram SM
   - image: /images/events/20261106_nami_16.jpg
     alt: AI logistics
     caption: AI logistics
-    group: Slides · Akram SM
+    group: Slides, Akram SM
   - image: /images/events/20261106_nami_17.jpg
     alt: Corporate networking and future collaboration
     caption: Corporate networking and future collaboration
-    group: Slides · Akram SM
+    group: Slides, Akram SM
   - image: /images/events/20261106_nami_18.jpg
     alt: Our Expo journey and future plan
     caption: Our Expo journey and future plan
-    group: Slides · Akram SM
+    group: Slides, Akram SM
   - image: /images/events/20261106_nami_19.jpg
     alt: Faculty and students with the seminar banner in the hall
     caption: Faculty and students with the seminar banner in the hall
@@ -405,23 +405,23 @@ vi:
   - image: /images/events/20261106_nami_14.jpg
     alt: '“Industrial AI in Action”: Tổng quan triển lãm và những điểm chính'
     caption: '“Industrial AI in Action”: Tổng quan triển lãm và những điểm chính'
-    group: Bài trình bày · Akram SM
+    group: Bài trình bày, Akram SM
   - image: /images/events/20261106_nami_15.jpg
     alt: Những điều học được tại khu Physical AI
     caption: Những điều học được tại khu Physical AI
-    group: Bài trình bày · Akram SM
+    group: Bài trình bày, Akram SM
   - image: /images/events/20261106_nami_16.jpg
     alt: Lĩnh vực logistics AI
     caption: Lĩnh vực logistics AI
-    group: Bài trình bày · Akram SM
+    group: Bài trình bày, Akram SM
   - image: /images/events/20261106_nami_17.jpg
     alt: Kết nối doanh nghiệp và cơ hội hợp tác
     caption: Kết nối doanh nghiệp và cơ hội hợp tác
-    group: Bài trình bày · Akram SM
+    group: Bài trình bày, Akram SM
   - image: /images/events/20261106_nami_18.jpg
     alt: Hành trình tại triển lãm và kế hoạch tiếp theo
     caption: Hành trình tại triển lãm và kế hoạch tiếp theo
-    group: Bài trình bày · Akram SM
+    group: Bài trình bày, Akram SM
   - image: /images/events/20261106_nami_19.jpg
     alt: Giảng viên và sinh viên cùng băng rôn hội thảo tại hội trường
     caption: Giảng viên và sinh viên cùng băng rôn hội thảo tại hội trường

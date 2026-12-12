@@ -21,38 +21,38 @@ groups:
         files:
           - label: "Poster"
             file: /files/d2e7/d2e7-session-poster-ko-vi.pdf
-            info: PDF · 1 page · 199KB
+            info: PDF, 1 page, 199KB
           - label: "Session cover"
             file: /files/d2e7/d2e7-session-cover-ko-vi.pdf
-            info: PDF · 1 page · 142KB
+            info: PDF, 1 page, 142KB
           - label: "Job-matching guide (slides)"
             file: /files/d2e7/d2e7-session-guide-ko-vi.pdf
-            info: PDF · 15 pages · 529KB
+            info: PDF, 15 pages, 529KB
           - label: "Participating companies (Vietnamese)"
             file: /files/d2e7/d2e7-companies-vi.pdf
-            info: PDF · 1 page · 153KB
+            info: PDF, 1 page, 153KB
           - label: "Participating companies (Korean)"
             file: /files/d2e7/d2e7-companies-ko.pdf
-            info: PDF · 1 page · 173KB
+            info: PDF, 1 page, 173KB
       - lang_label: "Korean–English"
         lang: en
         cover: /images/resources/d2e7-ko-en.jpg
         files:
           - label: "Poster"
             file: /files/d2e7/d2e7-session-poster-ko-en.pdf
-            info: PDF · 1 page · 165KB
+            info: PDF, 1 page, 165KB
           - label: "Session cover"
             file: /files/d2e7/d2e7-session-cover-ko-en.pdf
-            info: PDF · 1 page · 141KB
+            info: PDF, 1 page, 141KB
           - label: "Job-matching guide (slides)"
             file: /files/d2e7/d2e7-session-guide-ko-en.pdf
-            info: PDF · 15 pages · 524KB
+            info: PDF, 15 pages, 524KB
           - label: "Participating companies (English)"
             file: /files/d2e7/d2e7-companies-en.pdf
-            info: PDF · 1 page · 101KB
+            info: PDF, 1 page, 101KB
           - label: "Participating companies (Korean)"
             file: /files/d2e7/d2e7-companies-ko.pdf
-            info: PDF · 1 page · 173KB
+            info: PDF, 1 page, 173KB
   - title: "Job application forms (résumé and cover letter)"
     text: "Standard résumé and cover-letter forms for applying through the department's job-matching program, as editable Word files and printable PDFs. Send your completed files to Prof. Park Yang Soo (parkys@hansung.ac.kr)."
     items:
@@ -62,32 +62,32 @@ groups:
         files:
           - label: "Résumé (Word)"
             file: /files/forms/gaimc-resume-ko-vi.docx
-            info: DOCX · 41KB
+            info: DOCX, 41KB
           - label: "Résumé (PDF)"
             file: /files/forms/gaimc-resume-ko-vi.pdf
-            info: PDF · 3 pages · 187KB
+            info: PDF, 3 pages, 187KB
           - label: "Cover letter (Word)"
             file: /files/forms/gaimc-cover-ko-vi.docx
-            info: DOCX · 38KB
+            info: DOCX, 38KB
           - label: "Cover letter (PDF)"
             file: /files/forms/gaimc-cover-ko-vi.pdf
-            info: PDF · 2 pages · 92KB
+            info: PDF, 2 pages, 92KB
       - lang_label: "English forms (for Bangladeshi students)"
         lang: en
         cover: /images/resources/forms-ko-en.jpg
         files:
           - label: "Résumé (Word)"
             file: /files/forms/gaimc-resume-ko-en.docx
-            info: DOCX · 33KB
+            info: DOCX, 33KB
           - label: "Résumé (PDF)"
             file: /files/forms/gaimc-resume-ko-en.pdf
-            info: PDF · 2 pages · 114KB
+            info: PDF, 2 pages, 114KB
           - label: "Cover letter (Word)"
             file: /files/forms/gaimc-cover-ko-en.docx
-            info: DOCX · 31KB
+            info: DOCX, 31KB
           - label: "Cover letter (PDF)"
             file: /files/forms/gaimc-cover-ko-en.pdf
-            info: PDF · 3 pages · 74KB
+            info: PDF, 3 pages, 74KB
   - title: "Work and visa guides for international students (PDF)"
     text: "Three guides to your residence path before and after graduation, from D-2 to E-7: ① the overall roadmap, ② an E-7-1 professional visa practical guide and ③ an F-2-R regional visa guide. Income thresholds vary by year and region, so check the latest notices before applying."
     items:
@@ -97,39 +97,39 @@ groups:
         files:
           - label: "① D-2 → E-7 roadmap"
             file: /files/guides/gaimc-visa-roadmap-ko.pdf
-            info: PDF · 10 pages · 230KB
+            info: PDF, 10 pages, 230KB
           - label: "② E-7-1 practical guide"
             file: /files/guides/gaimc-visa-e7-1-ko.pdf
-            info: PDF · 8 pages · 208KB
+            info: PDF, 8 pages, 208KB
           - label: "③ F-2-R regional visa guide"
             file: /files/guides/gaimc-visa-f-2-r-ko.pdf
-            info: PDF · 7 pages · 209KB
+            info: PDF, 7 pages, 209KB
       - lang_label: "Tiếng Việt (Vietnamese)"
         lang: vi
         cover: /images/resources/visa-guides-vi.jpg
         files:
           - label: "① D-2 → E-7 roadmap"
             file: /files/guides/gaimc-visa-roadmap-vi.pdf
-            info: PDF · 10 pages · 292KB
+            info: PDF, 10 pages, 292KB
           - label: "② E-7-1 practical guide"
             file: /files/guides/gaimc-visa-e7-1-vi.pdf
-            info: PDF · 8 pages · 218KB
+            info: PDF, 8 pages, 218KB
           - label: "③ F-2-R regional visa guide"
             file: /files/guides/gaimc-visa-f-2-r-vi.pdf
-            info: PDF · 7 pages · 256KB
+            info: PDF, 7 pages, 256KB
       - lang_label: "English"
         lang: en
         cover: /images/resources/visa-guides-en.jpg
         files:
           - label: "① D-2 → E-7 roadmap"
             file: /files/guides/gaimc-visa-roadmap-en.pdf
-            info: PDF · 10 pages · 167KB
+            info: PDF, 10 pages, 167KB
           - label: "② E-7-1 practical guide"
             file: /files/guides/gaimc-visa-e7-1-en.pdf
-            info: PDF · 8 pages · 133KB
+            info: PDF, 8 pages, 133KB
           - label: "③ F-2-R regional visa guide"
             file: /files/guides/gaimc-visa-f-2-r-en.pdf
-            info: PDF · 7 pages · 159KB
+            info: PDF, 7 pages, 159KB
   - title: Department promotional video
     type: video
     text: "The department's official promotional video, introducing Global AI Business Consulting in about one minute. Available in Korean, English and Vietnamese, it covers the department and its faculty, a curriculum built around AI consulting agent modules, industry field learning, cooperation with Hanoi University of Industry in Vietnam, student academic seminars and our growing student community. All activity scenes are photos from the department's own events. Watch it here or download it to share at admission sessions, events and on social media."
@@ -141,7 +141,7 @@ groups:
         files:
           - label: Download MP4
             file: /files/videos/gaimc-promo-ko.mp4
-            info: MP4 · 85 sec · 30.7 MB
+            info: MP4, 85 sec, 30.7 MB
       - lang_label: English
         lang: en
         cover: /images/resources/promo-en.jpg
@@ -149,7 +149,7 @@ groups:
         files:
           - label: Download MP4
             file: /files/videos/gaimc-promo-en.mp4
-            info: MP4 · 78 sec · 28.8 MB
+            info: MP4, 78 sec, 28.8 MB
       - lang_label: Tiếng Việt (Vietnamese)
         lang: vi
         cover: /images/resources/promo-vi.jpg
@@ -157,7 +157,7 @@ groups:
         files:
           - label: Download MP4
             file: /files/videos/gaimc-promo-vi.mp4
-            info: MP4 · 71 sec · 26.7 MB
+            info: MP4, 71 sec, 26.7 MB
   - title: Department shorts (vertical)
     type: video
     vertical: true
@@ -170,7 +170,7 @@ groups:
         files:
           - label: Download MP4
             file: /files/videos/gaimc-shorts-ko.mp4
-            info: MP4 · 30 sec · 8.2 MB
+            info: MP4, 30 sec, 8.2 MB
       - lang_label: English
         lang: en
         cover: /images/resources/shorts-en.jpg
@@ -178,7 +178,7 @@ groups:
         files:
           - label: Download MP4
             file: /files/videos/gaimc-shorts-en.mp4
-            info: MP4 · 30 sec · 8.2 MB
+            info: MP4, 30 sec, 8.2 MB
       - lang_label: Tiếng Việt (Vietnamese)
         lang: vi
         cover: /images/resources/shorts-vi.jpg
@@ -186,7 +186,7 @@ groups:
         files:
           - label: Download MP4
             file: /files/videos/gaimc-shorts-vi.mp4
-            info: MP4 · 30 sec · 8.2 MB
+            info: MP4, 30 sec, 8.2 MB
   - title: Department brochure
     text: A four-page brochure covering the department, curriculum, Global IPP, faculty and partners. Choose the A4 four-page version for reading on screen or sending by email, and the A3 double-sided version for printing (print both sides on A3 paper and fold in half).
     items:
@@ -196,27 +196,27 @@ groups:
         files:
           - label: A4 four-page (screen)
             file: /files/brochure/gaimc-brochure-ko-a4.pdf
-            info: PDF · 4 pages · 370 KB
+            info: PDF, 4 pages, 370 KB
           - label: A3 double-sided (print)
             file: /files/brochure/gaimc-brochure-ko-a3.pdf
-            info: PDF · 2 pages · 371 KB
+            info: PDF, 2 pages, 371 KB
       - lang_label: English
         lang: en
         cover: /images/resources/brochure-en.jpg
         files:
           - label: A4 four-page (screen)
             file: /files/brochure/gaimc-brochure-en-a4.pdf
-            info: PDF · 4 pages · 315 KB
+            info: PDF, 4 pages, 315 KB
           - label: A3 double-sided (print)
             file: /files/brochure/gaimc-brochure-en-a3.pdf
-            info: PDF · 2 pages · 315 KB
+            info: PDF, 2 pages, 315 KB
       - lang_label: Tiếng Việt (Vietnamese)
         lang: vi
         cover: /images/resources/brochure-vi.jpg
         files:
           - label: A4 four-page (screen)
             file: /files/brochure/gaimc-brochure-vi-a4.pdf
-            info: PDF · 4 pages · 332 KB
+            info: PDF, 4 pages, 332 KB
           - label: A3 double-sided (print)
             file: /files/brochure/gaimc-brochure-vi-a3.pdf
-            info: PDF · 2 pages · 332 KB
+            info: PDF, 2 pages, 332 KB

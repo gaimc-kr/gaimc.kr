@@ -158,7 +158,7 @@
    "press": "행사를 소개한 신문 기사입니다. 기사 제목을 누르면 원문으로 이동합니다."
   },
   "groups": {
-   "opening": "개막식 · 6. 24.",
+   "opening": "개막식, 6. 24.",
    "education": "AI 비즈니스 교육",
    "venue": "전시장"
   },
@@ -214,7 +214,7 @@
    "press": "News articles about the festival (in Korean). Select a headline to open the original article."
   },
   "groups": {
-   "opening": "Opening ceremony · Jun 24",
+   "opening": "Opening ceremony, Jun 24",
    "education": "AI business training",
    "venue": "Exhibition"
   },
@@ -270,7 +270,7 @@
    "press": "Các bài báo giới thiệu lễ hội (tiếng Hàn). Chọn tiêu đề để mở bài gốc."
   },
   "groups": {
-   "opening": "Lễ khai mạc · 24/6",
+   "opening": "Lễ khai mạc, 24/6",
    "education": "Đào tạo kinh doanh AI",
    "venue": "Triển lãm"
   },
@@ -302,75 +302,75 @@
  "videos": [
   {
    "yt": "EToy-tSeDxI",
-   "ko": "개회사 · 정진택 대학원장",
-   "en": "Opening address · Dean Jung Jin-taek",
-   "vi": "Diễn văn khai mạc · Viện trưởng Jung Jin-taek"
+   "ko": "개회사, 정진택 대학원장",
+   "en": "Opening address, Dean Jung Jin-taek",
+   "vi": "Diễn văn khai mạc, Viện trưởng Jung Jin-taek"
   },
   {
    "yt": "mgoV_vuQXjI",
-   "ko": "개회 선언 · 장인보 감독",
-   "en": "Opening declaration · Director Jang In-bo",
-   "vi": "Tuyên bố khai mạc · Đạo diễn Jang In-bo"
+   "ko": "개회 선언, 장인보 감독",
+   "en": "Opening declaration, Director Jang In-bo",
+   "vi": "Tuyên bố khai mạc, Đạo diễn Jang In-bo"
   },
   {
    "yt": "5EmIsITzQjo",
-   "ko": "축사 · 곽상언 국회의원",
-   "en": "Congratulatory speech · National Assembly member Kwak Sang-eon",
-   "vi": "Phát biểu chúc mừng · Nghị sĩ Kwak Sang-eon"
+   "ko": "축사, 곽상언 국회의원",
+   "en": "Congratulatory speech, National Assembly member Kwak Sang-eon",
+   "vi": "Phát biểu chúc mừng, Nghị sĩ Kwak Sang-eon"
   },
   {
    "yt": "dS74sjo0KE0",
-   "ko": "축사 · 이종철 서울출입국·외국인청장",
-   "en": "Congratulatory speech · Lee Jong-chul, Chief of the Seoul Immigration Service",
-   "vi": "Phát biểu chúc mừng · Ông Lee Jong-chul, Cục trưởng Cục Xuất nhập cảnh Seoul"
+   "ko": "축사, 이종철 서울출입국·외국인청장",
+   "en": "Congratulatory speech, Lee Jong-chul, Chief of the Seoul Immigration Service",
+   "vi": "Phát biểu chúc mừng, Ông Lee Jong-chul, Cục trưởng Cục Xuất nhập cảnh Seoul"
   },
   {
    "yt": "Y2VcOatIJjA",
-   "ko": "축사 · 노규성 한국AI융합기술인협회 회장",
-   "en": "Congratulatory speech · Roh Kyu-sung, President of the Korea AI Convergence Technology Association",
-   "vi": "Phát biểu chúc mừng · Ông Roh Kyu-sung, Chủ tịch Hiệp hội Kỹ thuật viên Hội tụ AI Hàn Quốc"
+   "ko": "축사, 노규성 한국AI융합기술인협회 회장",
+   "en": "Congratulatory speech, Roh Kyu-sung, President of the Korea AI Convergence Technology Association",
+   "vi": "Phát biểu chúc mừng, Ông Roh Kyu-sung, Chủ tịch Hiệp hội Kỹ thuật viên Hội tụ AI Hàn Quốc"
   },
   {
    "yt": "bFut_pr-TAI",
-   "ko": "축사 · 장인보 감독",
-   "en": "Congratulatory speech · Director Jang In-bo",
-   "vi": "Phát biểu chúc mừng · Đạo diễn Jang In-bo"
+   "ko": "축사, 장인보 감독",
+   "en": "Congratulatory speech, Director Jang In-bo",
+   "vi": "Phát biểu chúc mừng, Đạo diễn Jang In-bo"
   },
   {
    "yt": "MqXpXc00BcI",
-   "ko": "격려사 · 박연조 한국웹툰협회 부회장",
-   "en": "Words of encouragement · Park Yeon-jo, Vice President of the Korea Webtoon Association",
-   "vi": "Lời khích lệ · Bà Park Yeon-jo, Phó Chủ tịch Hiệp hội Webtoon Hàn Quốc"
+   "ko": "격려사, 박연조 한국웹툰협회 부회장",
+   "en": "Words of encouragement, Park Yeon-jo, Vice President of the Korea Webtoon Association",
+   "vi": "Lời khích lệ, Bà Park Yeon-jo, Phó Chủ tịch Hiệp hội Webtoon Hàn Quốc"
   },
   {
    "yt": "h5Zjm7vE0bw",
-   "ko": "격려사 · 최미정 한국라틴문화협회 회장",
-   "en": "Words of encouragement · Choi Mi-jung, President of the Korea Latin Culture Association",
-   "vi": "Lời khích lệ · Bà Choi Mi-jung, Chủ tịch Hiệp hội Văn hóa Latin Hàn Quốc"
+   "ko": "격려사, 최미정 한국라틴문화협회 회장",
+   "en": "Words of encouragement, Choi Mi-jung, President of the Korea Latin Culture Association",
+   "vi": "Lời khích lệ, Bà Choi Mi-jung, Chủ tịch Hiệp hội Văn hóa Latin Hàn Quốc"
   },
   {
    "yt": "Qv4LAvppq6w",
-   "ko": "전시 설명 · 정진택 대학원장",
-   "en": "Exhibition talk · Dean Jung Jin-taek",
-   "vi": "Giới thiệu triển lãm · Viện trưởng Jung Jin-taek"
+   "ko": "전시 설명, 정진택 대학원장",
+   "en": "Exhibition talk, Dean Jung Jin-taek",
+   "vi": "Giới thiệu triển lãm, Viện trưởng Jung Jin-taek"
   },
   {
    "yt": "6RIT9RnCBCc",
-   "ko": "AI 비즈니스 강의 · 박양수 교수",
-   "en": "AI business lecture · Prof. Park Yang-soo",
-   "vi": "Bài giảng kinh doanh AI · GS. Park Yang-soo"
+   "ko": "AI 비즈니스 강의, 박양수 교수",
+   "en": "AI business lecture, Prof. Park Yang-soo",
+   "vi": "Bài giảng kinh doanh AI, GS. Park Yang-soo"
   },
   {
    "yt": "kEylKowwaX4",
-   "ko": "시상 · 레반로이(최우수상)",
-   "en": "Award presentation · Le Van Loi (Excellence Award)",
-   "vi": "Trao giải · Le Van Loi (Giải Xuất sắc)"
+   "ko": "시상, 레반로이(최우수상)",
+   "en": "Award presentation, Le Van Loi (Excellence Award)",
+   "vi": "Trao giải, Le Van Loi (Giải Xuất sắc)"
   },
   {
    "yt": "aO2NnkOjCeQ",
-   "ko": "시상 · 트란티흐엉센(우수상)",
-   "en": "Award presentation · Tran Thi Huong Sen (Superior Award)",
-   "vi": "Trao giải · Tran Thi Huong Sen (Giải Ưu tú)"
+   "ko": "시상, 트란티흐엉센(우수상)",
+   "en": "Award presentation, Tran Thi Huong Sen (Superior Award)",
+   "vi": "Trao giải, Tran Thi Huong Sen (Giải Ưu tú)"
   }
  ],
  "ytEmbed": "https://www.youtube-nocookie.com/embed/{id}?autoplay=1&rel=0",
@@ -424,9 +424,9 @@
    "url": "/files/news/20260625_vietnamnews_clipping.pdf",
    "date": "2026-06",
    "outlet": {
-    "ko": "베트남뉴스(하노이 한인회) · PDF",
-    "en": "Vietnam News, Korean Association in Hanoi · PDF",
-    "vi": "Vietnam News, Hội người Hàn tại Hà Nội · PDF"
+    "ko": "베트남뉴스(하노이 한인회), PDF",
+    "en": "Vietnam News, Korean Association in Hanoi, PDF",
+    "vi": "Vietnam News, Hội người Hàn tại Hà Nội, PDF"
    },
    "headline": "한성대 글로벌 AI 경영컨설팅학과, 제1회 AI 아트 & 비즈니스 페스티벌 개막"
   }

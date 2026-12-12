@@ -64,9 +64,9 @@ en:
     alt: "Students and faculty at the group briefing"
     caption: "Students and faculty at the group briefing"
   program:
-  - time: "Session 1 · Mon 30 Nov"
+  - time: "Session 1, Mon 30 Nov"
     text: "Small-group mentoring (target jobs, work locations, post-graduation plans, résumé and cover-letter feedback)"
-  - time: "Session 2 · Mon 7 Dec, 16:00–18:00"
+  - time: "Session 2, Mon 7 Dec, 16:00–18:00"
     text: "One-on-one checks in 10 small groups (rooms IB105 and IB108, Sangsang Hall; some mentors by video)"
   - time: "Session 2, continued"
     text: "Group briefing in the main lecture hall — D-10 (job seeking) visa documents and procedure (Dean Jung Jin-taek)"
@@ -113,9 +113,9 @@ vi:
     alt: "Học viên và giảng viên tham dự buổi hướng dẫn chung"
     caption: "Học viên và giảng viên tham dự buổi hướng dẫn chung"
   program:
-  - time: "Lần 1 · Thứ Hai 30/11"
+  - time: "Lần 1, Thứ Hai 30/11"
     text: "Tư vấn nhóm nhỏ (công việc, nơi làm việc mong muốn, kế hoạch sau tốt nghiệp, góp ý hồ sơ)"
-  - time: "Lần 2 · Thứ Hai 7/12, 16:00–18:00"
+  - time: "Lần 2, Thứ Hai 7/12, 16:00–18:00"
     text: "Trao đổi 1:1 trong 10 nhóm nhỏ (phòng IB105, IB108, Tòa Sangsang; một số chuyên gia tham gia trực tuyến)"
   - time: "Lần 2, tiếp theo"
     text: "Hướng dẫn chung tại giảng đường lớn — hồ sơ và thủ tục visa D-10 (Trưởng khoa Jung Jin-taek)"

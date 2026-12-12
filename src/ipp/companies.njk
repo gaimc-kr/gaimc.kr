@@ -35,7 +35,7 @@ eleventyComputed:
           <span class="co-num" aria-hidden="true">{{ c.n }}</span>
           <div>
             <h2 class="co-name">{% if c.name %}{{ c.name }}{% else %}<span class="co-unnamed">{{ Lb.unnamed }}</span>{% endif %}</h2>
-            <p class="co-sub">{{ c.head }} · {{ Lb.prof }} {{ c.prof }}</p>
+            <p class="co-sub">{{ c.head }}, {{ Lb.prof }} {{ c.prof }}</p>
           </div>
         </div>
         {%- if c.facts %}

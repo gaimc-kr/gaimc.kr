@@ -13,51 +13,51 @@ gallery:
 - image: /images/events/20261124_jobs_01.jpg
   alt: "(주)동일전자에서 회사 관계자와 면접을 보는 학생들과 권연재 교수"
   caption: "(주)동일전자에서 회사 관계자와 면접을 보는 학생들과 권연재 교수"
-  group: "11. 24.(화) (주)동일전자 현장 면접 · 경기 용인"
+  group: "11. 24.(화) (주)동일전자 현장 면접, 경기 용인"
 - image: /images/events/20261124_jobs_02.jpg
   alt: "면접 뒤 시험, 개발 설비를 둘러보는 학생들"
   caption: "면접 뒤 시험, 개발 설비를 둘러보는 학생들"
-  group: "11. 24.(화) (주)동일전자 현장 면접 · 경기 용인"
+  group: "11. 24.(화) (주)동일전자 현장 면접, 경기 용인"
 - image: /images/events/20261124_jobs_03.jpg
   alt: "(주)동일전자 개발실에서 권연재 교수와 학생들"
   caption: "(주)동일전자 개발실에서 권연재 교수와 학생들"
-  group: "11. 24.(화) (주)동일전자 현장 면접 · 경기 용인"
+  group: "11. 24.(화) (주)동일전자 현장 면접, 경기 용인"
 - image: /images/events/20261124_jobs_04.jpg
   alt: "면접을 마치고 (주)동일전자 사옥 앞에서"
   caption: "면접을 마치고 (주)동일전자 사옥 앞에서"
-  group: "11. 24.(화) (주)동일전자 현장 면접 · 경기 용인"
+  group: "11. 24.(화) (주)동일전자 현장 면접, 경기 용인"
 - image: /images/events/20261124_jobs_05.jpg
   alt: "제조기업 회의실에서 회사 관계자와 면접을 보는 학생들"
   caption: "제조기업 회의실에서 회사 관계자와 면접을 보는 학생들"
-  group: "11. 23.(월) 제조기업 현장 면접 · 경기 화성"
+  group: "11. 23.(월) 제조기업 현장 면접, 경기 화성"
 - image: /images/events/20261124_jobs_06.jpg
   alt: "현장 면접에 함께 나선 김내영 교수와 학생들"
   caption: "현장 면접에 함께 나선 김내영 교수와 학생들"
-  group: "11. 23.(월) 제조기업 현장 면접 · 경기 화성"
+  group: "11. 23.(월) 제조기업 현장 면접, 경기 화성"
 - image: /images/events/20261124_jobs_07.jpg
   alt: "지원 학생들의 이력서와 자기소개서를 함께 검토하는 정효근 교수"
   caption: "지원 학생들의 이력서와 자기소개서를 함께 검토하는 정효근 교수"
-  group: "11. 23.(월) 이력서, 자기소개서 검토 · 교내"
+  group: "11. 23.(월) 이력서, 자기소개서 검토, 교내"
 - image: /images/events/20261124_jobs_08.jpg
   alt: "외국인 인재와 기업이 모인 박람회장"
   caption: "외국인 인재와 기업이 모인 박람회장"
-  group: "11. 18.(수) Seoul Global Job Fair 2026 · 서울 SETEC"
+  group: "11. 18.(수) Seoul Global Job Fair 2026, 서울 SETEC"
 - image: /images/events/20261124_jobs_09.jpg
   alt: "기업 부스 사이를 오가며 상담 기회를 찾는 참가자들"
   caption: "기업 부스 사이를 오가며 상담 기회를 찾는 참가자들"
-  group: "11. 18.(수) Seoul Global Job Fair 2026 · 서울 SETEC"
+  group: "11. 18.(수) Seoul Global Job Fair 2026, 서울 SETEC"
 - image: /images/events/20261124_jobs_10.jpg
   alt: "금융, 제조, 유통 등 분야별로 꾸려진 기업관"
   caption: "금융, 제조, 유통 등 분야별로 꾸려진 기업관"
-  group: "11. 18.(수) Seoul Global Job Fair 2026 · 서울 SETEC"
+  group: "11. 18.(수) Seoul Global Job Fair 2026, 서울 SETEC"
 - image: /images/events/20261124_jobs_11.jpg
   alt: "참가 기업 부스에서 현장 면접을 보는 학생"
   caption: "참가 기업 부스에서 현장 면접을 보는 학생"
-  group: "11. 18.(수) Seoul Global Job Fair 2026 · 서울 SETEC"
+  group: "11. 18.(수) Seoul Global Job Fair 2026, 서울 SETEC"
 - image: /images/events/20261124_jobs_12.jpg
   alt: "서류를 앞에 두고 기업 담당자와 면접을 이어 가는 학생"
   caption: "서류를 앞에 두고 기업 담당자와 면접을 이어 가는 학생"
-  group: "11. 18.(수) Seoul Global Job Fair 2026 · 서울 SETEC"
+  group: "11. 18.(수) Seoul Global Job Fair 2026, 서울 SETEC"
 program:
 - time: "11. 16."
   text: "D-2 → E-7 구직활동 설명회, 기업(군)별 담당 교수 배정과 학생 지원 접수"
@@ -97,51 +97,51 @@ en:
   - image: /images/events/20261124_jobs_01.jpg
     alt: "Students and Prof. Kwon Yeonjae in an interview with company staff at Dongil Electronics"
     caption: "Students and Prof. Kwon Yeonjae in an interview with company staff at Dongil Electronics"
-    group: "Tue 24 Nov · On-site interview at Dongil Electronics, Yongin"
+    group: "Tue 24 Nov, On-site interview at Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_02.jpg
     alt: "Students touring the test and development equipment after the interview"
     caption: "Students touring the test and development equipment after the interview"
-    group: "Tue 24 Nov · On-site interview at Dongil Electronics, Yongin"
+    group: "Tue 24 Nov, On-site interview at Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_03.jpg
     alt: "Prof. Kwon Yeonjae and students in the Dongil Electronics development room"
     caption: "Prof. Kwon Yeonjae and students in the Dongil Electronics development room"
-    group: "Tue 24 Nov · On-site interview at Dongil Electronics, Yongin"
+    group: "Tue 24 Nov, On-site interview at Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_04.jpg
     alt: "In front of Dongil Electronics after the interview"
     caption: "In front of Dongil Electronics after the interview"
-    group: "Tue 24 Nov · On-site interview at Dongil Electronics, Yongin"
+    group: "Tue 24 Nov, On-site interview at Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_05.jpg
     alt: "Students interviewing with company staff in a manufacturer’s meeting room"
     caption: "Students interviewing with company staff in a manufacturer’s meeting room"
-    group: "Mon 23 Nov · On-site interview at a manufacturer, Hwaseong"
+    group: "Mon 23 Nov, On-site interview at a manufacturer, Hwaseong"
   - image: /images/events/20261124_jobs_06.jpg
     alt: "Prof. Kim Nae Young with the students heading to the on-site interview"
     caption: "Prof. Kim Nae Young with the students heading to the on-site interview"
-    group: "Mon 23 Nov · On-site interview at a manufacturer, Hwaseong"
+    group: "Mon 23 Nov, On-site interview at a manufacturer, Hwaseong"
   - image: /images/events/20261124_jobs_07.jpg
     alt: "Prof. Jeong Hyo-geun reviewing applicants’ résumés and cover letters with them"
     caption: "Prof. Jeong Hyo-geun reviewing applicants’ résumés and cover letters with them"
-    group: "Mon 23 Nov · Résumé and cover-letter review, on campus"
+    group: "Mon 23 Nov, Résumé and cover-letter review, on campus"
   - image: /images/events/20261124_jobs_08.jpg
     alt: "The fair hall, bringing together international talent and employers"
     caption: "The fair hall, bringing together international talent and employers"
-    group: "Wed 18 Nov · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Wed 18 Nov, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_09.jpg
     alt: "Visitors moving between company booths in search of consultations"
     caption: "Visitors moving between company booths in search of consultations"
-    group: "Wed 18 Nov · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Wed 18 Nov, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_10.jpg
     alt: "Company zones organised by sector, including finance, manufacturing and retail"
     caption: "Company zones organised by sector, including finance, manufacturing and retail"
-    group: "Wed 18 Nov · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Wed 18 Nov, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_11.jpg
     alt: "A student in an on-the-spot interview at a company booth"
     caption: "A student in an on-the-spot interview at a company booth"
-    group: "Wed 18 Nov · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Wed 18 Nov, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_12.jpg
     alt: "A student interviewing with a company representative over her documents"
     caption: "A student interviewing with a company representative over her documents"
-    group: "Wed 18 Nov · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Wed 18 Nov, Seoul Global Job Fair 2026, SETEC, Seoul"
   program:
   - time: "16 Nov"
     text: "D-2 → E-7 job search session; a faculty lead assigned to each company group and student applications collected"
@@ -186,51 +186,51 @@ vi:
   - image: /images/events/20261124_jobs_01.jpg
     alt: "Sinh viên và GS. Kwon Yeonjae phỏng vấn với đại diện công ty tại Dongil Electronics"
     caption: "Sinh viên và GS. Kwon Yeonjae phỏng vấn với đại diện công ty tại Dongil Electronics"
-    group: "Thứ Ba 24/11 · Phỏng vấn tại Dongil Electronics, Yongin"
+    group: "Thứ Ba 24/11, Phỏng vấn tại Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_02.jpg
     alt: "Sinh viên tham quan thiết bị thử nghiệm và phát triển sau buổi phỏng vấn"
     caption: "Sinh viên tham quan thiết bị thử nghiệm và phát triển sau buổi phỏng vấn"
-    group: "Thứ Ba 24/11 · Phỏng vấn tại Dongil Electronics, Yongin"
+    group: "Thứ Ba 24/11, Phỏng vấn tại Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_03.jpg
     alt: "GS. Kwon Yeonjae và sinh viên tại phòng phát triển của Dongil Electronics"
     caption: "GS. Kwon Yeonjae và sinh viên tại phòng phát triển của Dongil Electronics"
-    group: "Thứ Ba 24/11 · Phỏng vấn tại Dongil Electronics, Yongin"
+    group: "Thứ Ba 24/11, Phỏng vấn tại Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_04.jpg
     alt: "Trước trụ sở Dongil Electronics sau buổi phỏng vấn"
     caption: "Trước trụ sở Dongil Electronics sau buổi phỏng vấn"
-    group: "Thứ Ba 24/11 · Phỏng vấn tại Dongil Electronics, Yongin"
+    group: "Thứ Ba 24/11, Phỏng vấn tại Dongil Electronics, Yongin"
   - image: /images/events/20261124_jobs_05.jpg
     alt: "Sinh viên phỏng vấn với đại diện công ty tại phòng họp của doanh nghiệp sản xuất"
     caption: "Sinh viên phỏng vấn với đại diện công ty tại phòng họp của doanh nghiệp sản xuất"
-    group: "Thứ Hai 23/11 · Phỏng vấn tại một doanh nghiệp sản xuất, Hwaseong"
+    group: "Thứ Hai 23/11, Phỏng vấn tại một doanh nghiệp sản xuất, Hwaseong"
   - image: /images/events/20261124_jobs_06.jpg
     alt: "GS. Kim Nae Young cùng sinh viên lên đường đi phỏng vấn"
     caption: "GS. Kim Nae Young cùng sinh viên lên đường đi phỏng vấn"
-    group: "Thứ Hai 23/11 · Phỏng vấn tại một doanh nghiệp sản xuất, Hwaseong"
+    group: "Thứ Hai 23/11, Phỏng vấn tại một doanh nghiệp sản xuất, Hwaseong"
   - image: /images/events/20261124_jobs_07.jpg
     alt: "GS. Jeong Hyo-geun cùng sinh viên rà soát sơ yếu lý lịch và thư giới thiệu"
     caption: "GS. Jeong Hyo-geun cùng sinh viên rà soát sơ yếu lý lịch và thư giới thiệu"
-    group: "Thứ Hai 23/11 · Góp ý sơ yếu lý lịch và thư giới thiệu, tại trường"
+    group: "Thứ Hai 23/11, Góp ý sơ yếu lý lịch và thư giới thiệu, tại trường"
   - image: /images/events/20261124_jobs_08.jpg
     alt: "Hội trường hội chợ, nơi gặp gỡ giữa nhân tài nước ngoài và doanh nghiệp"
     caption: "Hội trường hội chợ, nơi gặp gỡ giữa nhân tài nước ngoài và doanh nghiệp"
-    group: "Thứ Tư 18/11 · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Thứ Tư 18/11, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_09.jpg
     alt: "Người tham dự di chuyển giữa các gian hàng để tìm cơ hội tư vấn"
     caption: "Người tham dự di chuyển giữa các gian hàng để tìm cơ hội tư vấn"
-    group: "Thứ Tư 18/11 · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Thứ Tư 18/11, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_10.jpg
     alt: "Các khu doanh nghiệp theo lĩnh vực: tài chính, sản xuất, phân phối…"
     caption: "Các khu doanh nghiệp theo lĩnh vực: tài chính, sản xuất, phân phối…"
-    group: "Thứ Tư 18/11 · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Thứ Tư 18/11, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_11.jpg
     alt: "Sinh viên phỏng vấn trực tiếp tại gian hàng doanh nghiệp"
     caption: "Sinh viên phỏng vấn trực tiếp tại gian hàng doanh nghiệp"
-    group: "Thứ Tư 18/11 · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Thứ Tư 18/11, Seoul Global Job Fair 2026, SETEC, Seoul"
   - image: /images/events/20261124_jobs_12.jpg
     alt: "Sinh viên phỏng vấn với đại diện doanh nghiệp bên hồ sơ của mình"
     caption: "Sinh viên phỏng vấn với đại diện doanh nghiệp bên hồ sơ của mình"
-    group: "Thứ Tư 18/11 · Seoul Global Job Fair 2026, SETEC, Seoul"
+    group: "Thứ Tư 18/11, Seoul Global Job Fair 2026, SETEC, Seoul"
   program:
   - time: "16/11"
     text: "Buổi giới thiệu tìm việc D-2 → E-7; phân công giảng viên phụ trách từng nhóm doanh nghiệp và nhận đăng ký của sinh viên"

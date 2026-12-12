@@ -5,10 +5,10 @@
       <p class="footer-dept">{{ S.graduate_school }} {{ S.name }}{% if lang != "en" %}<br><span lang="en">{{ S.name_en }}</span>{% endif %}</p>
     </div>
     <div class="footer-info">
-      <p>{{ S.contact.address }} · {{ T.footer.office }} {{ S.contact.office }}</p>
+      <p>{{ S.contact.address }}, {{ T.footer.office }} {{ S.contact.office }}</p>
       <p>{{ T.footer.gradOffice }} <a href="tel:{{ S.contact.grad_office_phone | replace('-', '') }}">{{ S.contact.grad_office_phone }}</a>
-        {%- if S.contact.dept_phone %} · {{ T.footer.dept }} <a href="tel:{{ S.contact.dept_phone | replace('-', '') }}">{{ S.contact.dept_phone }}</a>{% endif %}
-        {%- if S.contact.dept_email %} · <a href="mailto:{{ S.contact.dept_email }}">{{ S.contact.dept_email }}</a>{% endif %}</p>
+        {%- if S.contact.dept_phone %}, {{ T.footer.dept }} <a href="tel:{{ S.contact.dept_phone | replace('-', '') }}">{{ S.contact.dept_phone }}</a>{% endif %}
+        {%- if S.contact.dept_email %}, <a href="mailto:{{ S.contact.dept_email }}">{{ S.contact.dept_email }}</a>{% endif %}</p>
       <p class="footer-disclaimer">{{ S.disclaimer }}</p>
     </div>
     <ul class="footer-links">
@@ -21,6 +21,6 @@
   <div class="container footer-copy">
     <a class="footer-privacy" href="{{ S.links.privacy }}" target="_blank" rel="noopener">{{ T.footer.privacy }}<span class="sr-only">{{ T.newWin }}</span></a>
     <a href="{{ S.links.email_policy }}" target="_blank" rel="noopener">{{ T.footer.emailPolicy }}<span class="sr-only">{{ T.newWin }}</span></a>
-    <span>© {{ build.year }} Hansung University · {{ S.name_en }}</span>
+    <span>© {{ build.year }} Hansung University, {{ S.name_en }}</span>
   </div>
 </footer>

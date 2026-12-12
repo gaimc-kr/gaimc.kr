@@ -62,7 +62,7 @@ eleventyComputed:
     <h2 class="group-title">{{ d.crew_title }}</h2>
     <ul class="crew-rows">
       {%- for c in d.crew %}
-      <li><strong>{{ c.label }}</strong><span>{% for g in c.groups %}{% if not loop.first %} · {% endif %}{{ g.role }} {% for pp in g.people %}{% set f = X.faculty | findBySlug(pp.faculty) %}{% set nm = (f.data.name_en | replace(", ", " ") if (f and lang != "ko" and f.data.name_en) else pp.name) %}{% if not loop.first %}, {% endif %}{% if f and f.data.has_profile %}<a href="{{ f.url }}">{{ nm }}</a>{% else %}{{ nm }}{% endif %}{% endfor %}{% endfor %}</span></li>
+      <li><strong>{{ c.label }}</strong><span>{% for g in c.groups %}{% if not loop.first %}, {% endif %}{{ g.role }} {% for pp in g.people %}{% set f = X.faculty | findBySlug(pp.faculty) %}{% set nm = (f.data.name_en | replace(", ", " ") if (f and lang != "ko" and f.data.name_en) else pp.name) %}{% if not loop.first %}, {% endif %}{% if f and f.data.has_profile %}<a href="{{ f.url }}">{{ nm }}</a>{% else %}{{ nm }}{% endif %}{% endfor %}{% endfor %}</span></li>
       {%- endfor %}
     </ul>
     {%- endif %}

@@ -155,7 +155,7 @@
       fFrame.querySelector("iframe").title = b.getAttribute("aria-label");
       var name = card.querySelector(".fest-name"), title = card.querySelector(".fest-title");
       var code = card.querySelector(".fest-code");
-      fText.textContent = (code ? code.textContent + " · " : "") + (name ? name.textContent.replace(/\s+/g, " ").trim() + " — " : "") + (title ? title.textContent : "");
+      fText.textContent = (code ? code.textContent + ", " : "") + (name ? name.textContent.replace(/\s+/g, " ").trim() + " — " : "") + (title ? title.textContent : "");
       fLink.href = "https://www.youtube.com/watch?v=" + id;
       fLink.textContent = FD.open + " ↗";
     };

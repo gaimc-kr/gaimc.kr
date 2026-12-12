@@ -12,19 +12,19 @@ gallery:
 - image: /images/events/20260306_fbarrival_01.jpg
   alt: 공항에서 「한국에 오신 것을 환영합니다」 현수막을 든 신입생들
   caption: 공항에서 「한국에 오신 것을 환영합니다」 현수막을 든 신입생들
-  group: 입국 · 3. 6.
+  group: 입국, 3. 6.
 - image: /images/events/20260306_fbarrival_02.jpg
   alt: 입국한 신입생 단체사진
   caption: 입국한 신입생 단체사진
-  group: 입국 · 3. 6.
+  group: 입국, 3. 6.
 - image: /images/events/20260306_fbarrival_03.jpg
   alt: 공항에 도착한 신입생들
   caption: 공항에 도착한 신입생들
-  group: 입국 · 3. 6.
+  group: 입국, 3. 6.
 - image: /images/events/20260306_fbarrival_04.jpg
   alt: 입국 수속을 마친 신입생들
   caption: 입국 수속을 마친 신입생들
-  group: 입국 · 3. 6.
+  group: 입국, 3. 6.
 - image: /images/events/20260306_fbarrival_00.jpg
   alt: 입학을 맞아 학교에서 찍은 4기 단체사진
   caption: 입학을 맞아 학교에서 찍은 4기 단체사진
@@ -56,19 +56,19 @@ en:
   - image: /images/events/20260306_fbarrival_01.jpg
     alt: New students at the airport with a welcome banner
     caption: New students at the airport with a welcome banner
-    group: Arrival · Mar 6
+    group: Arrival, Mar 6
   - image: /images/events/20260306_fbarrival_02.jpg
     alt: Group photo after arrival
     caption: Group photo after arrival
-    group: Arrival · Mar 6
+    group: Arrival, Mar 6
   - image: /images/events/20260306_fbarrival_03.jpg
     alt: New students arriving at the airport
     caption: New students arriving at the airport
-    group: Arrival · Mar 6
+    group: Arrival, Mar 6
   - image: /images/events/20260306_fbarrival_04.jpg
     alt: After arrival procedures
     caption: After arrival procedures
-    group: Arrival · Mar 6
+    group: Arrival, Mar 6
   - image: /images/events/20260306_fbarrival_00.jpg
     alt: Cohort 4 group photo on campus
     caption: Cohort 4 group photo on campus
@@ -99,19 +99,19 @@ vi:
   - image: /images/events/20260306_fbarrival_01.jpg
     alt: Tân sinh viên tại sân bay với băng rôn chào mừng
     caption: Tân sinh viên tại sân bay với băng rôn chào mừng
-    group: Nhập cảnh · 06/3
+    group: Nhập cảnh, 06/3
   - image: /images/events/20260306_fbarrival_02.jpg
     alt: Ảnh tập thể sau khi nhập cảnh
     caption: Ảnh tập thể sau khi nhập cảnh
-    group: Nhập cảnh · 06/3
+    group: Nhập cảnh, 06/3
   - image: /images/events/20260306_fbarrival_03.jpg
     alt: Tân sinh viên đến sân bay
     caption: Tân sinh viên đến sân bay
-    group: Nhập cảnh · 06/3
+    group: Nhập cảnh, 06/3
   - image: /images/events/20260306_fbarrival_04.jpg
     alt: Sau khi hoàn tất thủ tục nhập cảnh
     caption: Sau khi hoàn tất thủ tục nhập cảnh
-    group: Nhập cảnh · 06/3
+    group: Nhập cảnh, 06/3
   - image: /images/events/20260306_fbarrival_00.jpg
     alt: Ảnh tập thể khóa 4 tại trường
     caption: Ảnh tập thể khóa 4 tại trường

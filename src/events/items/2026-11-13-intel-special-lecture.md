@@ -10,75 +10,75 @@ cover: /images/events/20261113_intel_v00.jpg
 cover_alt: 학생들로 가득 찬 강의실에서 강연하는 정태욱 전무
 gallery:
 - image: /images/events/20261113_intel_v00.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 학생들로 가득 찬 강의실에서 강연하는 정태욱 전무
   caption: 학생들로 가득 찬 강의실에서 강연하는 정태욱 전무
 - image: /images/events/20261113_intel_v01.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 특강이 열린 미래관 B104호
   caption: 특강이 열린 미래관 B104호
 - image: /images/events/20261113_intel_v02.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 강연에 집중하는 학생들
   caption: 강연에 집중하는 학생들
 - image: /images/events/20261113_intel_v03.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: ENIAC에서 최신 GPU까지, 컴퓨팅 81년의 발전을 설명하는 모습
   caption: ENIAC에서 최신 GPU까지, 컴퓨팅 81년의 발전을 설명하는 모습
 - image: /images/events/20261113_intel_v04.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: AI 기술의 계층(The layers of AI technology)을 설명하는 모습
   caption: AI 기술의 계층(The layers of AI technology)을 설명하는 모습
 - image: /images/events/20261113_intel_v05.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 산업 현장의 AI 활용 사례(Industrial Use Cases)를 소개하는 모습
   caption: 산업 현장의 AI 활용 사례(Industrial Use Cases)를 소개하는 모습
 - image: /images/events/20261113_intel_v06.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: LLM 모델의 발전을 설명하는 모습
   caption: LLM 모델의 발전을 설명하는 모습
 - image: /images/events/20261113_intel_v07.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 휴머노이드 로봇 영상으로 Physical AI를 소개하는 모습
   caption: 휴머노이드 로봇 영상으로 Physical AI를 소개하는 모습
 - image: /images/events/20261113_intel_v08.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 강의실 뒤편에서 본 특강 모습
   caption: 강의실 뒤편에서 본 특강 모습
 - image: /images/events/20261113_intel_v09.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 특강에 참석한 영어트랙 학생들
   caption: 특강에 참석한 영어트랙 학생들
 - image: /images/events/20261113_intel_09.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 강의실을 채운 학생들
   caption: 강의실을 채운 학생들
 - image: /images/events/20261113_intel_00.jpg
-  group: 11. 13.(금) 영어트랙 1학기 · 미래관 B104호
+  group: 11. 13.(금) 영어트랙 1학기, 미래관 B104호
   alt: 강연하는 정태욱 전무
   caption: 강연하는 정태욱 전무
 - image: /images/events/20261116_intel_00.jpg
-  group: 11. 16.(월) 영어트랙 2학기 · 상상관 708호
+  group: 11. 16.(월) 영어트랙 2학기, 상상관 708호
   alt: 같은 강연을 이어 가는 정태욱 전무
   caption: 같은 강연을 이어 가는 정태욱 전무
 - image: /images/events/20261116_intel_01.jpg
-  group: 11. 16.(월) 영어트랙 2학기 · 상상관 708호
+  group: 11. 16.(월) 영어트랙 2학기, 상상관 708호
   alt: 상상관 708호에서 열린 2학기 특강
   caption: 상상관 708호에서 열린 2학기 특강
 - image: /images/events/20261116_intel_02.jpg
-  group: 11. 16.(월) 영어트랙 2학기 · 상상관 708호
+  group: 11. 16.(월) 영어트랙 2학기, 상상관 708호
   alt: 강의실 뒤편에서 본 2학기 특강
   caption: 강의실 뒤편에서 본 2학기 특강
 - image: /images/events/20261116_intel_04.jpg
-  group: 11. 16.(월) 영어트랙 2학기 · 상상관 708호
+  group: 11. 16.(월) 영어트랙 2학기, 상상관 708호
   alt: ENIAC에서 최신 GPU까지, 컴퓨팅의 발전을 설명하는 모습
   caption: ENIAC에서 최신 GPU까지, 컴퓨팅의 발전을 설명하는 모습
 - image: /images/events/20261116_intel_05.jpg
-  group: 11. 16.(월) 영어트랙 2학기 · 상상관 708호
+  group: 11. 16.(월) 영어트랙 2학기, 상상관 708호
   alt: 강연 장면을 휴대폰으로 담는 학생들
   caption: 강연 장면을 휴대폰으로 담는 학생들
 - image: /images/events/20261116_intel_03.jpg
-  group: 11. 16.(월) 영어트랙 2학기 · 상상관 708호
+  group: 11. 16.(월) 영어트랙 2학기, 상상관 708호
   alt: 정태욱 전무(왼쪽에서 세 번째)와 영어트랙 2학기 학생들
   caption: 정태욱 전무(왼쪽에서 세 번째)와 영어트랙 2학기 학생들
 videos:
@@ -106,75 +106,75 @@ en:
   cover_alt: Taewook Jeong lecturing to a full room of students
   gallery:
   - image: /images/events/20261113_intel_v00.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Taewook Jeong lecturing to a full room of students
     caption: Taewook Jeong lecturing to a full room of students
   - image: /images/events/20261113_intel_v01.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Room B104, Mirae Hall, where the lecture was held
     caption: Room B104, Mirae Hall, where the lecture was held
   - image: /images/events/20261113_intel_v02.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Students following the lecture
     caption: Students following the lecture
   - image: /images/events/20261113_intel_v03.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Explaining 81 years of computing, from ENIAC to the latest GPUs
     caption: Explaining 81 years of computing, from ENIAC to the latest GPUs
   - image: /images/events/20261113_intel_v04.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Explaining the layers of AI technology
     caption: Explaining the layers of AI technology
   - image: /images/events/20261113_intel_v05.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Presenting industrial use cases of AI
     caption: Presenting industrial use cases of AI
   - image: /images/events/20261113_intel_v06.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Explaining the growth of LLM models
     caption: Explaining the growth of LLM models
   - image: /images/events/20261113_intel_v07.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Introducing physical AI with a humanoid robot video
     caption: Introducing physical AI with a humanoid robot video
   - image: /images/events/20261113_intel_v08.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: The lecture seen from the back of the room
     caption: The lecture seen from the back of the room
   - image: /images/events/20261113_intel_v09.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: English-track students at the lecture
     caption: English-track students at the lecture
   - image: /images/events/20261113_intel_09.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Students filling the lecture hall
     caption: Students filling the lecture hall
   - image: /images/events/20261113_intel_00.jpg
-    group: 13 Nov (Fri) · English track, 1st semester · Room B104, Mirae Hall
+    group: 13 Nov (Fri), English track, 1st semester, Room B104, Mirae Hall
     alt: Taewook Jeong giving the lecture
     caption: Taewook Jeong giving the lecture
   - image: /images/events/20261116_intel_00.jpg
-    group: 16 Nov (Mon) · English track, 2nd semester · Room 708, Sangsang Hall
+    group: 16 Nov (Mon), English track, 2nd semester, Room 708, Sangsang Hall
     alt: Taewook Jeong giving the same lecture again
     caption: Taewook Jeong giving the same lecture again
   - image: /images/events/20261116_intel_01.jpg
-    group: 16 Nov (Mon) · English track, 2nd semester · Room 708, Sangsang Hall
+    group: 16 Nov (Mon), English track, 2nd semester, Room 708, Sangsang Hall
     alt: The second-semester lecture in Room 708, Sangsang Hall
     caption: The second-semester lecture in Room 708, Sangsang Hall
   - image: /images/events/20261116_intel_02.jpg
-    group: 16 Nov (Mon) · English track, 2nd semester · Room 708, Sangsang Hall
+    group: 16 Nov (Mon), English track, 2nd semester, Room 708, Sangsang Hall
     alt: The second-semester lecture seen from the back of the room
     caption: The second-semester lecture seen from the back of the room
   - image: /images/events/20261116_intel_04.jpg
-    group: 16 Nov (Mon) · English track, 2nd semester · Room 708, Sangsang Hall
+    group: 16 Nov (Mon), English track, 2nd semester, Room 708, Sangsang Hall
     alt: Explaining the evolution of computing, from ENIAC to the latest GPUs
     caption: Explaining the evolution of computing, from ENIAC to the latest GPUs
   - image: /images/events/20261116_intel_05.jpg
-    group: 16 Nov (Mon) · English track, 2nd semester · Room 708, Sangsang Hall
+    group: 16 Nov (Mon), English track, 2nd semester, Room 708, Sangsang Hall
     alt: Students capturing the lecture on their phones
     caption: Students capturing the lecture on their phones
   - image: /images/events/20261116_intel_03.jpg
-    group: 16 Nov (Mon) · English track, 2nd semester · Room 708, Sangsang Hall
+    group: 16 Nov (Mon), English track, 2nd semester, Room 708, Sangsang Hall
     alt: Taewook Jeong (third from left) with second-semester English-track students
     caption: Taewook Jeong (third from left) with second-semester English-track students
   videos:
@@ -212,75 +212,75 @@ vi:
   cover_alt: Ông Jeong Taewook giảng bài trước giảng đường kín sinh viên
   gallery:
   - image: /images/events/20261113_intel_v00.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Ông Jeong Taewook giảng bài trước giảng đường kín sinh viên
     caption: Ông Jeong Taewook giảng bài trước giảng đường kín sinh viên
   - image: /images/events/20261113_intel_v01.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Phòng B104, Tòa Mirae, nơi diễn ra buổi giảng
     caption: Phòng B104, Tòa Mirae, nơi diễn ra buổi giảng
   - image: /images/events/20261113_intel_v02.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Sinh viên chăm chú theo dõi bài giảng
     caption: Sinh viên chăm chú theo dõi bài giảng
   - image: /images/events/20261113_intel_v03.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Giải thích 81 năm phát triển của máy tính, từ ENIAC đến GPU mới nhất
     caption: Giải thích 81 năm phát triển của máy tính, từ ENIAC đến GPU mới nhất
   - image: /images/events/20261113_intel_v04.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Giải thích các tầng của công nghệ AI
     caption: Giải thích các tầng của công nghệ AI
   - image: /images/events/20261113_intel_v05.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Giới thiệu các trường hợp ứng dụng AI trong công nghiệp
     caption: Giới thiệu các trường hợp ứng dụng AI trong công nghiệp
   - image: /images/events/20261113_intel_v06.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Giải thích sự phát triển của các mô hình LLM
     caption: Giải thích sự phát triển của các mô hình LLM
   - image: /images/events/20261113_intel_v07.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Giới thiệu Physical AI qua video robot hình người
     caption: Giới thiệu Physical AI qua video robot hình người
   - image: /images/events/20261113_intel_v08.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Buổi giảng nhìn từ cuối giảng đường
     caption: Buổi giảng nhìn từ cuối giảng đường
   - image: /images/events/20261113_intel_v09.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Sinh viên chương trình tiếng Anh tham dự buổi giảng
     caption: Sinh viên chương trình tiếng Anh tham dự buổi giảng
   - image: /images/events/20261113_intel_09.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Sinh viên kín giảng đường
     caption: Sinh viên kín giảng đường
   - image: /images/events/20261113_intel_00.jpg
-    group: 13/11 (thứ Sáu) · Tiếng Anh học kỳ 1 · Phòng B104, Tòa Mirae
+    group: 13/11 (thứ Sáu), Tiếng Anh học kỳ 1, Phòng B104, Tòa Mirae
     alt: Ông Jeong Taewook trình bày
     caption: Ông Jeong Taewook trình bày
   - image: /images/events/20261116_intel_00.jpg
-    group: 16/11 (thứ Hai) · Tiếng Anh học kỳ 2 · Phòng 708, Tòa Sangsang
+    group: 16/11 (thứ Hai), Tiếng Anh học kỳ 2, Phòng 708, Tòa Sangsang
     alt: Ông Jeong Taewook trình bày lại cùng nội dung
     caption: Ông Jeong Taewook trình bày lại cùng nội dung
   - image: /images/events/20261116_intel_01.jpg
-    group: 16/11 (thứ Hai) · Tiếng Anh học kỳ 2 · Phòng 708, Tòa Sangsang
+    group: 16/11 (thứ Hai), Tiếng Anh học kỳ 2, Phòng 708, Tòa Sangsang
     alt: Buổi giảng cho học kỳ 2 tại phòng 708, Tòa Sangsang
     caption: Buổi giảng cho học kỳ 2 tại phòng 708, Tòa Sangsang
   - image: /images/events/20261116_intel_02.jpg
-    group: 16/11 (thứ Hai) · Tiếng Anh học kỳ 2 · Phòng 708, Tòa Sangsang
+    group: 16/11 (thứ Hai), Tiếng Anh học kỳ 2, Phòng 708, Tòa Sangsang
     alt: Buổi giảng học kỳ 2 nhìn từ cuối phòng
     caption: Buổi giảng học kỳ 2 nhìn từ cuối phòng
   - image: /images/events/20261116_intel_04.jpg
-    group: 16/11 (thứ Hai) · Tiếng Anh học kỳ 2 · Phòng 708, Tòa Sangsang
+    group: 16/11 (thứ Hai), Tiếng Anh học kỳ 2, Phòng 708, Tòa Sangsang
     alt: Giải thích sự phát triển của máy tính, từ ENIAC đến GPU mới nhất
     caption: Giải thích sự phát triển của máy tính, từ ENIAC đến GPU mới nhất
   - image: /images/events/20261116_intel_05.jpg
-    group: 16/11 (thứ Hai) · Tiếng Anh học kỳ 2 · Phòng 708, Tòa Sangsang
+    group: 16/11 (thứ Hai), Tiếng Anh học kỳ 2, Phòng 708, Tòa Sangsang
     alt: Sinh viên ghi lại buổi giảng bằng điện thoại
     caption: Sinh viên ghi lại buổi giảng bằng điện thoại
   - image: /images/events/20261116_intel_03.jpg
-    group: 16/11 (thứ Hai) · Tiếng Anh học kỳ 2 · Phòng 708, Tòa Sangsang
+    group: 16/11 (thứ Hai), Tiếng Anh học kỳ 2, Phòng 708, Tòa Sangsang
     alt: Ông Jeong Taewook (thứ ba từ trái) cùng sinh viên chương trình tiếng Anh học kỳ 2
     caption: Ông Jeong Taewook (thứ ba từ trái) cùng sinh viên chương trình tiếng Anh học kỳ 2
   videos:

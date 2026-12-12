@@ -14,179 +14,179 @@ gallery:
 - image: /images/events/20261021_aiexpo_28.jpg
   alt: 1일차, 출발 전 학교 상상관 1, 2층 사이 계단에서 찍은 전체 단체사진
   caption: 출발 전 학교 상상관 1, 2층 사이 계단에서 찍은 전체 단체사진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_41.jpg
   alt: 1일차, 킨텍스 현장 단체사진
   caption: 킨텍스 현장 단체사진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_01.jpg
   alt: 1일차, 집결 장소에서 학생들과 이야기를 나누는 교수진
   caption: 집결 장소에서 학생들과 이야기를 나누는 교수진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_02.jpg
   alt: 1일차, AI-Tech 세미나 무대
   caption: AI-Tech 세미나 무대
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_05.jpg
   alt: 1일차, 기업 소개 자료를 함께 살펴보는 학생들
   caption: 기업 소개 자료를 함께 살펴보는 학생들
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_29.jpg
   alt: 1일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_30.jpg
   alt: 1일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_31.jpg
   alt: 1일차, 전시장 안 그룹별 단체사진
   caption: 전시장 안 그룹별 단체사진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_06.jpg
   alt: 1일차, 전시 부스 앞에서 함께한 학생과 교수진
   caption: 전시 부스 앞에서 함께한 학생과 교수진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_07.jpg
   alt: 1일차, 휴머노이드 로봇 시연을 지켜보는 학생들
   caption: 휴머노이드 로봇 시연을 지켜보는 학생들
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_09.jpg
   alt: 1일차, 시흥Made 소공인 공동관에서 함께한 학생과 교수진
   caption: 시흥Made 소공인 공동관에서 함께한 학생과 교수진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_10.jpg
   alt: 1일차, 교수진과 함께 부스 설명을 듣는 학생들
   caption: 교수진과 함께 부스 설명을 듣는 학생들
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_11.jpg
   alt: 1일차, 상담 부스에서 교수진과 함께 기업 설명을 듣는 학생들
   caption: 상담 부스에서 교수진과 함께 기업 설명을 듣는 학생들
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261021_aiexpo_12.jpg
   alt: 1일차, AI 에이전트 기업 부스 앞에서 함께한 학생과 교수진
   caption: AI 에이전트 기업 부스 앞에서 함께한 학생과 교수진
-  group: 1일차 · 10. 21.(수) · 베트남 3, 4학기
+  group: 1일차, 10. 21.(수), 베트남 3, 4학기
 - image: /images/events/20261022_aiexpo_13.jpg
   alt: 2일차, 출발 전 학교 상상관 1, 2층 사이 계단에서 찍은 전체 단체사진
   caption: 출발 전 학교 상상관 1, 2층 사이 계단에서 찍은 전체 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_14.jpg
   alt: 2일차, 킨텍스 제1전시장에서 찍은 전체 단체사진
   caption: 킨텍스 제1전시장에서 찍은 전체 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_15.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_16.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_32.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_33.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_34.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_17.jpg
   alt: 2일차, 부스에서 학생들을 인솔하는 교수진
   caption: 부스에서 학생들을 인솔하는 교수진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_18.jpg
   alt: 2일차, 로봇 부스에서 설명을 듣는 교수진과 학생들
   caption: 로봇 부스에서 설명을 듣는 교수진과 학생들
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_19.jpg
   alt: 2일차, 기업 관계자의 제품 설명을 듣는 학생들
   caption: 기업 관계자의 제품 설명을 듣는 학생들
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_20.jpg
   alt: 2일차, 기업 관계자에게 적용 사례를 묻는 학생
   caption: 기업 관계자에게 적용 사례를 묻는 학생
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_23.jpg
   alt: 2일차, 협동로봇 시연 부스에서 설명을 듣는 학생들
   caption: 협동로봇 시연 부스에서 설명을 듣는 학생들
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_35.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_36.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_37.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_38.jpg
   alt: 2일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261022_aiexpo_24.jpg
   alt: 2일차, 전시 부스 앞 학생 그룹
   caption: 전시 부스 앞 학생 그룹
-  group: 2일차 · 10. 22.(목) · 베트남 2학기
+  group: 2일차, 10. 22.(목), 베트남 2학기
 - image: /images/events/20261023_aiexpo_39.jpg
   alt: 3일차, 출발 전 학교 상상관 계단에서 찍은 단체사진
   caption: 출발 전 학교 상상관 계단에서 찍은 단체사진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_42.jpg
   alt: 3일차, 킨텍스 현장 전체 단체사진
   caption: 킨텍스 현장 전체 단체사진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_40.jpg
   alt: 3일차, 행사장 앞 그룹별 단체사진
   caption: 행사장 앞 그룹별 단체사진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_25.jpg
   alt: 3일차, 방글라데시 학생들과 교수진
   caption: 방글라데시 학생들과 교수진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_43.jpg
   alt: 3일차, 로봇 기업 관계자의 시연을 지켜보는 학생과 교수진
   caption: 로봇 기업 관계자의 시연을 지켜보는 학생과 교수진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_44.jpg
   alt: 3일차, 로봇 부스에서 학생들에게 설명하는 교수진
   caption: 로봇 부스에서 학생들에게 설명하는 교수진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_45.jpg
   alt: 3일차, 로봇 기업 부스 앞에서 함께한 학생과 교수진
   caption: 로봇 기업 부스 앞에서 함께한 학생과 교수진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_46.jpg
   alt: 3일차, 기업 관계자의 설명을 듣는 학생들
   caption: 기업 관계자의 설명을 듣는 학생들
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_47.jpg
   alt: 3일차, 부스에서 학생들을 인솔하는 교수진
   caption: 부스에서 학생들을 인솔하는 교수진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_48.jpg
   alt: 3일차, 4족 보행 로봇 시연을 지켜보는 학생과 교수진
   caption: 4족 보행 로봇 시연을 지켜보는 학생과 교수진
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_49.jpg
   alt: 3일차, 부스 상담에 참여한 학생들
   caption: 부스 상담에 참여한 학생들
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_26.jpg
   alt: 3일차, 피지컬 AI 인프라 기업 부스의 방글라데시 학생들
   caption: 피지컬 AI 인프라 기업 부스의 방글라데시 학생들
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 - image: /images/events/20261023_aiexpo_27.jpg
   alt: 3일차, 기업 관계자와 명함을 나누는 학생
   caption: 기업 관계자와 명함을 나누는 학생
-  group: 3일차 · 10. 23.(금) · 베트남 1학기, 방글라데시 1, 2학기
+  group: 3일차, 10. 23.(금), 베트남 1학기, 방글라데시 1, 2학기
 program:
 - time: 10. 21.(수)
   text: 베트남 3, 4학기 참관, AI-Tech 세미나 참석
@@ -218,179 +218,179 @@ en:
   - image: /images/events/20261021_aiexpo_28.jpg
     alt: Day 1, Full group photo on the stairs between the first and second floors of Sangsang Hall before departure
     caption: Full group photo on the stairs between the first and second floors of Sangsang Hall before departure
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_41.jpg
     alt: Day 1, Group photo on site at KINTEX
     caption: Group photo on site at KINTEX
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_01.jpg
     alt: Day 1, Faculty talking with students at the meeting point
     caption: Faculty talking with students at the meeting point
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_02.jpg
     alt: Day 1, The AI-Tech Seminar stage
     caption: The AI-Tech Seminar stage
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_05.jpg
     alt: Day 1, Students reading company brochures together
     caption: Students reading company brochures together
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_29.jpg
     alt: Day 1, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_30.jpg
     alt: Day 1, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_31.jpg
     alt: Day 1, Group photo by group inside the exhibition hall
     caption: Group photo by group inside the exhibition hall
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_06.jpg
     alt: Day 1, Students and faculty in front of an exhibition booth
     caption: Students and faculty in front of an exhibition booth
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_07.jpg
     alt: Day 1, Students watching a humanoid robot demonstration
     caption: Students watching a humanoid robot demonstration
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_09.jpg
     alt: Day 1, Students and faculty at the Siheung-Made small manufacturers pavilion
     caption: Students and faculty at the Siheung-Made small manufacturers pavilion
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_10.jpg
     alt: Day 1, Students listening to a booth briefing with faculty
     caption: Students listening to a booth briefing with faculty
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_11.jpg
     alt: Day 1, Students and faculty at a company consultation desk
     caption: Students and faculty at a company consultation desk
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261021_aiexpo_12.jpg
     alt: Day 1, Students and faculty at an AI agent company booth
     caption: Students and faculty at an AI agent company booth
-    group: Day 1 · Wed, Oct 21 · Vietnamese students, semesters 3–4
+    group: Day 1, Wed, Oct 21, Vietnamese students, semesters 3–4
   - image: /images/events/20261022_aiexpo_13.jpg
     alt: Day 2, Full group photo on the stairs between the first and second floors of Sangsang Hall before departure
     caption: Full group photo on the stairs between the first and second floors of Sangsang Hall before departure
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_14.jpg
     alt: Day 2, Full group photo at KINTEX Exhibition Center 1
     caption: Full group photo at KINTEX Exhibition Center 1
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_15.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_16.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_32.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_33.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_34.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_17.jpg
     alt: Day 2, Faculty guiding students at a booth
     caption: Faculty guiding students at a booth
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_18.jpg
     alt: Day 2, Faculty and students at a robotics booth
     caption: Faculty and students at a robotics booth
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_19.jpg
     alt: Day 2, Students hearing a product explanation from company staff
     caption: Students hearing a product explanation from company staff
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_20.jpg
     alt: Day 2, A student asking company staff about use cases
     caption: A student asking company staff about use cases
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_23.jpg
     alt: Day 2, Students at a collaborative robot demonstration
     caption: Students at a collaborative robot demonstration
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_35.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_36.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_37.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_38.jpg
     alt: Day 2, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261022_aiexpo_24.jpg
     alt: Day 2, A student group in front of an exhibition booth
     caption: A student group in front of an exhibition booth
-    group: Day 2 · Thu, Oct 22 · Vietnamese students, semester 2
+    group: Day 2, Thu, Oct 22, Vietnamese students, semester 2
   - image: /images/events/20261023_aiexpo_39.jpg
     alt: Day 3, Group photo on the Sangsang Hall stairs before departure
     caption: Group photo on the Sangsang Hall stairs before departure
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_42.jpg
     alt: Day 3, Full group photo on site at KINTEX
     caption: Full group photo on site at KINTEX
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_40.jpg
     alt: Day 3, Group photo by group in front of the venue
     caption: Group photo by group in front of the venue
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_25.jpg
     alt: Day 3, Bangladeshi students and faculty
     caption: Bangladeshi students and faculty
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_43.jpg
     alt: Day 3, Students and faculty watching a robot demonstration by company staff
     caption: Students and faculty watching a robot demonstration by company staff
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_44.jpg
     alt: Day 3, Faculty explaining to students at a robotics booth
     caption: Faculty explaining to students at a robotics booth
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_45.jpg
     alt: Day 3, Students and faculty in front of a robotics company booth
     caption: Students and faculty in front of a robotics company booth
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_46.jpg
     alt: Day 3, Students hearing an explanation from company staff
     caption: Students hearing an explanation from company staff
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_47.jpg
     alt: Day 3, Faculty guiding students at a booth
     caption: Faculty guiding students at a booth
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_48.jpg
     alt: Day 3, Students and faculty watching a quadruped robot demonstration
     caption: Students and faculty watching a quadruped robot demonstration
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_49.jpg
     alt: Day 3, Students in a booth consultation
     caption: Students in a booth consultation
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_26.jpg
     alt: Day 3, Bangladeshi students at a physical AI infrastructure booth
     caption: Bangladeshi students at a physical AI infrastructure booth
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   - image: /images/events/20261023_aiexpo_27.jpg
     alt: Day 3, A student exchanging business cards with company staff
     caption: A student exchanging business cards with company staff
-    group: Day 3 · Fri, Oct 23 · Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
+    group: Day 3, Fri, Oct 23, Vietnamese students, semester 1; Bangladeshi students, semesters 1–2
   program:
   - time: Oct 21 (Wed)
     text: Vietnamese students in semesters 3–4; AI-Tech Seminar
@@ -433,179 +433,179 @@ vi:
   - image: /images/events/20261021_aiexpo_28.jpg
     alt: Ngày 1, Ảnh tập thể toàn đoàn tại cầu thang giữa tầng 1 và 2 tòa Sangsang trước khi khởi hành
     caption: Ảnh tập thể toàn đoàn tại cầu thang giữa tầng 1 và 2 tòa Sangsang trước khi khởi hành
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_41.jpg
     alt: Ngày 1, Ảnh tập thể tại hiện trường KINTEX
     caption: Ảnh tập thể tại hiện trường KINTEX
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_01.jpg
     alt: Ngày 1, Giảng viên trò chuyện với sinh viên tại điểm tập trung
     caption: Giảng viên trò chuyện với sinh viên tại điểm tập trung
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_02.jpg
     alt: Ngày 1, Sân khấu Hội thảo AI-Tech
     caption: Sân khấu Hội thảo AI-Tech
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_05.jpg
     alt: Ngày 1, Sinh viên cùng xem tài liệu giới thiệu doanh nghiệp
     caption: Sinh viên cùng xem tài liệu giới thiệu doanh nghiệp
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_29.jpg
     alt: Ngày 1, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_30.jpg
     alt: Ngày 1, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_31.jpg
     alt: Ngày 1, Ảnh tập thể theo nhóm trong khu triển lãm
     caption: Ảnh tập thể theo nhóm trong khu triển lãm
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_06.jpg
     alt: Ngày 1, Sinh viên và giảng viên trước một gian triển lãm
     caption: Sinh viên và giảng viên trước một gian triển lãm
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_07.jpg
     alt: Ngày 1, Sinh viên xem trình diễn robot hình người
     caption: Sinh viên xem trình diễn robot hình người
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_09.jpg
     alt: Ngày 1, Sinh viên và giảng viên tại khu chung của doanh nghiệp sản xuất nhỏ Siheung-Made
     caption: Sinh viên và giảng viên tại khu chung của doanh nghiệp sản xuất nhỏ Siheung-Made
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_10.jpg
     alt: Ngày 1, Sinh viên cùng giảng viên nghe giới thiệu tại gian hàng
     caption: Sinh viên cùng giảng viên nghe giới thiệu tại gian hàng
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_11.jpg
     alt: Ngày 1, Sinh viên và giảng viên tại bàn tư vấn doanh nghiệp
     caption: Sinh viên và giảng viên tại bàn tư vấn doanh nghiệp
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261021_aiexpo_12.jpg
     alt: Ngày 1, Sinh viên và giảng viên tại gian hàng doanh nghiệp AI agent
     caption: Sinh viên và giảng viên tại gian hàng doanh nghiệp AI agent
-    group: Ngày 1 · Thứ Tư 21/10 · Sinh viên Việt Nam học kỳ 3–4
+    group: Ngày 1, Thứ Tư 21/10, Sinh viên Việt Nam học kỳ 3–4
   - image: /images/events/20261022_aiexpo_13.jpg
     alt: Ngày 2, Ảnh tập thể toàn đoàn tại cầu thang giữa tầng 1 và 2 tòa Sangsang trước khi khởi hành
     caption: Ảnh tập thể toàn đoàn tại cầu thang giữa tầng 1 và 2 tòa Sangsang trước khi khởi hành
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_14.jpg
     alt: Ngày 2, Ảnh tập thể toàn đoàn tại KINTEX, Khu triển lãm 1
     caption: Ảnh tập thể toàn đoàn tại KINTEX, Khu triển lãm 1
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_15.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_16.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_32.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_33.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_34.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_17.jpg
     alt: Ngày 2, Giảng viên dẫn sinh viên tại gian hàng
     caption: Giảng viên dẫn sinh viên tại gian hàng
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_18.jpg
     alt: Ngày 2, Giảng viên và sinh viên tại gian hàng robot
     caption: Giảng viên và sinh viên tại gian hàng robot
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_19.jpg
     alt: Ngày 2, Sinh viên nghe nhân viên doanh nghiệp giới thiệu sản phẩm
     caption: Sinh viên nghe nhân viên doanh nghiệp giới thiệu sản phẩm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_20.jpg
     alt: Ngày 2, Sinh viên hỏi nhân viên doanh nghiệp về trường hợp ứng dụng
     caption: Sinh viên hỏi nhân viên doanh nghiệp về trường hợp ứng dụng
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_23.jpg
     alt: Ngày 2, Sinh viên tại gian trình diễn robot cộng tác
     caption: Sinh viên tại gian trình diễn robot cộng tác
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_35.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_36.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_37.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_38.jpg
     alt: Ngày 2, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261022_aiexpo_24.jpg
     alt: Ngày 2, Nhóm sinh viên trước một gian triển lãm
     caption: Nhóm sinh viên trước một gian triển lãm
-    group: Ngày 2 · Thứ Năm 22/10 · Sinh viên Việt Nam học kỳ 2
+    group: Ngày 2, Thứ Năm 22/10, Sinh viên Việt Nam học kỳ 2
   - image: /images/events/20261023_aiexpo_39.jpg
     alt: Ngày 3, Ảnh tập thể tại cầu thang tòa Sangsang trước khi khởi hành
     caption: Ảnh tập thể tại cầu thang tòa Sangsang trước khi khởi hành
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_42.jpg
     alt: Ngày 3, Ảnh tập thể toàn đoàn tại hiện trường KINTEX
     caption: Ảnh tập thể toàn đoàn tại hiện trường KINTEX
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_40.jpg
     alt: Ngày 3, Ảnh tập thể theo nhóm trước khu triển lãm
     caption: Ảnh tập thể theo nhóm trước khu triển lãm
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_25.jpg
     alt: Ngày 3, Sinh viên Bangladesh và giảng viên
     caption: Sinh viên Bangladesh và giảng viên
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_43.jpg
     alt: Ngày 3, Sinh viên và giảng viên xem nhân viên doanh nghiệp trình diễn robot
     caption: Sinh viên và giảng viên xem nhân viên doanh nghiệp trình diễn robot
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_44.jpg
     alt: Ngày 3, Giảng viên giải thích cho sinh viên tại gian hàng robot
     caption: Giảng viên giải thích cho sinh viên tại gian hàng robot
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_45.jpg
     alt: Ngày 3, Sinh viên và giảng viên trước gian hàng doanh nghiệp robot
     caption: Sinh viên và giảng viên trước gian hàng doanh nghiệp robot
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_46.jpg
     alt: Ngày 3, Sinh viên nghe nhân viên doanh nghiệp giải thích
     caption: Sinh viên nghe nhân viên doanh nghiệp giải thích
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_47.jpg
     alt: Ngày 3, Giảng viên dẫn sinh viên tại gian hàng
     caption: Giảng viên dẫn sinh viên tại gian hàng
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_48.jpg
     alt: Ngày 3, Sinh viên và giảng viên xem trình diễn robot bốn chân
     caption: Sinh viên và giảng viên xem trình diễn robot bốn chân
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_49.jpg
     alt: Ngày 3, Sinh viên tham gia tư vấn tại gian hàng
     caption: Sinh viên tham gia tư vấn tại gian hàng
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_26.jpg
     alt: Ngày 3, Sinh viên Bangladesh tại gian hàng doanh nghiệp hạ tầng Physical AI
     caption: Sinh viên Bangladesh tại gian hàng doanh nghiệp hạ tầng Physical AI
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   - image: /images/events/20261023_aiexpo_27.jpg
     alt: Ngày 3, Sinh viên trao đổi danh thiếp với nhân viên doanh nghiệp
     caption: Sinh viên trao đổi danh thiếp với nhân viên doanh nghiệp
-    group: Ngày 3 · Thứ Sáu 23/10 · Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
+    group: Ngày 3, Thứ Sáu 23/10, Sinh viên Việt Nam học kỳ 1, sinh viên Bangladesh học kỳ 1–2
   program:
   - time: 21/10 (thứ Tư)
     text: Sinh viên Việt Nam học kỳ 3–4; tham dự Hội thảo AI-Tech

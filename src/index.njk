@@ -13,7 +13,7 @@ permalink: "{{ langs.prefix[lang] }}/"
   {% if S.hero_image %}<img class="hero-bg" src="{{ S.hero_image }}?v={{ buildVer }}" alt="{{ S.hero_image_alt }}">{% endif %}
   <div class="hero-deco" aria-hidden="true"></div>
   <div class="container hero-inner">
-    <h1 id="hero-title"><span class="hero-eyebrow">{{ S.school }} · {{ S.name }}</span><span class="hero-slogan">{{ H.hero.title }}</span></h1>
+    <h1 id="hero-title"><span class="hero-eyebrow">{{ S.school }} {{ S.name }}</span><span class="hero-slogan">{{ H.hero.title }}</span></h1>
     <p class="hero-sub">{{ H.hero.subtitle }}</p>
     <div class="btn-row">
       <a class="btn btn-white" href="{{ '/admission/' | L(lang) }}">{{ T.btn.admission }}</a>
@@ -151,7 +151,7 @@ permalink: "{{ langs.prefix[lang] }}/"
       {%- for p in C.partners.list %}
       <li>
         {%- if p.logo %}<img src="{{ p.logo }}" alt="" width="64" height="64" loading="lazy">{% else %}<span class="partner-badge" aria-hidden="true">{{ p.abbr }}</span>{% endif %}
-        <span class="partner-name"><strong>{{ p.name }}</strong><span>{{ p.country }}{% if p.status == "active" %} · {{ T.partners.statusActive }}{% elif p.status == "intent" %} · {{ T.partners.statusIntent }}{% endif %}</span></span>
+        <span class="partner-name"><strong>{{ p.name }}</strong><span>{{ p.country }}{% if p.status == "active" %}, {{ T.partners.statusActive }}{% elif p.status == "intent" %}, {{ T.partners.statusIntent }}{% endif %}</span></span>
       </li>
       {%- endfor %}
     </ul>

@@ -44,71 +44,71 @@ gallery:
 - image: /images/events/20261026_soccer_08.jpg
   alt: 공을 향해 달려드는 5학기, 4학기 선수들
   caption: 공을 향해 달려드는 5학기, 4학기 선수들
-  group: '1경기 · 5학기 0 : 0 4학기'
+  group: '1경기, 5학기 0 : 0 4학기'
 - image: /images/events/20261026_soccer_09.jpg
   alt: 드리블로 수비를 따돌리는 4학기 선수
   caption: 드리블로 수비를 따돌리는 4학기 선수
-  group: '1경기 · 5학기 0 : 0 4학기'
+  group: '1경기, 5학기 0 : 0 4학기'
 - image: /images/events/20261026_soccer_10.jpg
   alt: 공중볼을 다투는 장면
   caption: 공중볼을 다투는 장면
-  group: '1경기 · 5학기 0 : 0 4학기'
+  group: '1경기, 5학기 0 : 0 4학기'
 - image: /images/events/20261026_soccer_11.jpg
   alt: 경기 시작 전 인사하는 4학기, 3학기 선수들
   caption: 경기 시작 전 인사하는 4학기, 3학기 선수들
-  group: '2경기 · 4학기 0 : 1 3학기'
+  group: '2경기, 4학기 0 : 1 3학기'
 - image: /images/events/20261026_soccer_12.jpg
   alt: 슈팅을 시도하는 3학기 선수
   caption: 슈팅을 시도하는 3학기 선수
-  group: '2경기 · 4학기 0 : 1 3학기'
+  group: '2경기, 4학기 0 : 1 3학기'
 - image: /images/events/20261026_soccer_13.jpg
   alt: 공을 지키며 몸싸움하는 선수들
   caption: 공을 지키며 몸싸움하는 선수들
-  group: '2경기 · 4학기 0 : 1 3학기'
+  group: '2경기, 4학기 0 : 1 3학기'
 - image: /images/events/20261026_soccer_14.jpg
   alt: 공격 기회를 노리는 4학기 선수
   caption: 공격 기회를 노리는 4학기 선수
-  group: '2경기 · 4학기 0 : 1 3학기'
+  group: '2경기, 4학기 0 : 1 3학기'
 - image: /images/events/20261026_soccer_15.jpg
   alt: 경기 시작 전 인사하는 3학기, 5학기 선수들
   caption: 경기 시작 전 인사하는 3학기, 5학기 선수들
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_16.jpg
   alt: 공을 몰고 나가는 5학기 선수
   caption: 공을 몰고 나가는 5학기 선수
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_17.jpg
   alt: 몸을 날려 공을 걷어 내는 5학기 선수
   caption: 몸을 날려 공을 걷어 내는 5학기 선수
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_18.jpg
   alt: 치열한 몸싸움 장면
   caption: 치열한 몸싸움 장면
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_19.jpg
   alt: 함께 기뻐하는 3학기 선수들
   caption: 함께 기뻐하는 3학기 선수들
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_20.jpg
   alt: 서로 얼싸안고 기뻐하는 3학기 선수들
   caption: 서로 얼싸안고 기뻐하는 3학기 선수들
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_21.jpg
   alt: 공을 몰고 나가는 5학기 선수
   caption: 공을 몰고 나가는 5학기 선수
-  group: '3경기 · 5학기 1 : 3 3학기'
+  group: '3경기, 5학기 1 : 3 3학기'
 - image: /images/events/20261026_soccer_22.jpg
   alt: 경기장 옆에서 응원하는 모습
   caption: 경기장 옆에서 응원하는 모습
-  group: 경기장 밖 · 응원과 휴식
+  group: 경기장 밖, 응원과 휴식
 - image: /images/events/20261026_soccer_23.jpg
   alt: 경기장 옆에 둘러앉아 쉬며 응원하는 학생들
   caption: 경기장 옆에 둘러앉아 쉬며 응원하는 학생들
-  group: 경기장 밖 · 응원과 휴식
+  group: 경기장 밖, 응원과 휴식
 - image: /images/events/20261026_soccer_24.jpg
   alt: 벤치에서 경기를 지켜보는 3학기 선수
   caption: 벤치에서 경기를 지켜보는 3학기 선수
-  group: 경기장 밖 · 응원과 휴식
+  group: 경기장 밖, 응원과 휴식
 - image: /images/events/20261026_soccer_25.jpg
   alt: 선수들에게 수여한 메달
   caption: 선수들에게 수여한 메달
@@ -156,11 +156,11 @@ gallery:
 - image: /images/events/20261026_soccer_36.jpg
   alt: 생성형 AI로 제작한 대회 홍보 이미지 ① 경기 장면
   caption: 생성형 AI로 제작한 대회 홍보 이미지 ① 경기 장면
-  group: 대회 홍보 이미지 · AI 제작
+  group: 대회 홍보 이미지, AI 제작
 - image: /images/events/20261026_soccer_37.jpg
   alt: 생성형 AI로 제작한 대회 홍보 이미지 ② 슈팅 장면
   caption: 생성형 AI로 제작한 대회 홍보 이미지 ② 슈팅 장면
-  group: 대회 홍보 이미지 · AI 제작
+  group: 대회 홍보 이미지, AI 제작
 program:
 - time: 1경기
   text: '5학기 0 : 0 4학기'
@@ -217,71 +217,71 @@ en:
   - image: /images/events/20261026_soccer_08.jpg
     alt: Semester 5 and 4 players racing for the ball
     caption: Semester 5 and 4 players racing for the ball
-    group: Match 1 · Semester 5 0–0 Semester 4
+    group: Match 1, Semester 5 0–0 Semester 4
   - image: /images/events/20261026_soccer_09.jpg
     alt: A semester 4 player dribbling past a defender
     caption: A semester 4 player dribbling past a defender
-    group: Match 1 · Semester 5 0–0 Semester 4
+    group: Match 1, Semester 5 0–0 Semester 4
   - image: /images/events/20261026_soccer_10.jpg
     alt: Contesting a high ball
     caption: Contesting a high ball
-    group: Match 1 · Semester 5 0–0 Semester 4
+    group: Match 1, Semester 5 0–0 Semester 4
   - image: /images/events/20261026_soccer_11.jpg
     alt: Semester 4 and 3 players greeting each other before kick-off
     caption: Semester 4 and 3 players greeting each other before kick-off
-    group: Match 2 · Semester 4 0–1 Semester 3
+    group: Match 2, Semester 4 0–1 Semester 3
   - image: /images/events/20261026_soccer_12.jpg
     alt: A semester 3 player going for a shot
     caption: A semester 3 player going for a shot
-    group: Match 2 · Semester 4 0–1 Semester 3
+    group: Match 2, Semester 4 0–1 Semester 3
   - image: /images/events/20261026_soccer_13.jpg
     alt: Shielding the ball under pressure
     caption: Shielding the ball under pressure
-    group: Match 2 · Semester 4 0–1 Semester 3
+    group: Match 2, Semester 4 0–1 Semester 3
   - image: /images/events/20261026_soccer_14.jpg
     alt: A semester 4 player looking for an opening
     caption: A semester 4 player looking for an opening
-    group: Match 2 · Semester 4 0–1 Semester 3
+    group: Match 2, Semester 4 0–1 Semester 3
   - image: /images/events/20261026_soccer_15.jpg
     alt: Semester 3 and 5 players greeting each other before kick-off
     caption: Semester 3 and 5 players greeting each other before kick-off
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_16.jpg
     alt: A semester 5 player on the ball
     caption: A semester 5 player on the ball
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_17.jpg
     alt: A semester 5 player stretching to clear the ball
     caption: A semester 5 player stretching to clear the ball
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_18.jpg
     alt: A hard-fought challenge
     caption: A hard-fought challenge
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_19.jpg
     alt: Semester 3 players celebrating together
     caption: Semester 3 players celebrating together
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_20.jpg
     alt: Semester 3 players embracing in celebration
     caption: Semester 3 players embracing in celebration
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_21.jpg
     alt: A semester 5 player driving forward
     caption: A semester 5 player driving forward
-    group: Match 3 · Semester 5 1–3 Semester 3
+    group: Match 3, Semester 5 1–3 Semester 3
   - image: /images/events/20261026_soccer_22.jpg
     alt: Cheering from the sideline
     caption: Cheering from the sideline
-    group: Off the pitch · cheering and breaks
+    group: Off the pitch, cheering and breaks
   - image: /images/events/20261026_soccer_23.jpg
     alt: Students resting and cheering by the pitch
     caption: Students resting and cheering by the pitch
-    group: Off the pitch · cheering and breaks
+    group: Off the pitch, cheering and breaks
   - image: /images/events/20261026_soccer_24.jpg
     alt: A semester 3 player watching from the bench
     caption: A semester 3 player watching from the bench
-    group: Off the pitch · cheering and breaks
+    group: Off the pitch, cheering and breaks
   - image: /images/events/20261026_soccer_25.jpg
     alt: A medal for the players
     caption: A medal for the players
@@ -329,11 +329,11 @@ en:
   - image: /images/events/20261026_soccer_36.jpg
     alt: 'Tournament key visual made with generative AI ①: match scene'
     caption: 'Tournament key visual made with generative AI ①: match scene'
-    group: Tournament key visuals · made with AI
+    group: Tournament key visuals, made with AI
   - image: /images/events/20261026_soccer_37.jpg
     alt: 'Tournament key visual made with generative AI ②: shot on goal'
     caption: 'Tournament key visual made with generative AI ②: shot on goal'
-    group: Tournament key visuals · made with AI
+    group: Tournament key visuals, made with AI
   program:
   - time: Match 1
     text: Semester 5 0–0 Semester 4
@@ -393,71 +393,71 @@ vi:
   - image: /images/events/20261026_soccer_08.jpg
     alt: Cầu thủ học kỳ 5 và 4 lao vào tranh bóng
     caption: Cầu thủ học kỳ 5 và 4 lao vào tranh bóng
-    group: Trận 1 · Học kỳ 5 0–0 Học kỳ 4
+    group: Trận 1, Học kỳ 5 0–0 Học kỳ 4
   - image: /images/events/20261026_soccer_09.jpg
     alt: Cầu thủ học kỳ 4 đi bóng qua hậu vệ
     caption: Cầu thủ học kỳ 4 đi bóng qua hậu vệ
-    group: Trận 1 · Học kỳ 5 0–0 Học kỳ 4
+    group: Trận 1, Học kỳ 5 0–0 Học kỳ 4
   - image: /images/events/20261026_soccer_10.jpg
     alt: Tranh chấp bóng bổng
     caption: Tranh chấp bóng bổng
-    group: Trận 1 · Học kỳ 5 0–0 Học kỳ 4
+    group: Trận 1, Học kỳ 5 0–0 Học kỳ 4
   - image: /images/events/20261026_soccer_11.jpg
     alt: Cầu thủ học kỳ 4 và 3 chào nhau trước trận
     caption: Cầu thủ học kỳ 4 và 3 chào nhau trước trận
-    group: Trận 2 · Học kỳ 4 0–1 Học kỳ 3
+    group: Trận 2, Học kỳ 4 0–1 Học kỳ 3
   - image: /images/events/20261026_soccer_12.jpg
     alt: Cầu thủ học kỳ 3 dứt điểm
     caption: Cầu thủ học kỳ 3 dứt điểm
-    group: Trận 2 · Học kỳ 4 0–1 Học kỳ 3
+    group: Trận 2, Học kỳ 4 0–1 Học kỳ 3
   - image: /images/events/20261026_soccer_13.jpg
     alt: Che chắn bóng trong pha tranh chấp
     caption: Che chắn bóng trong pha tranh chấp
-    group: Trận 2 · Học kỳ 4 0–1 Học kỳ 3
+    group: Trận 2, Học kỳ 4 0–1 Học kỳ 3
   - image: /images/events/20261026_soccer_14.jpg
     alt: Cầu thủ học kỳ 4 chờ cơ hội tấn công
     caption: Cầu thủ học kỳ 4 chờ cơ hội tấn công
-    group: Trận 2 · Học kỳ 4 0–1 Học kỳ 3
+    group: Trận 2, Học kỳ 4 0–1 Học kỳ 3
   - image: /images/events/20261026_soccer_15.jpg
     alt: Cầu thủ học kỳ 3 và 5 chào nhau trước trận
     caption: Cầu thủ học kỳ 3 và 5 chào nhau trước trận
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_16.jpg
     alt: Cầu thủ học kỳ 5 dẫn bóng
     caption: Cầu thủ học kỳ 5 dẫn bóng
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_17.jpg
     alt: Cầu thủ học kỳ 5 vươn người phá bóng
     caption: Cầu thủ học kỳ 5 vươn người phá bóng
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_18.jpg
     alt: Pha tranh chấp quyết liệt
     caption: Pha tranh chấp quyết liệt
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_19.jpg
     alt: Cầu thủ học kỳ 3 cùng nhau ăn mừng
     caption: Cầu thủ học kỳ 3 cùng nhau ăn mừng
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_20.jpg
     alt: Cầu thủ học kỳ 3 ôm nhau ăn mừng
     caption: Cầu thủ học kỳ 3 ôm nhau ăn mừng
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_21.jpg
     alt: Cầu thủ học kỳ 5 đẩy bóng lên
     caption: Cầu thủ học kỳ 5 đẩy bóng lên
-    group: Trận 3 · Học kỳ 5 1–3 Học kỳ 3
+    group: Trận 3, Học kỳ 5 1–3 Học kỳ 3
   - image: /images/events/20261026_soccer_22.jpg
     alt: Cổ vũ bên đường biên
     caption: Cổ vũ bên đường biên
-    group: Ngoài sân · cổ vũ và nghỉ ngơi
+    group: Ngoài sân, cổ vũ và nghỉ ngơi
   - image: /images/events/20261026_soccer_23.jpg
     alt: Sinh viên ngồi nghỉ và cổ vũ bên sân
     caption: Sinh viên ngồi nghỉ và cổ vũ bên sân
-    group: Ngoài sân · cổ vũ và nghỉ ngơi
+    group: Ngoài sân, cổ vũ và nghỉ ngơi
   - image: /images/events/20261026_soccer_24.jpg
     alt: Cầu thủ học kỳ 3 theo dõi trận đấu từ băng ghế
     caption: Cầu thủ học kỳ 3 theo dõi trận đấu từ băng ghế
-    group: Ngoài sân · cổ vũ và nghỉ ngơi
+    group: Ngoài sân, cổ vũ và nghỉ ngơi
   - image: /images/events/20261026_soccer_25.jpg
     alt: Huy chương dành cho các cầu thủ
     caption: Huy chương dành cho các cầu thủ
@@ -505,11 +505,11 @@ vi:
   - image: /images/events/20261026_soccer_36.jpg
     alt: 'Hình ảnh quảng bá giải đấu tạo bằng AI tạo sinh ①: pha tranh bóng'
     caption: 'Hình ảnh quảng bá giải đấu tạo bằng AI tạo sinh ①: pha tranh bóng'
-    group: Hình ảnh quảng bá giải đấu · tạo bằng AI
+    group: Hình ảnh quảng bá giải đấu, tạo bằng AI
   - image: /images/events/20261026_soccer_37.jpg
     alt: 'Hình ảnh quảng bá giải đấu tạo bằng AI tạo sinh ②: cú sút'
     caption: 'Hình ảnh quảng bá giải đấu tạo bằng AI tạo sinh ②: cú sút'
-    group: Hình ảnh quảng bá giải đấu · tạo bằng AI
+    group: Hình ảnh quảng bá giải đấu, tạo bằng AI
   program:
   - time: Trận 1
     text: Học kỳ 5 0–0 Học kỳ 4

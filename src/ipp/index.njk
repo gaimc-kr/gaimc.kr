@@ -114,7 +114,7 @@ permalink: "{{ langs.prefix[lang] }}/ipp/"
     <div class="section-head"><p class="eyebrow">PHASE 3</p><h2 id="ipp-future-title">{{ TI.future }}</h2></div>
     <ol class="timeline">
       {%- for f in I.future %}
-      <li><p class="timeline-date">{{ f.when }}</p><p class="timeline-text"><strong>{{ f.title }}</strong> · {{ f.text }}</p></li>
+      <li><p class="timeline-date">{{ f.when }}</p><p class="timeline-text"><strong>{{ f.title }}</strong>, {{ f.text }}</p></li>
       {%- endfor %}
     </ol>
     {%- endif %}
