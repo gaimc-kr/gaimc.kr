@@ -1,7 +1,7 @@
 # 협력 기관 (/partners/)
 # domestic: 국내 산학협력 기업(로고·회사명만 표시, 가나다순). 로고는 /images/partners/
 # status: signed(협약 체결) 만 메인에 노출. logo는 /images/uploads/ 경로(없으면 약칭 배지)
-intro: 베트남과 방글라데시의 대학, 국내 기관·기업과 함께 학생의 학업과 현장 경험을 설계합니다.
+intro: 베트남과 방글라데시의 대학, 국내 기관, 기업과 함께 학생의 학업과 현장 경험을 설계합니다.
 list:
   - country: 베트남
     name: 하노이산업대학교
@@ -40,7 +40,7 @@ list:
     abbr: BRIN
     logo: /images/partners/brin-mark.png
     status: active
-    description: "협력 중. BRIN 과학기술인재부(Deputy for Human Resources of Science and Technology)와 한성대학교 지식서비스&컨설팅대학원 간 연구 기반 석·박사 공동 지도 프로그램(HANS-BRIN Program) 협력"
+    description: "협력 중. BRIN 과학기술인재부(Deputy for Human Resources of Science and Technology)와 한성대학교 지식서비스&컨설팅대학원 간 연구 기반 석사, 박사 공동 지도 프로그램(HANS-BRIN Program) 협력"
     event: ""
     url: https://www.brin.go.id
   - country: 라오스
@@ -50,7 +50,7 @@ list:
     abbr: MOIC
     logo: /images/partners/moic-lao.png
     status: intent
-    description: 협력 의향 확인. 라오스 산업통상부 장관 명의 서한(2019. 9. 24.)으로 'ICT 기반 중소기업·청년창업 육성 사업' 공동 추진 의향을 밝힘(한성대학교 지식서비스&컨설팅대학원)
+    description: 협력 의향 확인. 라오스 산업통상부 장관 명의 서한(2019. 9. 24.)으로 'ICT 기반 중소기업, 청년창업 육성 사업' 공동 추진 의향을 밝힘(한성대학교 지식서비스&컨설팅대학원)
     event: ""
     url: https://www.moic.gov.la
 domestic:
@@ -88,7 +88,7 @@ domestic:
   - name: "(사)한국에듀테크산업협회"
     name_en: "Korea EdTech Industry Association (KETIA)"
     logo: /images/partners/ketia.png
-domestic_text: 현장 실습, 기업 상담, 특강을 함께하는 국내 기업·기관은 게재에 동의한 곳부터 소개합니다.
+domestic_text: 현장 실습, 기업 상담, 특강을 함께하는 국내 기업, 기관은 게재에 동의한 곳부터 소개합니다.
 memo: >-
   추가 협약 대학 명단. 국내 기업은 겸임교수 소속 회사(2026. 10. 7. 반영, 아이쎄오는 폐업으로 제외)와 지식서비스&컨설팅대학원 MOU 기관(2026. 10. 8. 반영):
   성남산업진흥원·중소기업 국제관세무역자문센터 협동조합(3자 업무협약 2025. 7. 10., 2년), ㈜케이와이(산학협력 업무제휴 2026. 1. 21., 3년),

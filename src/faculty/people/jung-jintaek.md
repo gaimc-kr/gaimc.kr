@@ -2,11 +2,11 @@
 name: 정진택
 name_en: Jung, Jin-Taek
 category: 특임명예교수
-position: 학과장·특임명예교수
+position: 학과장, 특임명예교수
 order: 1
 photo: /images/faculty/jung-jintaek.jpg
 has_profile: true
-academic: 한성대학교 글로벌AI경영컨설팅학과 학과장·특임명예교수
+academic: 한성대학교 글로벌AI경영컨설팅학과 학과장, 특임명예교수
 industry: 서울시 ICT 투자유치 자문위원장
 email: jungjt@hansung.ac.kr
 education:

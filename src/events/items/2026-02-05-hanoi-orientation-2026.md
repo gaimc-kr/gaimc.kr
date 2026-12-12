@@ -3,7 +3,7 @@ title: 2026학년도 1학기 신입생 하노이 입학 오리엔테이션
 title_en: Pre-Departure Orientation for Spring 2026 New Students in Hanoi
 date: 2026-02-05
 place: 베트남 하노이
-participants: 2026학년도 1학기 신입생(4기), 학교·학과 관계자
+participants: 2026학년도 1학기 신입생(4기), 학교, 학과 관계자
 summary: 입국을 앞둔 4기 신입생들에게 하노이에서 입국 전 절차와 한국 생활을 안내했다.
 status: done
 cover: /images/events/20260205_fbhanoi_00.jpg

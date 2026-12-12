@@ -3,7 +3,7 @@ title: 2026 추계 학술세미나(남이섬)
 title_en: 2026 Autumn Academic Seminar on Nami Island
 date: 2026-11-06
 place: 호텔 정관루 세미나실, 남이섬(강원 춘천)
-participants: 영어트랙과정 1·2학기 학생(방글라데시·베트남), 인솔 교수진 5명
+participants: 영어트랙과정 1, 2학기 학생(방글라데시, 베트남), 인솔 교수진 5명
 summary: 학생들이 2026 산업 AI EXPO 현장학습에서 얻은 통찰을 발표하고, 학생이 만든 영문 학과 홍보 영상을 함께 소개했다.
 status: done
 cover: /images/events/20261106_nami_19.jpg
@@ -90,8 +90,8 @@ gallery:
   caption: 세미나실에서 「2026 추계 학술세미나」 현수막을 들고 함께한 인솔 교수진과 학생들
   group: 기념사진
 - image: /images/events/20261106_nami_20.jpg
-  alt: 현수막 뒤 가운데에 앉은 인솔 교수진(정진택 원장, 박양수·권연재·김내영 교수, 한필연 특강연사)과 학생들
-  caption: 현수막 뒤 가운데에 앉은 인솔 교수진(정진택 원장, 박양수·권연재·김내영 교수, 한필연 특강연사)과 학생들
+  alt: 현수막 뒤 가운데에 앉은 인솔 교수진(정진택 원장, 박양수, 권연재, 김내영 교수, 한필연 특강연사)과 학생들
+  caption: 현수막 뒤 가운데에 앉은 인솔 교수진(정진택 원장, 박양수, 권연재, 김내영 교수, 한필연 특강연사)과 학생들
   group: 기념사진
 - image: /images/events/20261106_nami_21.jpg
   alt: 기념품을 받은 교수진과 학생들
@@ -510,7 +510,7 @@ vi:
 
     Trước hội thảo, các thành viên cùng tham quan đảo Nami và giao lưu giữa khung cảnh cuối thu. Khoa dự kiến duy trì thường xuyên các hoạt động kết nối học tập thực tế với thuyết trình học thuật, giúp sinh viên chuyển những hiểu biết từ doanh nghiệp thành năng lực nghiên cứu và định hướng nghề nghiệp.
 ---
-한성대학교 지식서비스&컨설팅대학원 글로벌AI경영컨설팅학과는 2026년 11월 6일(금) 남이섬 호텔 정관루 세미나실에서 「2026 추계 학술세미나」를 열었다. 학생들이 학기 중 현장학습에서 보고 배운 내용을 연구와 발표로 정리해 공유하는 자리로, 영어트랙과정 1·2학기 학생들(방글라데시·베트남 출신)과 정진택 원장, 박양수·권연재·김내영 교수, 한필연 특강연사 등 인솔 교수진이 함께했다.
+한성대학교 지식서비스&컨설팅대학원 글로벌AI경영컨설팅학과는 2026년 11월 6일(금) 남이섬 호텔 정관루 세미나실에서 「2026 추계 학술세미나」를 열었다. 학생들이 학기 중 현장학습에서 보고 배운 내용을 연구와 발표로 정리해 공유하는 자리로, 영어트랙과정 1, 2학기 학생들(방글라데시, 베트남 출신)과 정진택 원장, 박양수, 권연재, 김내영 교수, 한필연 특강연사 등 인솔 교수진이 함께했다.
 
 이번 세미나의 중심 주제는 10월 학생들이 참관한 「2026 산업 AI EXPO」였다. Mouedul Haque Shawon 학생과 팀은 「Bridging Visions: Our Journey Through AI Expo Korea 2026」을 주제로, 엑스포에서 기업과 처음 만난 순간부터 이후 협력 가능성까지 이어지는 과정을 발표했다. Akram SM 학생은 「Industrial AI in Action: Expo Overview & Key Insights」에서 Physical AI, AI 제조, AI 물류, 스마트 에너지 등 분야별로 엑스포에서 확인한 기술과 기업 사례를 정리하고, 기업 네트워킹에서 얻은 협력 기회와 앞으로의 실행 계획을 제시했다.
 

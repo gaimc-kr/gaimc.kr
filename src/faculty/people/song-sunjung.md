@@ -14,8 +14,8 @@ counts:
   projects: 7
 keywords:
 - 재무전략/CFO
-- 관리회계·원가분석
-- 유동성·자금관리
+- 관리회계, 원가분석
+- 유동성, 자금관리
 - 생성형 AI 경영
 - 신기술 수용의도
 education:

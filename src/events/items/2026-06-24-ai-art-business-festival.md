@@ -3,8 +3,8 @@ title: 2026 AI Art & Business Festival
 title_en: The 1st Global AI Creation and Business Week
 date: 2026-06-24
 end_date: 2026-06-29
-place: 서울 인사동 마루아트센터 5관(본관 2층)·그랜드관(본관 3층)
-summary: 인사동 마루아트센터에서 AI 아트 초대전과 학과 졸업작품 전시, 개회식·시상식, 세미나, 다국적 학생 대상 AI 비즈니스 교육을 6일간 진행했습니다.
+place: 서울 인사동 마루아트센터 5관(본관 2층), 그랜드관(본관 3층)
+summary: 인사동 마루아트센터에서 AI 아트 초대전과 학과 졸업작품 전시, 개회식, 시상식, 세미나, 다국적 학생 대상 AI 비즈니스 교육을 6일간 진행했습니다.
 status: done
 cover: /images/events/ai-festival-2026-1.jpg
 cover_alt: 개막식에서 내빈과 학과 교수진이 함께한 기념 촬영
@@ -71,7 +71,7 @@ gallery:
   group: 전시
 program:
 - time: 6. 24. 14:00
-  text: '1부 개회식(사회 김내영 교수): 개회선언, 개회사, 축사, 격려사, 시상식(공로상·우수작품상)'
+  text: '1부 개회식(사회 김내영 교수): 개회선언, 개회사, 축사, 격려사, 시상식(공로상, 우수작품상)'
 - time: 6. 24. 15:00
   text: '2부 세미나: 전시 작품 도슨트, 글로벌 AI 창작 교육과정 소개, 글로벌 AI 비즈니스 교육과정 소개'
 - time: 6. 24. 16:00
@@ -79,7 +79,7 @@ program:
 - time: 6. 24. ~ 6. 29.
   text: AI Art 작가 초대 전시(5관), 글로벌AI경영컨설팅학과 졸업작품 전시(그랜드관)
 - time: 6. 24. ~ 6. 29.
-  text: 다국적 학생 대상 AI 비즈니스 교육(AI 에이전트 리터러시·노코드 자동화 기반 비즈니스 모델 설계와 검증)
+  text: 다국적 학생 대상 AI 비즈니스 교육(AI 에이전트 리터러시, 노코드 자동화 기반 비즈니스 모델 설계와 검증)
 topics:
 - 전통 예술의 거리 인사동에서 만나는 AI 아트와 비즈니스
 - 생성형 AI를 활용한 예술 창작과 사업화 가능한 비즈니스 모델(BM)
@@ -101,7 +101,7 @@ partners:
 - 한성대학교 지식서비스&컨설팅대학원
 - 글로벌 K
 links:
-- label: 행사 갤러리 (작품 영상 152편·현장 사진)
+- label: 행사 갤러리 (작품 영상 152편, 현장 사진)
   url: /events/ai-art-business-festival/gallery/
 - label: 언론 보도 모음
   url: /news/ai-festival-press/

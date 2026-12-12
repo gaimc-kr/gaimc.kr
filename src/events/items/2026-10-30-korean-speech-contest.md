@@ -1,5 +1,5 @@
 ---
-title: 제14회 외국인 한국어 뽐내기대회 우수상·장려상 수상
+title: 제14회 외국인 한국어 뽐내기대회 우수상, 장려상 수상
 title_en: '14th Korean Speaking Contest for Foreigners: Excellence and Encouragement Awards'
 date: 2026-10-30
 place: 한성대학교 낙산관 대강당
@@ -107,7 +107,7 @@ program:
 - time: '14:00'
   text: 개회, 이창원 총장 축사
 - time: 본선
-  text: 팀별 한국어 무대(만담·콩트·토론·합창 등, 6~7분)
+  text: 팀별 한국어 무대(만담, 콩트, 토론, 합창 등, 6~7분)
 - time: 시상
   text: 1학년 팀 우수상, 2학년 팀 장려상(청산유수상)
 topics: []

@@ -9,7 +9,7 @@ name_en: Lee, Hyoung-yong
 photo: /images/faculty/lee-hyungyong.jpg
 email: leemit@hansung.kr
 phone: 02-760-5960
-academic: 한성대학교 사회과학부 회계·재무경영트랙, 비즈니스애널리틱스트랙 교수
+academic: 한성대학교 사회과학부 회계, 재무경영트랙, 비즈니스애널리틱스트랙 교수
 keywords:
 - 경영공학
 papers:

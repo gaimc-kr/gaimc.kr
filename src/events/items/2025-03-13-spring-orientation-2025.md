@@ -3,7 +3,7 @@ title: 2025학년도 1학기 유학생 오리엔테이션과 개강
 title_en: 2025 Spring Orientation for International Students and Start of Semester
 date: 2025-03-13
 place: 한성대학교
-participants: 학과 신입생·재학생, 교수진
+participants: 학과 신입생, 재학생, 교수진
 summary: 2025학년도 1학기 신입 유학생 오리엔테이션과 입학을 축하하고, 개강 모임으로 새 학기를 시작했다.
 status: done
 cover: /images/events/20250313_fbspring_00.jpg
