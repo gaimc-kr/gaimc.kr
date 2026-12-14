@@ -18,6 +18,9 @@ gallery:
 - image: /images/events/20261214_dongil_03.jpg
   alt: "한국어와 베트남어로 응원의 메시지를 전하는 (주)동일전자 전은진 실장"
   caption: "한국어와 베트남어로 응원의 메시지를 전하는 (주)동일전자 전은진 실장"
+- image: /images/events/20261214_dongil_06.jpg
+  alt: "응원 발표를 듣는 교수진, 유학생과 (주)동일전자 관계자"
+  caption: "응원 발표를 듣는 교수진, 유학생과 (주)동일전자 관계자"
 - image: /images/events/20261214_dongil_04.jpg
   alt: "(주)동일전자 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
   caption: "(주)동일전자 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
@@ -41,7 +44,7 @@ links:
 topics: []
 faculty: []
 partners: []
-memo: "2026. 12. 14. 학과장 요청(드라이브 동일전자_MOU_학생IPP활동_20261214 폴더). 사진은 학과장 얼굴이 나온 것 중심으로 중복 없이 5장 선정(06 단체는 07과 중복, 09는 08과 중복, 10~16, 18은 17과 중복, 19 식사와 IMG_0021~0028 발표 장면은 제외). 협약 명칭, 일시, 장소는 협약식 화면과 협약서 초안 기준. 협약서 초안, 서명본은 내부 문서라 게시하지 않음. 동일전자 대표 이름은 자료에 없어 직함만 표기. 응원 발표 PDF는 동일전자 발표 자료 원본(학과장 요청으로 게시)."
+memo: "2026. 12. 14. 학과장 요청(드라이브 동일전자_MOU_학생IPP활동_20261214 폴더). 사진은 학과장 얼굴이 나온 것 중심으로 중복 없이 5장 선정, 12. 14. 권연재 박사 카톡 추가분(20~27번) 중 중복 아닌 20번 1장 추가(06 단체는 07과 중복, 09는 08과 중복, 10~16, 18은 17과 중복, 19 식사와 IMG_0021~0028 발표 장면은 제외). 협약 명칭, 일시, 장소는 협약식 화면과 협약서 초안 기준. 협약서 초안, 서명본은 내부 문서라 게시하지 않음. 동일전자 대표 이름은 자료에 없어 직함만 표기. 응원 발표 PDF는 동일전자 발표 자료 원본(학과장 요청으로 게시)."
 en:
   title: "Knowledge Service & Consulting Graduate School signs MOU with Dongil Electronics, with a cheering talk for international students"
   place: Mirae Hall B104, Hansung University
@@ -58,6 +61,9 @@ en:
   - image: /images/events/20261214_dongil_03.jpg
     alt: "Jeon Eun-jin of Dongil Electronics cheering on students in Korean and Vietnamese"
     caption: "Jeon Eun-jin of Dongil Electronics cheering on students in Korean and Vietnamese"
+  - image: /images/events/20261214_dongil_06.jpg
+    alt: "Faculty, international students and Dongil Electronics listening to the cheering talk"
+    caption: "Faculty, international students and Dongil Electronics listening to the cheering talk"
   - image: /images/events/20261214_dongil_04.jpg
     alt: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to the CEO of Dongil Electronics"
     caption: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to the CEO of Dongil Electronics"
@@ -102,6 +108,9 @@ vi:
   - image: /images/events/20261214_dongil_03.jpg
     alt: "Bà Jeon Eun-jin, Dongil Electronics, gửi lời cổ vũ bằng tiếng Hàn và tiếng Việt"
     caption: "Bà Jeon Eun-jin, Dongil Electronics, gửi lời cổ vũ bằng tiếng Hàn và tiếng Việt"
+  - image: /images/events/20261214_dongil_06.jpg
+    alt: "Giảng viên, học viên quốc tế và Dongil Electronics lắng nghe phần phát biểu cổ vũ"
+    caption: "Giảng viên, học viên quốc tế và Dongil Electronics lắng nghe phần phát biểu cổ vũ"
   - image: /images/events/20261214_dongil_04.jpg
     alt: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics"
     caption: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics"
