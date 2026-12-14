@@ -13,8 +13,8 @@ gallery:
   alt: "업무협약 체결식을 마치고 (주)동일전자 관계자, 교수진과 함께"
   caption: "업무협약 체결식을 마치고 (주)동일전자 관계자, 교수진과 함께"
 - image: /images/events/20261214_dongil_02.jpg
-  alt: "협약서를 들고 기념 촬영하는 (주)동일전자 대표와 정진택 원장"
-  caption: "협약서를 들고 기념 촬영하는 (주)동일전자 대표와 정진택 원장"
+  alt: "협약서를 들고 기념 촬영하는 (주)동일전자 전동배 대표와 정진택 원장"
+  caption: "협약서를 들고 기념 촬영하는 (주)동일전자 전동배 대표와 정진택 원장"
 - image: /images/events/20261214_dongil_03.jpg
   alt: "한국어와 베트남어로 응원의 메시지를 전하는 (주)동일전자 전은진 실장"
   caption: "한국어와 베트남어로 응원의 메시지를 전하는 (주)동일전자 전은진 실장"
@@ -22,14 +22,14 @@ gallery:
   alt: "응원 발표를 듣는 교수진, 유학생과 (주)동일전자 관계자"
   caption: "응원 발표를 듣는 교수진, 유학생과 (주)동일전자 관계자"
 - image: /images/events/20261214_dongil_04.jpg
-  alt: "(주)동일전자 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
-  caption: "(주)동일전자 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
+  alt: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
+  caption: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
 - image: /images/events/20261214_dongil_05.jpg
   alt: "체결식에 함께한 유학생, 교수진과 (주)동일전자 관계자"
   caption: "체결식에 함께한 유학생, 교수진과 (주)동일전자 관계자"
 program:
 - time: "업무협약 체결"
-  text: "협약서 서명과 기념 촬영(정진택 원장, (주)동일전자 대표)"
+  text: "협약서 서명과 기념 촬영(정진택 원장, (주)동일전자 전동배 대표)"
 - time: "응원 발표"
   text: "(주)동일전자 전은진 실장, 한국어와 베트남어로 회사 소개와 응원의 메시지"
 - time: "마무리"
@@ -44,7 +44,7 @@ links:
 topics: []
 faculty: []
 partners: []
-memo: "2026. 12. 14. 학과장 요청(드라이브 동일전자_MOU_학생IPP활동_20261214 폴더). 사진은 학과장 얼굴이 나온 것 중심으로 중복 없이 5장 선정, 12. 14. 권연재 박사 카톡 추가분(20~27번) 중 중복 아닌 20번 1장 추가(06 단체는 07과 중복, 09는 08과 중복, 10~16, 18은 17과 중복, 19 식사와 IMG_0021~0028 발표 장면은 제외). 협약 명칭, 일시, 장소는 협약식 화면과 협약서 초안 기준. 협약서 초안, 서명본은 내부 문서라 게시하지 않음. 동일전자 대표 이름은 자료에 없어 직함만 표기. 응원 발표 PDF는 동일전자 발표 자료 원본으로, 동일전자 동의를 받아 그대로 게시(실명 포함 가능, 2026. 12. 14. 학과장 확인). 학과장 검토 후 동일전자 담당자(발표자)에게 링크 전달 예정."
+memo: "2026. 12. 14. 학과장 요청(드라이브 동일전자_MOU_학생IPP활동_20261214 폴더). 사진은 학과장 얼굴이 나온 것 중심으로 중복 없이 5장 선정, 12. 14. 권연재 박사 카톡 추가분(20~27번) 중 중복 아닌 20번 1장 추가(06 단체는 07과 중복, 09는 08과 중복, 10~16, 18은 17과 중복, 19 식사와 IMG_0021~0028 발표 장면은 제외). 협약 명칭, 일시, 장소는 협약식 화면과 협약서 초안 기준. 협약서 초안, 서명본은 내부 문서라 게시하지 않음. 동일전자 대표 이름(전동배)은 동일전자 홈페이지(dongilmotor.com) 하단 회사 정보 기준(2026. 12. 14. 학과장 요청으로 실명 표기). 응원 발표 PDF는 동일전자 발표 자료 원본으로, 동일전자 동의를 받아 그대로 게시(실명 포함 가능, 2026. 12. 14. 학과장 확인). 학과장 검토 후 동일전자 담당자(발표자)에게 링크 전달 예정."
 en:
   title: "Knowledge Service & Consulting Graduate School signs MOU with Dongil Electronics, with a cheering talk for international students"
   place: Mirae Hall B104, Hansung University
@@ -56,8 +56,8 @@ en:
     alt: "With Dongil Electronics and faculty after the MOU signing"
     caption: "With Dongil Electronics and faculty after the MOU signing"
   - image: /images/events/20261214_dongil_02.jpg
-    alt: "The CEO of Dongil Electronics and Dean Jung Jin-taek holding the signed agreement"
-    caption: "The CEO of Dongil Electronics and Dean Jung Jin-taek holding the signed agreement"
+    alt: "Jeon Dong-bae, CEO of Dongil Electronics, and Dean Jung Jin-taek holding the signed agreement"
+    caption: "Jeon Dong-bae, CEO of Dongil Electronics, and Dean Jung Jin-taek holding the signed agreement"
   - image: /images/events/20261214_dongil_03.jpg
     alt: "Jeon Eun-jin of Dongil Electronics cheering on students in Korean and Vietnamese"
     caption: "Jeon Eun-jin of Dongil Electronics cheering on students in Korean and Vietnamese"
@@ -65,14 +65,14 @@ en:
     alt: "Faculty, international students and Dongil Electronics listening to the cheering talk"
     caption: "Faculty, international students and Dongil Electronics listening to the cheering talk"
   - image: /images/events/20261214_dongil_04.jpg
-    alt: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to the CEO of Dongil Electronics"
-    caption: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to the CEO of Dongil Electronics"
+    alt: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
+    caption: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
   - image: /images/events/20261214_dongil_05.jpg
     alt: "International students, faculty and Dongil Electronics at the ceremony"
     caption: "International students, faculty and Dongil Electronics at the ceremony"
   program:
   - time: "MOU signing"
-    text: "Signing and photos (Dean Jung Jin-taek and the CEO of Dongil Electronics)"
+    text: "Signing and photos (Dean Jung Jin-taek and Jeon Dong-bae, CEO of Dongil Electronics)"
   - time: "Cheering talk"
     text: "Jeon Eun-jin, Dongil Electronics: the company and a message of encouragement, in Korean and Vietnamese"
   - time: "Closing"
@@ -85,7 +85,7 @@ en:
   - label: "Global IPP job matching in progress"
     url: /events/ipp-job-interviews/
   body: |-
-    On Monday, December 14, Hansung University's Graduate School of Knowledge Service & Consulting and Dongil Electronics Co., Ltd. held an MOU signing ceremony in Mirae Hall B104. Dean Jung Jin-taek and the CEO of Dongil Electronics signed the agreement, joined by Prof. Park Yang Soo and other faculty members and students of the department.
+    On Monday, December 14, Hansung University's Graduate School of Knowledge Service & Consulting and Dongil Electronics Co., Ltd. held an MOU signing ceremony in Mirae Hall B104. Dean Jung Jin-taek and Jeon Dong-bae, CEO of Dongil Electronics, signed the agreement, joined by Prof. Park Yang Soo and other faculty members and students of the department.
 
     Under the agreement, the two organizations will work together on exchanges of consulting professionals and technology innovation experts, technology innovation consulting and related education, and knowledge sharing.
 
@@ -103,8 +103,8 @@ vi:
     alt: "Cùng Dongil Electronics và giảng viên sau lễ ký MOU"
     caption: "Cùng Dongil Electronics và giảng viên sau lễ ký MOU"
   - image: /images/events/20261214_dongil_02.jpg
-    alt: "Giám đốc Dongil Electronics và Viện trưởng Jung Jin-taek cầm biên bản đã ký"
-    caption: "Giám đốc Dongil Electronics và Viện trưởng Jung Jin-taek cầm biên bản đã ký"
+    alt: "Giám đốc Dongil Electronics Jeon Dong-bae và Viện trưởng Jung Jin-taek cầm biên bản đã ký"
+    caption: "Giám đốc Dongil Electronics Jeon Dong-bae và Viện trưởng Jung Jin-taek cầm biên bản đã ký"
   - image: /images/events/20261214_dongil_03.jpg
     alt: "Bà Jeon Eun-jin, Dongil Electronics, gửi lời cổ vũ bằng tiếng Hàn và tiếng Việt"
     caption: "Bà Jeon Eun-jin, Dongil Electronics, gửi lời cổ vũ bằng tiếng Hàn và tiếng Việt"
@@ -112,14 +112,14 @@ vi:
     alt: "Giảng viên, học viên quốc tế và Dongil Electronics lắng nghe phần phát biểu cổ vũ"
     caption: "Giảng viên, học viên quốc tế và Dongil Electronics lắng nghe phần phát biểu cổ vũ"
   - image: /images/events/20261214_dongil_04.jpg
-    alt: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics"
-    caption: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics"
+    alt: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
+    caption: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
   - image: /images/events/20261214_dongil_05.jpg
     alt: "Học viên quốc tế, giảng viên và Dongil Electronics tại buổi lễ"
     caption: "Học viên quốc tế, giảng viên và Dongil Electronics tại buổi lễ"
   program:
   - time: "Ký MOU"
-    text: "Ký biên bản và chụp ảnh lưu niệm (Viện trưởng Jung Jin-taek, Giám đốc Dongil Electronics)"
+    text: "Ký biên bản và chụp ảnh lưu niệm (Viện trưởng Jung Jin-taek, Giám đốc Dongil Electronics Jeon Dong-bae)"
   - time: "Phát biểu cổ vũ"
     text: "Bà Jeon Eun-jin, Dongil Electronics: giới thiệu công ty và lời cổ vũ bằng tiếng Hàn và tiếng Việt"
   - time: "Kết thúc"
@@ -132,7 +132,7 @@ vi:
   - label: "Kết nối việc làm Global IPP đang diễn ra"
     url: /events/ipp-job-interviews/
   body: |-
-    Thứ Hai ngày 14/12, Trường Sau đại học Dịch vụ Tri thức & Tư vấn, Đại học Hansung và Công ty TNHH Dongil Electronics đã tổ chức lễ ký biên bản ghi nhớ (MOU) tại phòng B104, Tòa Mirae. Viện trưởng Jung Jin-taek và Giám đốc Dongil Electronics ký biên bản, với sự tham dự của giáo sư Park Yang Soo cùng các giảng viên và học viên của Khoa.
+    Thứ Hai ngày 14/12, Trường Sau đại học Dịch vụ Tri thức & Tư vấn, Đại học Hansung và Công ty TNHH Dongil Electronics đã tổ chức lễ ký biên bản ghi nhớ (MOU) tại phòng B104, Tòa Mirae. Viện trưởng Jung Jin-taek và Giám đốc Dongil Electronics Jeon Dong-bae ký biên bản, với sự tham dự của giáo sư Park Yang Soo cùng các giảng viên và học viên của Khoa.
 
     Theo biên bản, hai bên sẽ hợp tác trao đổi chuyên gia tư vấn và chuyên gia đổi mới công nghệ, tư vấn đổi mới công nghệ và đào tạo liên quan, cũng như chia sẻ tri thức.
 
@@ -140,7 +140,7 @@ vi:
 
     Dongil Electronics là một trong các doanh nghiệp kết nối việc làm của chương trình Global IPP (đào tạo – thực tế – việc làm) của Khoa; tháng 11, học viên đã đến trụ sở tại Yongin để phỏng vấn trực tiếp và tham quan nhà xưởng. Từ biên bản này, Khoa sẽ tiếp tục đào tạo gắn với thực tế và kết nối việc làm cùng các doanh nghiệp.
 ---
-12월 14일(월) 한성대학교 미래관 B104호에서 한성대학교 지식서비스&컨설팅대학원과 (주)동일전자의 업무협약(MOU) 체결식이 열렸다. 정진택 원장과 (주)동일전자 대표가 협약서에 서명했고, 박양수 교수를 비롯한 학과 교수진과 학생들이 함께했다.
+12월 14일(월) 한성대학교 미래관 B104호에서 한성대학교 지식서비스&컨설팅대학원과 (주)동일전자의 업무협약(MOU) 체결식이 열렸다. 정진택 원장과 (주)동일전자 전동배 대표가 협약서에 서명했고, 박양수 교수를 비롯한 학과 교수진과 학생들이 함께했다.
 
 두 기관은 이번 협약으로 컨설팅 전문인력과 기술혁신 전문가 교류, 기술혁신 컨설팅과 관련 교육, 지식 공유에 협력하기로 했다.
 
