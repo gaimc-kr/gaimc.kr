@@ -85,7 +85,7 @@ en:
   - label: "Global IPP job matching in progress"
     url: /events/ipp-job-interviews/
   body: |-
-    On Monday, December 14, Hansung University's Graduate School of Knowledge Service & Consulting and Dongil Electronics Co., Ltd. held an MOU signing ceremony in Mirae Hall B104. Dean Jung Jin-taek and Jeon Dong-bae, CEO of Dongil Electronics, signed the agreement, joined by Prof. Park Yang Soo and other faculty members and students of the department.
+    On Monday, December 14, Hansung University's Graduate School of Knowledge Service & Consulting and Dongil Electronics Co., Ltd. held an MOU signing ceremony in Mirae Hall B104. Dean Jung Jin-taek and Jeon Dong-bae, CEO of Dongil Electronics, signed the agreement, joined by faculty members and students of the department.
 
     Under the agreement, the two organizations will work together on exchanges of consulting professionals and technology innovation experts, technology innovation consulting and related education, and knowledge sharing.
 
@@ -132,7 +132,7 @@ vi:
   - label: "Kết nối việc làm Global IPP đang diễn ra"
     url: /events/ipp-job-interviews/
   body: |-
-    Thứ Hai ngày 14/12, Trường Sau đại học Dịch vụ Tri thức & Tư vấn, Đại học Hansung và Công ty TNHH Dongil Electronics đã tổ chức lễ ký biên bản ghi nhớ (MOU) tại phòng B104, Tòa Mirae. Viện trưởng Jung Jin-taek và Giám đốc Dongil Electronics Jeon Dong-bae ký biên bản, với sự tham dự của giáo sư Park Yang Soo cùng các giảng viên và học viên của Khoa.
+    Thứ Hai ngày 14/12, Trường Sau đại học Dịch vụ Tri thức & Tư vấn, Đại học Hansung và Công ty TNHH Dongil Electronics đã tổ chức lễ ký biên bản ghi nhớ (MOU) tại phòng B104, Tòa Mirae. Viện trưởng Jung Jin-taek và Giám đốc Dongil Electronics Jeon Dong-bae ký biên bản, với sự tham dự của các giảng viên và học viên của Khoa.
 
     Theo biên bản, hai bên sẽ hợp tác trao đổi chuyên gia tư vấn và chuyên gia đổi mới công nghệ, tư vấn đổi mới công nghệ và đào tạo liên quan, cũng như chia sẻ tri thức.
 
@@ -140,7 +140,7 @@ vi:
 
     Dongil Electronics là một trong các doanh nghiệp kết nối việc làm của chương trình Global IPP (đào tạo – thực tế – việc làm) của Khoa; tháng 11, học viên đã đến trụ sở tại Yongin để phỏng vấn trực tiếp và tham quan nhà xưởng. Từ biên bản này, Khoa sẽ tiếp tục đào tạo gắn với thực tế và kết nối việc làm cùng các doanh nghiệp.
 ---
-12월 14일(월) 한성대학교 미래관 B104호에서 한성대학교 지식서비스&컨설팅대학원과 (주)동일전자의 업무협약(MOU) 체결식이 열렸다. 정진택 원장과 (주)동일전자 전동배 대표가 협약서에 서명했고, 박양수 교수를 비롯한 학과 교수진과 학생들이 함께했다.
+12월 14일(월) 한성대학교 미래관 B104호에서 한성대학교 지식서비스&컨설팅대학원과 (주)동일전자의 업무협약(MOU) 체결식이 열렸다. 정진택 원장과 (주)동일전자 전동배 대표가 협약서에 서명했고, 학과 교수진과 학생들이 함께했다.
 
 두 기관은 이번 협약으로 컨설팅 전문인력과 기술혁신 전문가 교류, 기술혁신 컨설팅과 관련 교육, 지식 공유에 협력하기로 했다.
 
