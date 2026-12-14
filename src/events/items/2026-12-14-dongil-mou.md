@@ -22,8 +22,8 @@ gallery:
   alt: "응원 발표를 듣는 교수진, 유학생과 (주)동일전자 관계자"
   caption: "응원 발표를 듣는 교수진, 유학생과 (주)동일전자 관계자"
 - image: /images/events/20261214_dongil_04.jpg
-  alt: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
-  caption: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장과 박양수 교수"
+  alt: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장"
+  caption: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장"
 - image: /images/events/20261214_dongil_05.jpg
   alt: "체결식에 함께한 유학생, 교수진과 (주)동일전자 관계자"
   caption: "체결식에 함께한 유학생, 교수진과 (주)동일전자 관계자"
@@ -65,8 +65,8 @@ en:
     alt: "Faculty, international students and Dongil Electronics listening to the cheering talk"
     caption: "Faculty, international students and Dongil Electronics listening to the cheering talk"
   - image: /images/events/20261214_dongil_04.jpg
-    alt: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
-    caption: "Dean Jung Jin-taek and Prof. Park Yang Soo presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
+    alt: "Dean Jung Jin-taek presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
+    caption: "Dean Jung Jin-taek presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
   - image: /images/events/20261214_dongil_05.jpg
     alt: "International students, faculty and Dongil Electronics at the ceremony"
     caption: "International students, faculty and Dongil Electronics at the ceremony"
@@ -112,8 +112,8 @@ vi:
     alt: "Giảng viên, học viên quốc tế và Dongil Electronics lắng nghe phần phát biểu cổ vũ"
     caption: "Giảng viên, học viên quốc tế và Dongil Electronics lắng nghe phần phát biểu cổ vũ"
   - image: /images/events/20261214_dongil_04.jpg
-    alt: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
-    caption: "Viện trưởng Jung Jin-taek và giáo sư Park Yang Soo trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
+    alt: "Viện trưởng Jung Jin-taek trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
+    caption: "Viện trưởng Jung Jin-taek trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
   - image: /images/events/20261214_dongil_05.jpg
     alt: "Học viên quốc tế, giảng viên và Dongil Electronics tại buổi lễ"
     caption: "Học viên quốc tế, giảng viên và Dongil Electronics tại buổi lễ"
