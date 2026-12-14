@@ -89,7 +89,7 @@ en:
 
     Under the agreement, the two organizations will work together on exchanges of consulting professionals and technology innovation experts, technology innovation consulting and related education, and knowledge sharing.
 
-    After the signing, Jeon Eun-jin of Dongil Electronics gave international students a message of “cheering” (Cổ vũ) in Korean and Vietnamese. She introduced the company, which has made motors since 2004, its workplace where Korean and international employees work as one team, and a Hansung master's graduate who joined the company's research center, telling students: “Like the sun rising every morning, your tomorrow will shine too.”
+    After the signing, Jeon Eun-jin of Dongil Electronics gave international students a message of “cheering” (Cổ vũ) in Korean and Vietnamese. She introduced the company, which has made motors since 2004, its workplace where Korean and international employees work as one team, and a Hansung master's student who is about to join the company's research center, telling students: “Like the sun rising every morning, your tomorrow will shine too.”
 
     Dongil Electronics is one of the hiring partners in the department's Global IPP (education–field–employment) program; in November, students visited its Yongin headquarters for on-site interviews and a tour of its facilities. Building on this agreement, the department will continue field-based learning and job matching with partner companies.
 vi:
@@ -136,7 +136,7 @@ vi:
 
     Theo biên bản, hai bên sẽ hợp tác trao đổi chuyên gia tư vấn và chuyên gia đổi mới công nghệ, tư vấn đổi mới công nghệ và đào tạo liên quan, cũng như chia sẻ tri thức.
 
-    Sau lễ ký, bà Jeon Eun-jin, Dongil Electronics, gửi đến học viên quốc tế lời “cổ vũ” bằng tiếng Hàn và tiếng Việt. Bà giới thiệu công ty sản xuất động cơ từ năm 2004, môi trường nơi nhân viên người Hàn và người nước ngoài cùng làm việc như một đội, và câu chuyện của một cựu học viên thạc sĩ Đại học Hansung đã vào làm tại trung tâm nghiên cứu của công ty, rồi động viên: “Như mặt trời mọc mỗi sáng, ngày mai của các bạn cũng sẽ tỏa sáng.”
+    Sau lễ ký, bà Jeon Eun-jin, Dongil Electronics, gửi đến học viên quốc tế lời “cổ vũ” bằng tiếng Hàn và tiếng Việt. Bà giới thiệu công ty sản xuất động cơ từ năm 2004, môi trường nơi nhân viên người Hàn và người nước ngoài cùng làm việc như một đội, và câu chuyện của một học viên thạc sĩ Đại học Hansung sắp vào làm tại trung tâm nghiên cứu của công ty, rồi động viên: “Như mặt trời mọc mỗi sáng, ngày mai của các bạn cũng sẽ tỏa sáng.”
 
     Dongil Electronics là một trong các doanh nghiệp kết nối việc làm của chương trình Global IPP (đào tạo – thực tế – việc làm) của Khoa; tháng 11, học viên đã đến trụ sở tại Yongin để phỏng vấn trực tiếp và tham quan nhà xưởng. Từ biên bản này, Khoa sẽ tiếp tục đào tạo gắn với thực tế và kết nối việc làm cùng các doanh nghiệp.
 ---
@@ -144,6 +144,6 @@ vi:
 
 두 기관은 이번 협약으로 컨설팅 전문인력과 기술혁신 전문가 교류, 기술혁신 컨설팅과 관련 교육, 지식 공유에 협력하기로 했다.
 
-체결식에 이어 (주)동일전자 전은진 실장이 유학생들에게 한국어와 베트남어로 '응원(Cổ vũ)'의 메시지를 전했다. 2004년부터 모터를 만들어 온 회사 이야기와 한국인, 외국인 직원이 한 팀으로 일하는 현장, 한성대학교 석사과정을 거쳐 동일전자 연구소에 입사한 선배의 사례를 소개하며 "해가 뜨듯이, 여러분의 내일도 빛날 것"이라고 격려했다.
+체결식에 이어 (주)동일전자 전은진 실장이 유학생들에게 한국어와 베트남어로 '응원(Cổ vũ)'의 메시지를 전했다. 2004년부터 모터를 만들어 온 회사 이야기와 한국인, 외국인 직원이 한 팀으로 일하는 현장, 동일전자 연구소 입사를 앞둔 한성대학교 석사과정 선배의 사례를 소개하며 "해가 뜨듯이, 여러분의 내일도 빛날 것"이라고 격려했다.
 
 (주)동일전자는 학과의 글로벌 IPP(교육-현장-취업) 과정에 함께하는 채용연계 기업으로, 11월에는 학생들이 용인 본사를 찾아 현장 면접과 설비 견학을 했다. 학과는 이번 협약을 계기로 기업과 함께하는 현장 교육과 취업 연계를 이어 간다.
