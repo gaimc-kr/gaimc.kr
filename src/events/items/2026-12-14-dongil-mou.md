@@ -25,6 +25,7 @@ gallery:
   alt: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장"
   caption: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장"
 - image: /images/events/20261214_dongil_05.jpg
+  full: true
   alt: "체결식에 함께한 학생, 교수진과 (주)동일전자 관계자"
   caption: "체결식에 함께한 학생, 교수진과 (주)동일전자 관계자"
 program:
@@ -68,6 +69,7 @@ en:
     alt: "Dean Jung Jin-taek presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
     caption: "Dean Jung Jin-taek presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
   - image: /images/events/20261214_dongil_05.jpg
+    full: true
     alt: "Students, faculty and Dongil Electronics at the ceremony"
     caption: "Students, faculty and Dongil Electronics at the ceremony"
   program:
@@ -115,6 +117,7 @@ vi:
     alt: "Viện trưởng Jung Jin-taek trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
     caption: "Viện trưởng Jung Jin-taek trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
   - image: /images/events/20261214_dongil_05.jpg
+    full: true
     alt: "Học viên, giảng viên và Dongil Electronics tại buổi lễ"
     caption: "Học viên, giảng viên và Dongil Electronics tại buổi lễ"
   program:
