@@ -24,10 +24,9 @@ gallery:
 - image: /images/events/20261214_dongil_04.jpg
   alt: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장"
   caption: "(주)동일전자 전동배 대표에게 기념품을 전하는 정진택 원장"
-- image: /images/events/20261214_dongil_05.jpg
-  full: true
-  alt: "체결식에 함께한 학생, 교수진과 (주)동일전자 관계자"
-  caption: "체결식에 함께한 학생, 교수진과 (주)동일전자 관계자"
+- image: /images/events/20261214_dongil_07.jpg
+  alt: "'여러분은 앞으로 빛날 사람들입니다', (주)동일전자 전은진 실장의 응원 발표"
+  caption: "'여러분은 앞으로 빛날 사람들입니다', (주)동일전자 전은진 실장의 응원 발표"
 program:
 - time: "업무협약 체결"
   text: "협약서 서명과 기념 촬영(정진택 원장, (주)동일전자 전동배 대표)"
@@ -68,10 +67,9 @@ en:
   - image: /images/events/20261214_dongil_04.jpg
     alt: "Dean Jung Jin-taek presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
     caption: "Dean Jung Jin-taek presenting a gift to Jeon Dong-bae, CEO of Dongil Electronics"
-  - image: /images/events/20261214_dongil_05.jpg
-    full: true
-    alt: "Students, faculty and Dongil Electronics at the ceremony"
-    caption: "Students, faculty and Dongil Electronics at the ceremony"
+  - image: /images/events/20261214_dongil_07.jpg
+    alt: "“You are the people who will shine”: Jeon Eun-jin of Dongil Electronics cheering on students"
+    caption: "“You are the people who will shine”: Jeon Eun-jin of Dongil Electronics cheering on students"
   program:
   - time: "MOU signing"
     text: "Signing and photos (Dean Jung Jin-taek and Jeon Dong-bae, CEO of Dongil Electronics)"
@@ -116,10 +114,9 @@ vi:
   - image: /images/events/20261214_dongil_04.jpg
     alt: "Viện trưởng Jung Jin-taek trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
     caption: "Viện trưởng Jung Jin-taek trao quà lưu niệm cho Giám đốc Dongil Electronics Jeon Dong-bae"
-  - image: /images/events/20261214_dongil_05.jpg
-    full: true
-    alt: "Học viên, giảng viên và Dongil Electronics tại buổi lễ"
-    caption: "Học viên, giảng viên và Dongil Electronics tại buổi lễ"
+  - image: /images/events/20261214_dongil_07.jpg
+    alt: "“Các bạn là những người sẽ tỏa sáng”: bà Jeon Eun-jin, Dongil Electronics, cổ vũ học viên"
+    caption: "“Các bạn là những người sẽ tỏa sáng”: bà Jeon Eun-jin, Dongil Electronics, cổ vũ học viên"
   program:
   - time: "Ký MOU"
     text: "Ký biên bản và chụp ảnh lưu niệm (Viện trưởng Jung Jin-taek, Giám đốc Dongil Electronics Jeon Dong-bae)"
