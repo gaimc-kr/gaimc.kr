@@ -3,7 +3,7 @@ title: 지식서비스&컨설팅대학원, (주)동일전자와 업무협약 체
 title_en: "Knowledge Service & Consulting Graduate School signs MOU with Dongil Electronics"
 date: '2026-12-14'
 place: 한성대학교 미래관 B104호
-participants: 지식서비스&컨설팅대학원 교수진, (주)동일전자, 학과 유학생
+participants: 글로벌AI경영컨설팅학과 교수진, (주)동일전자, 학과 유학생
 summary: 한성대학교 지식서비스&컨설팅대학원과 (주)동일전자가 기술혁신, 컨설팅 분야 상호협력 업무협약을 맺었고, 동일전자는 유학생들에게 한국어와 베트남어로 응원의 메시지를 전했다.
 status: done
 cover: /images/events/20261214_dongil_01.jpg
@@ -48,7 +48,7 @@ memo: "2026. 12. 14. 학과장 요청(드라이브 동일전자_MOU_학생IPP활
 en:
   title: "Knowledge Service & Consulting Graduate School signs MOU with Dongil Electronics, with a cheering talk for international students"
   place: Mirae Hall B104, Hansung University
-  participants: Faculty of the Graduate School of Knowledge Service & Consulting, Dongil Electronics, international students
+  participants: Faculty of the Department of Global AI Business Consulting, Dongil Electronics, international students
   summary: Hansung University's Graduate School of Knowledge Service & Consulting and Dongil Electronics signed an MOU on cooperation in technology innovation and consulting, and Dongil Electronics cheered on international students in Korean and Vietnamese.
   cover_alt: "With Dongil Electronics and faculty after the MOU signing"
   gallery:
@@ -95,7 +95,7 @@ en:
 vi:
   title: "Trường Sau đại học Dịch vụ Tri thức & Tư vấn ký MOU với Dongil Electronics, kèm bài phát biểu cổ vũ học viên quốc tế"
   place: Phòng B104, Tòa Mirae, Đại học Hansung
-  participants: Giảng viên Trường Sau đại học Dịch vụ Tri thức & Tư vấn, Dongil Electronics, học viên quốc tế
+  participants: Giảng viên Khoa Tư vấn Quản trị AI Toàn cầu, Dongil Electronics, học viên quốc tế
   summary: Trường Sau đại học Dịch vụ Tri thức & Tư vấn, Đại học Hansung và Dongil Electronics đã ký biên bản ghi nhớ hợp tác trong lĩnh vực đổi mới công nghệ và tư vấn; Dongil Electronics gửi lời cổ vũ đến học viên quốc tế bằng tiếng Hàn và tiếng Việt.
   cover_alt: "Cùng Dongil Electronics và giảng viên sau lễ ký MOU"
   gallery:
