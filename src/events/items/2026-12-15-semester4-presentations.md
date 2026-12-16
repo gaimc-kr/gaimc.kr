@@ -7,7 +7,7 @@ participants: 한국어트랙 4학기 수강생
 summary: 2026 AI 산업 엑스포 학술대회 강의실 발표에서 4학기 학생들이 한국 기업의 AI 제품과 서비스를 베트남에서 3개월 동안 시범 적용하는 방안을 한국어로 제안했다.
 status: done
 cover: /images/events/20261215_s4_cover.jpg
-cover_alt: "4학기 강의실 발표를 듣는 한국어트랙 학생들"
+cover_alt: "발표하는 나랑토야(Chuluun-Uul Narantuya)와 이를 듣는 한국어트랙 학생들"
 gallery:
 - image: /images/events/20261218_conf_s01.jpg
   alt: "피부와 수면 데이터로 여는 베트남 건강증진 보험 시장 진출 제안 — 나랑토야(Chuluun-Uul Narantuya)"
@@ -51,7 +51,7 @@ en:
   place: Classroom, Hansung University
   participants: Korean-track semester 4 students
   summary: At the classroom session of the 2026 AI Industry Expo Academic Conference, semester 4 students proposed, in Korean, three-month pilots bringing Korean companies' AI products and services to Vietnam.
-  cover_alt: "Korean-track students listening to the semester 4 classroom presentations"
+  cover_alt: "Chuluun-Uul Narantuya presenting to Korean-track students"
   gallery:
   - image: /images/events/20261218_conf_s01.jpg
     alt: "Entering Vietnam’s health-promotion insurance market with skin and sleep data — Chuluun-Uul Narantuya"
@@ -107,7 +107,7 @@ vi:
   place: Phòng học, Đại học Hansung
   participants: Học viên học kỳ 4 chương trình tiếng Hàn
   summary: Tại buổi thuyết trình tại lớp của Hội thảo học thuật Triển lãm Công nghiệp AI 2026, học viên học kỳ 4 đề xuất bằng tiếng Hàn các kế hoạch thí điểm 3 tháng đưa sản phẩm, dịch vụ AI của doanh nghiệp Hàn Quốc vào Việt Nam.
-  cover_alt: "Học viên chương trình tiếng Hàn theo dõi buổi thuyết trình tại lớp học kỳ 4"
+  cover_alt: "Chuluun-Uul Narantuya thuyết trình trước học viên chương trình tiếng Hàn"
   gallery:
   - image: /images/events/20261218_conf_s01.jpg
     alt: "Đề xuất thâm nhập thị trường bảo hiểm nâng cao sức khỏe Việt Nam dựa trên dữ liệu làn da và giấc ngủ — Chuluun-Uul Narantuya"
