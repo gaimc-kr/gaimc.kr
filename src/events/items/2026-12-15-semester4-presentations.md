@@ -6,8 +6,8 @@ place: 한성대학교 강의실
 participants: 한국어트랙 4학기 수강생
 summary: 2026 AI 산업 엑스포 학술대회 강의실 발표에서 4학기 학생들이 한국 기업의 AI 제품과 서비스를 베트남에서 3개월 동안 시범 적용하는 방안을 한국어로 제안했다.
 status: done
-cover: /images/events/20261218_conf_s03.jpg
-cover_alt: "소아 건강 측정 솔루션의 베트남 진출 제안 — 부득쩡(Vu Duc Trong)"
+cover: /images/events/20261215_s4_cover.jpg
+cover_alt: "4학기 강의실 발표를 듣는 한국어트랙 학생들"
 gallery:
 - image: /images/events/20261218_conf_s01.jpg
   alt: "피부와 수면 데이터로 여는 베트남 건강증진 보험 시장 진출 제안 — 나랑토야(Chuluun-Uul Narantuya)"
@@ -51,7 +51,7 @@ en:
   place: Classroom, Hansung University
   participants: Korean-track semester 4 students
   summary: At the classroom session of the 2026 AI Industry Expo Academic Conference, semester 4 students proposed, in Korean, three-month pilots bringing Korean companies' AI products and services to Vietnam.
-  cover_alt: "Bringing a children’s health measurement solution to Vietnam — Vu Duc Trong"
+  cover_alt: "Korean-track students listening to the semester 4 classroom presentations"
   gallery:
   - image: /images/events/20261218_conf_s01.jpg
     alt: "Entering Vietnam’s health-promotion insurance market with skin and sleep data — Chuluun-Uul Narantuya"
@@ -89,7 +89,7 @@ en:
   body: |-
     On Tuesday, December 15, Korean-track semester 4 students presented in the classroom session of the 2026 AI Industry Expo Academic Conference, held in the course Global Design/Advertising Marketing Consulting Practice.
 
-    Building on the Korean companies' IR and technical session presentations they attended at the Industrial AI EXPO in October, each student proposed a three-month pilot to bring a Korean company's AI product or service to Vietnam. All presentations were given in Korean, and each proposal set out the role the student would take on in carrying it out locally. All figures in the proposals were assumptions.
+    Building on the Korean companies' IR and technical session presentations they attended at the Industrial AI EXPO in October, each student proposed a three-month pilot to bring a Korean company's AI product or service to Vietnam. All presentations were given in Korean, and each proposal set out the role the student would take on in carrying it out locally.
 
     Presenters and topics:
 
@@ -107,7 +107,7 @@ vi:
   place: Phòng học, Đại học Hansung
   participants: Học viên học kỳ 4 chương trình tiếng Hàn
   summary: Tại buổi thuyết trình tại lớp của Hội thảo học thuật Triển lãm Công nghiệp AI 2026, học viên học kỳ 4 đề xuất bằng tiếng Hàn các kế hoạch thí điểm 3 tháng đưa sản phẩm, dịch vụ AI của doanh nghiệp Hàn Quốc vào Việt Nam.
-  cover_alt: "Đề xuất đưa giải pháp đo sức khỏe trẻ em vào Việt Nam — Vu Duc Trong"
+  cover_alt: "Học viên chương trình tiếng Hàn theo dõi buổi thuyết trình tại lớp học kỳ 4"
   gallery:
   - image: /images/events/20261218_conf_s01.jpg
     alt: "Đề xuất thâm nhập thị trường bảo hiểm nâng cao sức khỏe Việt Nam dựa trên dữ liệu làn da và giấc ngủ — Chuluun-Uul Narantuya"
@@ -145,7 +145,7 @@ vi:
   body: |-
     Thứ Ba ngày 15/12, học viên học kỳ 4 chương trình tiếng Hàn đã thuyết trình tại buổi thuyết trình tại lớp của Hội thảo học thuật Triển lãm Công nghiệp AI 2026, trong môn Thực hành tư vấn marketing thiết kế, quảng cáo toàn cầu.
 
-    Dựa trên các bài trình bày IR và phiên kỹ thuật của doanh nghiệp Hàn Quốc tại Triển lãm AI công nghiệp tháng 10, mỗi học viên đề xuất một kế hoạch thí điểm 3 tháng đưa sản phẩm, dịch vụ AI của doanh nghiệp Hàn Quốc vào Việt Nam. Các bài thuyết trình đều bằng tiếng Hàn, và mỗi đề xuất nêu rõ vai trò mà học viên sẽ đảm nhận khi triển khai tại địa phương. Các con số trong đề xuất đều là giả định.
+    Dựa trên các bài trình bày IR và phiên kỹ thuật của doanh nghiệp Hàn Quốc tại Triển lãm AI công nghiệp tháng 10, mỗi học viên đề xuất một kế hoạch thí điểm 3 tháng đưa sản phẩm, dịch vụ AI của doanh nghiệp Hàn Quốc vào Việt Nam. Các bài thuyết trình đều bằng tiếng Hàn, và mỗi đề xuất nêu rõ vai trò mà học viên sẽ đảm nhận khi triển khai tại địa phương.
 
     Học viên và chủ đề thuyết trình:
 
@@ -161,7 +161,7 @@ vi:
 ---
 12월 15일(화) 한국어트랙 4학기 '글로벌 디자인/광고 마케팅 컨설팅 수행' 수업에서 2026 AI 산업 엑스포 학술대회 강의실 발표가 열렸다.
 
-학생들은 10월 산업AI EXPO에서 들은 한국 기업의 IR, 테크니컬 세션 발표를 바탕으로, 한국 기업의 AI 제품과 서비스를 베트남에서 3개월 동안 시범 적용하는 방안을 한 사람씩 제안했다. 발표는 모두 한국어로 진행했고, 현지 실행에서 학생 본인이 맡을 역할까지 제안에 담았다. 제안 속 수치는 모두 가정으로 제시했다.
+학생들은 10월 산업AI EXPO에서 들은 한국 기업의 IR, 테크니컬 세션 발표를 바탕으로, 한국 기업의 AI 제품과 서비스를 베트남에서 3개월 동안 시범 적용하는 방안을 한 사람씩 제안했다. 발표는 모두 한국어로 진행했고, 현지 실행에서 학생 본인이 맡을 역할까지 제안에 담았다.
 
 이날 발표한 학생과 주제는 다음과 같다.
 
