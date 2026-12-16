@@ -11,12 +11,12 @@ cover: /images/events/20261218_conf_00.jpg
 cover_alt: 2026 AI 산업 엑스포 학술대회 안내 — 강의실 세션 12. 7.–12. 17., 최종 발표회 12. 18.(금) 상상관 12층 컨퍼런스홀
 gallery:
 - image: /images/events/20261218_conf_s01.jpg
-  alt: "피부와 수면 데이터로 여는 베트남 건강증진 보험 시장 진출 제안 — 나랑토야"
-  caption: "피부와 수면 데이터로 여는 베트남 건강증진 보험 시장 진출 제안 — 나랑토야"
+  alt: "피부와 수면 데이터로 여는 베트남 건강증진 보험 시장 진출 제안 — 나랑토야(Chuluun-Uul Narantuya)"
+  caption: "피부와 수면 데이터로 여는 베트남 건강증진 보험 시장 진출 제안 — 나랑토야(Chuluun-Uul Narantuya)"
   group: "12. 15.(화) 한국어트랙 4학기 강의실 발표"
 - image: /images/events/20261218_conf_s02.jpg
-  alt: "한국 크리에이터 영상의 베트남어 현지화, 3개월 시험 제안 — 잔티홍눙"
-  caption: "한국 크리에이터 영상의 베트남어 현지화, 3개월 시험 제안 — 잔티홍눙"
+  alt: "한국 크리에이터 영상의 베트남어 현지화, 3개월 시험 제안 — 잔티홍눙(Tran Thi Hong Nhung)"
+  caption: "한국 크리에이터 영상의 베트남어 현지화, 3개월 시험 제안 — 잔티홍눙(Tran Thi Hong Nhung)"
   group: "12. 15.(화) 한국어트랙 4학기 강의실 발표"
 - image: /images/events/20261218_conf_s03.jpg
   alt: "소아 건강 측정 솔루션의 베트남 진출 제안 — 부득쩡(Vu Duc Trong)"
@@ -35,16 +35,16 @@ gallery:
   caption: "베트남어 AI 점원 현장 검증, 에이전틱 AI 스마트 리테일의 베트남 진출 제안 — 응우옌꾸인장(Nguyen Quynh Giang)"
   group: "12. 15.(화) 한국어트랙 4학기 강의실 발표"
 - image: /images/events/20261218_conf_s07.jpg
-  alt: "AI 가상 팹 반도체 교육 플랫폼의 베트남 대학 파일럿 제안 — 응우옌티반안"
-  caption: "AI 가상 팹 반도체 교육 플랫폼의 베트남 대학 파일럿 제안 — 응우옌티반안"
+  alt: "AI 가상 팹 반도체 교육 플랫폼의 베트남 대학 파일럿 제안 — 응우옌티반안(Nguyen Thi Van Anh)"
+  caption: "AI 가상 팹 반도체 교육 플랫폼의 베트남 대학 파일럿 제안 — 응우옌티반안(Nguyen Thi Van Anh)"
   group: "12. 15.(화) 한국어트랙 4학기 강의실 발표"
 - image: /images/events/20261218_conf_s08.jpg
-  alt: "3학기 학생의 강의실 발표"
-  caption: "3학기 학생의 강의실 발표"
+  alt: "AI 산업 엑스포 관련 주제로 발표하는 한국어트랙 3학기 학생"
+  caption: "AI 산업 엑스포 관련 주제로 발표하는 한국어트랙 3학기 학생"
   group: "12. 16.(수) 한국어트랙 3학기 강의실 발표"
 - image: /images/events/20261218_conf_s09.jpg
-  alt: "발표를 마친 3학기 학생들과 교수진"
-  caption: "발표를 마친 3학기 학생들과 교수진"
+  alt: "발표를 마친 한국어트랙 3학기 학생들과 교수진"
+  caption: "발표를 마친 한국어트랙 3학기 학생들과 교수진"
   group: "12. 16.(수) 한국어트랙 3학기 강의실 발표"
 program:
 - time: 12. 7.(월)
@@ -70,7 +70,7 @@ topics: []
 speakers: []
 faculty: []
 partners: []
-memo: 2026. 12. 8. 학과장 요청(학술대회 포스터 작업 창 경유)으로 게시. 자료는 드라이브 「26년2학기_학술대회」 폴더의 화면용 16:9 이미지(v10)와 포스터 A3 PDF(v10). 교수진 진행안내(03_)는 내부용이라 게시하지 않음. 2026. 12. 16. 학과장 결정으로 학과장 수업 발표자는 이름(한글, 영문)과 발표 주제를 사진에 붙여 게시(학번, 연락처 비게재, 발표 화면의 학번과 미동의 기업명은 흐림). 학생석이 비어 보이는 넓은 사진은 쓰지 않음. 발표 순서 메모(수첩) 사진은 내부 자료라 비게재. 나랑토야, 잔티홍눙, 응우옌티반안은 영문 표기 확인 전이라 한글만 표기. 12. 18. 세부 진행표(발표자·제목)는 명단 확정 후 program에 추가해 갱신 예정
+memo: 2026. 12. 8. 학과장 요청(학술대회 포스터 작업 창 경유)으로 게시. 자료는 드라이브 「26년2학기_학술대회」 폴더의 화면용 16:9 이미지(v10)와 포스터 A3 PDF(v10). 교수진 진행안내(03_)는 내부용이라 게시하지 않음. 2026. 12. 16. 학과장 결정으로 학과장 수업 발표자는 이름(한글, 영문)과 발표 주제를 사진에 붙여 게시(학번, 연락처 비게재, 발표 화면의 학번과 미동의 기업명은 흐림). 학생석이 비어 보이는 넓은 사진은 쓰지 않음. 발표 순서 메모(수첩) 사진은 내부 자료라 비게재. 영문 이름은 학과 학생 명단 파일 기준(12. 16. 확인). 12. 18. 세부 진행표(발표자·제목)는 명단 확정 후 program에 추가해 갱신 예정
 en:
   cover: /images/events/20261218_conf_00_en.jpg
   title: '2026 AI Industry Expo Academic Conference (Fall 2026)'
@@ -80,12 +80,12 @@ en:
   cover_alt: 2026 AI Industry Expo Academic Conference — classroom sessions 7–17 Dec, final presentation Fri 18 Dec, Conference Hall, 12F Sangsang Hall
   gallery:
   - image: /images/events/20261218_conf_s01.jpg
-    alt: "Entering Vietnam’s health-promotion insurance market with skin and sleep data — 나랑토야"
-    caption: "Entering Vietnam’s health-promotion insurance market with skin and sleep data — 나랑토야"
+    alt: "Entering Vietnam’s health-promotion insurance market with skin and sleep data — Chuluun-Uul Narantuya"
+    caption: "Entering Vietnam’s health-promotion insurance market with skin and sleep data — Chuluun-Uul Narantuya"
     group: "Tue 15 Dec: Korean track, semester 4 classroom session"
   - image: /images/events/20261218_conf_s02.jpg
-    alt: "A three-month trial localizing Korean creators’ videos into Vietnamese — 잔티홍눙"
-    caption: "A three-month trial localizing Korean creators’ videos into Vietnamese — 잔티홍눙"
+    alt: "A three-month trial localizing Korean creators’ videos into Vietnamese — Tran Thi Hong Nhung"
+    caption: "A three-month trial localizing Korean creators’ videos into Vietnamese — Tran Thi Hong Nhung"
     group: "Tue 15 Dec: Korean track, semester 4 classroom session"
   - image: /images/events/20261218_conf_s03.jpg
     alt: "Bringing a children’s health measurement solution to Vietnam — Vu Duc Trong"
@@ -104,16 +104,16 @@ en:
     caption: "Field-testing a Vietnamese-speaking AI store clerk: agentic AI smart retail for Vietnam — Nguyen Quynh Giang"
     group: "Tue 15 Dec: Korean track, semester 4 classroom session"
   - image: /images/events/20261218_conf_s07.jpg
-    alt: "Piloting an AI virtual fab semiconductor training platform at a Vietnamese university — 응우옌티반안"
-    caption: "Piloting an AI virtual fab semiconductor training platform at a Vietnamese university — 응우옌티반안"
+    alt: "Piloting an AI virtual fab semiconductor training platform at a Vietnamese university — Nguyen Thi Van Anh"
+    caption: "Piloting an AI virtual fab semiconductor training platform at a Vietnamese university — Nguyen Thi Van Anh"
     group: "Tue 15 Dec: Korean track, semester 4 classroom session"
   - image: /images/events/20261218_conf_s08.jpg
-    alt: "A semester 3 student presenting in class"
-    caption: "A semester 3 student presenting in class"
+    alt: "A Korean-track semester 3 student presenting on an AI Industry Expo topic"
+    caption: "A Korean-track semester 3 student presenting on an AI Industry Expo topic"
     group: "Wed 16 Dec: Korean track, semester 3 classroom session"
   - image: /images/events/20261218_conf_s09.jpg
-    alt: "Semester 3 students and faculty after the presentations"
-    caption: "Semester 3 students and faculty after the presentations"
+    alt: "Korean-track semester 3 students and faculty after the presentations"
+    caption: "Korean-track semester 3 students and faculty after the presentations"
     group: "Wed 16 Dec: Korean track, semester 3 classroom session"
   program:
   - time: Mon 7 Dec
@@ -150,12 +150,12 @@ vi:
   cover_alt: Hội thảo học thuật AI Industry Expo 2026 — phiên tại lớp 7–17/12, báo cáo tổng kết thứ Sáu 18/12, Hội trường tầng 12 Tòa Sangsang
   gallery:
   - image: /images/events/20261218_conf_s01.jpg
-    alt: "Đề xuất thâm nhập thị trường bảo hiểm nâng cao sức khỏe Việt Nam dựa trên dữ liệu làn da và giấc ngủ — 나랑토야"
-    caption: "Đề xuất thâm nhập thị trường bảo hiểm nâng cao sức khỏe Việt Nam dựa trên dữ liệu làn da và giấc ngủ — 나랑토야"
+    alt: "Đề xuất thâm nhập thị trường bảo hiểm nâng cao sức khỏe Việt Nam dựa trên dữ liệu làn da và giấc ngủ — Chuluun-Uul Narantuya"
+    caption: "Đề xuất thâm nhập thị trường bảo hiểm nâng cao sức khỏe Việt Nam dựa trên dữ liệu làn da và giấc ngủ — Chuluun-Uul Narantuya"
     group: "Thứ Ba 15/12: buổi thuyết trình tại lớp, học kỳ 4 chương trình tiếng Hàn"
   - image: /images/events/20261218_conf_s02.jpg
-    alt: "Đề xuất thử nghiệm 3 tháng bản địa hóa video của nhà sáng tạo Hàn Quốc sang tiếng Việt — 잔티홍눙"
-    caption: "Đề xuất thử nghiệm 3 tháng bản địa hóa video của nhà sáng tạo Hàn Quốc sang tiếng Việt — 잔티홍눙"
+    alt: "Đề xuất thử nghiệm 3 tháng bản địa hóa video của nhà sáng tạo Hàn Quốc sang tiếng Việt — Tran Thi Hong Nhung"
+    caption: "Đề xuất thử nghiệm 3 tháng bản địa hóa video của nhà sáng tạo Hàn Quốc sang tiếng Việt — Tran Thi Hong Nhung"
     group: "Thứ Ba 15/12: buổi thuyết trình tại lớp, học kỳ 4 chương trình tiếng Hàn"
   - image: /images/events/20261218_conf_s03.jpg
     alt: "Đề xuất đưa giải pháp đo sức khỏe trẻ em vào Việt Nam — Vu Duc Trong"
@@ -174,16 +174,16 @@ vi:
     caption: "Kiểm chứng thực địa nhân viên bán hàng AI nói tiếng Việt, đề xuất đưa bán lẻ thông minh AI tác tử vào Việt Nam — Nguyen Quynh Giang"
     group: "Thứ Ba 15/12: buổi thuyết trình tại lớp, học kỳ 4 chương trình tiếng Hàn"
   - image: /images/events/20261218_conf_s07.jpg
-    alt: "Đề xuất thí điểm nền tảng đào tạo bán dẫn nhà máy ảo AI tại một trường đại học Việt Nam — 응우옌티반안"
-    caption: "Đề xuất thí điểm nền tảng đào tạo bán dẫn nhà máy ảo AI tại một trường đại học Việt Nam — 응우옌티반안"
+    alt: "Đề xuất thí điểm nền tảng đào tạo bán dẫn nhà máy ảo AI tại một trường đại học Việt Nam — Nguyen Thi Van Anh"
+    caption: "Đề xuất thí điểm nền tảng đào tạo bán dẫn nhà máy ảo AI tại một trường đại học Việt Nam — Nguyen Thi Van Anh"
     group: "Thứ Ba 15/12: buổi thuyết trình tại lớp, học kỳ 4 chương trình tiếng Hàn"
   - image: /images/events/20261218_conf_s08.jpg
-    alt: "Học viên học kỳ 3 thuyết trình tại lớp"
-    caption: "Học viên học kỳ 3 thuyết trình tại lớp"
+    alt: "Học viên học kỳ 3 chương trình tiếng Hàn thuyết trình về chủ đề liên quan đến Triển lãm AI"
+    caption: "Học viên học kỳ 3 chương trình tiếng Hàn thuyết trình về chủ đề liên quan đến Triển lãm AI"
     group: "Thứ Tư 16/12: buổi thuyết trình tại lớp, học kỳ 3 chương trình tiếng Hàn"
   - image: /images/events/20261218_conf_s09.jpg
-    alt: "Học viên học kỳ 3 và giảng viên sau buổi thuyết trình"
-    caption: "Học viên học kỳ 3 và giảng viên sau buổi thuyết trình"
+    alt: "Học viên học kỳ 3 chương trình tiếng Hàn và giảng viên sau buổi thuyết trình"
+    caption: "Học viên học kỳ 3 chương trình tiếng Hàn và giảng viên sau buổi thuyết trình"
     group: "Thứ Tư 16/12: buổi thuyết trình tại lớp, học kỳ 3 chương trình tiếng Hàn"
   program:
   - time: Thứ Hai 7/12
