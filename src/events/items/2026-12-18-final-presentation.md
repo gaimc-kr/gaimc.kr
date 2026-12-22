@@ -3,11 +3,11 @@ title: 2026 학술대회 최종 발표회 — 산업AI EXPO의 한국 AI 기업�
 title_en: "2026 Academic Conference final presentation: proposing cooperation with Korean AI companies from the Industrial AI EXPO"
 date: '2026-12-18'
 place: 한성대학교 상상관 12층 컨퍼런스홀, 상상관 1005호, 미래관 B104호
-participants: 다중언어트랙 1~5학기, 영어트랙 1~2학기 학생, 학과 교수진
+participants: 다중언어트랙 1~5학기, 영어트랙 1~2학기 학생
 summary: 2026 산업AI EXPO에서 접한 한국 기업의 AI 기술과 제품을 분석하고, 자국 산업과의 결합과 기업 협력 방안을 제안한 학생들의 최종 발표회. 개회식, 3개 분과 학술 발표, 시상으로 진행했다.
 status: done
 cover: /images/events/20261218_final_cover.jpg
-cover_alt: "시상을 마치고 함께한 5학기 수상 학생들과 교수진"
+cover_alt: "시상을 마치고 함께한 5학기 수상 학생들"
 gallery:
 - image: /images/events/20261218_final_f02.jpg
   alt: "개회식 무대에서 상장을 받은 학생들"
@@ -25,8 +25,8 @@ gallery:
   alt: "5학기 우수상 수상 학생들"
   caption: "5학기 우수상 수상 학생들"
 - image: /images/events/20261218_final_f06.jpg
-  alt: "시상을 마치고 함께한 5학기 수상 학생들과 교수진"
-  caption: "시상을 마치고 함께한 5학기 수상 학생들과 교수진"
+  alt: "시상을 마치고 함께한 5학기 수상 학생들"
+  caption: "시상을 마치고 함께한 5학기 수상 학생들"
 program:
 - time: "12:00"
   text: "중식(상상관 12층 컨퍼런스홀)"
@@ -48,13 +48,13 @@ links:
 topics: []
 faculty: []
 partners: []
-memo: "2026. 12. 22. 학과장 요청으로 학술대회 글에서 분리해 독립 글로 게시. 자료는 드라이브 04_카톡_첨부(권연재 정리글, 당일 포스터, 정효근, 김내영 폴더 사진). 교수 이름은 정진택 원장만 표기(학과장 지시). 진행 순서와 장소는 당일 포스터 기준. 발표 화면의 기업명은 흐림. 수상 학생 명단은 비게재(학과장 결정). 뒤풀이 식당 사진, 참석 교수 명단, 종료 시각은 비게재."
+memo: "2026. 12. 22. 학과장 요청으로 학술대회 글에서 분리해 독립 글로 게시. 자료는 드라이브 04_카톡_첨부(권연재 정리글, 당일 포스터, 정효근, 김내영 폴더 사진). 교수 이름은 정진택 원장만 표기, 교수진 참여 서술은 본문, 사진 설명에서 뺌(학과장 지시). 진행 순서와 장소는 당일 포스터 기준. 발표 화면의 기업명은 흐림. 수상 학생 명단은 비게재(학과장 결정). 뒤풀이 식당 사진, 참석 교수 명단, 종료 시각은 비게재."
 en:
   title: "2026 Academic Conference final presentation: proposing cooperation with Korean AI companies from the Industrial AI EXPO"
   place: Conference Hall (12F) and Room 1005, Sangsang Hall; Room B104, Mirae Hall, Hansung University
-  participants: Multilingual track semesters 1–5, English track semesters 1–2, department faculty
+  participants: Multilingual track semesters 1–5, English track semesters 1–2
   summary: Students analysed the AI technologies and products of Korean companies they met at the 2026 Industrial AI EXPO and proposed how to combine them with their home industries and cooperate with the companies. The day featured an opening ceremony, presentations in three sections and awards.
-  cover_alt: "Semester 5 award winners with faculty after the award ceremony"
+  cover_alt: "Semester 5 award winners after the award ceremony"
   gallery:
   - image: /images/events/20261218_final_f02.jpg
     alt: "Students receiving certificates on stage at the opening ceremony"
@@ -72,8 +72,8 @@ en:
     alt: "Semester 5 Excellence Award winners"
     caption: "Semester 5 Excellence Award winners"
   - image: /images/events/20261218_final_f06.jpg
-    alt: "Semester 5 award winners with faculty after the award ceremony"
-    caption: "Semester 5 award winners with faculty after the award ceremony"
+    alt: "Semester 5 award winners after the award ceremony"
+    caption: "Semester 5 award winners after the award ceremony"
   program:
   - time: "12:00"
     text: "Lunch (Conference Hall, 12F Sangsang Hall)"
@@ -99,15 +99,15 @@ en:
 
     The day began with lunch together in the 12th-floor Conference Hall. At the opening ceremony that followed, Director Jung Jin-taek gave the opening remarks, followed by a performance by Vietnamese semester 1 students and an award presentation.
 
-    In the afternoon, presentations by semester for the multilingual and English tracks took place in three sections: the Conference Hall and Room 1005 of Sangsang Hall, and Room B104 of Mirae Hall. Students analysed Korean AI technologies and companies they had encountered at the EXPO, including AX in manufacturing, AI chips and AI infrastructure, and presented ways to enter their home markets and cooperate. Faculty took part as session chairs and panellists, offering questions and advice after each presentation. After the presentations, certificates were awarded to students with outstanding presentations.
+    In the afternoon, presentations by semester for the multilingual and English tracks took place in three sections: the Conference Hall and Room 1005 of Sangsang Hall, and Room B104 of Mirae Hall. Students analysed Korean AI technologies and companies they had encountered at the EXPO, including AX in manufacturing, AI chips and AI infrastructure, and presented ways to enter their home markets and cooperate. After the presentations, certificates were awarded to students with outstanding presentations.
 
     Through its Global IPP (education–field–employment) program, the department supports students in developing what they learn in industry settings into academic presentations and cooperation proposals, and in turning these into real cooperation and jobs.
 vi:
   title: "Buổi báo cáo tổng kết Hội thảo học thuật 2026: đề xuất hợp tác với doanh nghiệp AI Hàn Quốc từ Industrial AI EXPO"
   place: Hội trường tầng 12 và phòng 1005 Tòa Sangsang, phòng B104 Tòa Mirae, Đại học Hansung
-  participants: Chương trình đa ngôn ngữ học kỳ 1–5, chương trình tiếng Anh học kỳ 1–2, giảng viên của Khoa
+  participants: Chương trình đa ngôn ngữ học kỳ 1–5, chương trình tiếng Anh học kỳ 1–2
   summary: Học viên phân tích công nghệ và sản phẩm AI của doanh nghiệp Hàn Quốc đã tìm hiểu tại Industrial AI EXPO 2026, đề xuất cách kết hợp với ngành công nghiệp nước mình và hợp tác với doanh nghiệp. Chương trình gồm lễ khai mạc, thuyết trình theo 3 tiểu ban và trao giải.
-  cover_alt: "Học viên học kỳ 5 nhận giải cùng các giảng viên sau lễ trao giải"
+  cover_alt: "Học viên học kỳ 5 nhận giải sau lễ trao giải"
   gallery:
   - image: /images/events/20261218_final_f02.jpg
     alt: "Học viên nhận giấy khen trên sân khấu tại lễ khai mạc"
@@ -125,8 +125,8 @@ vi:
     alt: "Học viên học kỳ 5 nhận giải Xuất sắc"
     caption: "Học viên học kỳ 5 nhận giải Xuất sắc"
   - image: /images/events/20261218_final_f06.jpg
-    alt: "Học viên học kỳ 5 nhận giải cùng các giảng viên sau lễ trao giải"
-    caption: "Học viên học kỳ 5 nhận giải cùng các giảng viên sau lễ trao giải"
+    alt: "Học viên học kỳ 5 nhận giải sau lễ trao giải"
+    caption: "Học viên học kỳ 5 nhận giải sau lễ trao giải"
   program:
   - time: "12:00"
     text: "Ăn trưa (Hội trường tầng 12, Tòa Sangsang)"
@@ -152,7 +152,7 @@ vi:
 
     Sự kiện bắt đầu bằng bữa trưa chung tại Hội trường hội nghị tầng 12. Tiếp theo là lễ khai mạc với phát biểu của Viện trưởng Jung Jin-taek, tiết mục của học viên Việt Nam học kỳ 1 và phần trao giải.
 
-    Buổi chiều, các bài thuyết trình theo học kỳ của chương trình đa ngôn ngữ và chương trình tiếng Anh diễn ra tại 3 tiểu ban: Hội trường hội nghị và phòng 1005 Tòa Sangsang, phòng B104 Tòa Mirae. Học viên phân tích các công nghệ và doanh nghiệp AI Hàn Quốc đã tìm hiểu tại EXPO, như AX trong sản xuất, chip AI và hạ tầng AI, và trình bày phương án thâm nhập thị trường nước mình cũng như hợp tác. Các giảng viên tham gia với vai trò chủ tọa và thành viên hội đồng, đặt câu hỏi và góp ý cho từng bài thuyết trình. Sau phần thuyết trình, các học viên có bài thuyết trình xuất sắc được trao giấy khen.
+    Buổi chiều, các bài thuyết trình theo học kỳ của chương trình đa ngôn ngữ và chương trình tiếng Anh diễn ra tại 3 tiểu ban: Hội trường hội nghị và phòng 1005 Tòa Sangsang, phòng B104 Tòa Mirae. Học viên phân tích các công nghệ và doanh nghiệp AI Hàn Quốc đã tìm hiểu tại EXPO, như AX trong sản xuất, chip AI và hạ tầng AI, và trình bày phương án thâm nhập thị trường nước mình cũng như hợp tác. Sau phần thuyết trình, các học viên có bài thuyết trình xuất sắc được trao giấy khen.
 
     Theo chương trình Global IPP (đào tạo – thực tế – việc làm), Khoa hỗ trợ học viên phát triển những vấn đề nhận ra từ thực tế doanh nghiệp thành bài thuyết trình học thuật và đề xuất hợp tác, rồi nối tiếp thành hợp tác thực tế và việc làm.
 ---
@@ -162,6 +162,6 @@ vi:
 
 행사는 상상관 12층 컨퍼런스홀에서 함께한 점심으로 시작했다. 이어진 개회식에서는 정진택 원장이 개회사를 했고, 베트남 1학기 학생들의 공연과 시상이 이어졌다.
 
-오후에는 상상관 12층 컨퍼런스홀, 상상관 1005호, 미래관 B104호의 3개 분과로 나뉘어 다중언어트랙과 영어트랙의 학기별 학술 발표가 진행됐다. 학생들은 제조 현장의 AX 실행 과제, AI 반도체와 AI 인프라 등 EXPO에서 접한 한국 AI 기술과 기업을 분석하고, 자국 시장 진출과 협력 방안을 발표했다. 교수진은 분과별 좌장과 패널로 참여해 발표마다 질문과 조언을 건넸다. 발표를 마친 뒤에는 우수 발표 학생들에게 상장을 수여했다.
+오후에는 상상관 12층 컨퍼런스홀, 상상관 1005호, 미래관 B104호의 3개 분과로 나뉘어 다중언어트랙과 영어트랙의 학기별 학술 발표가 진행됐다. 학생들은 제조 현장의 AX 실행 과제, AI 반도체와 AI 인프라 등 EXPO에서 접한 한국 AI 기술과 기업을 분석하고, 자국 시장 진출과 협력 방안을 발표했다. 발표를 마친 뒤에는 우수 발표 학생들에게 상장을 수여했다.
 
 학과는 글로벌 IPP(교육-현장-취업) 과정에 따라, 학생들이 산업 현장에서 얻은 문제의식을 학술 발표와 기업 협력 제안으로 발전시키고, 이를 실제 협력과 취업으로 이어 가도록 지원하고 있다.
